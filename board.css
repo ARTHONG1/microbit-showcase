@@ -1,0 +1,96 @@
+.v2board {
+  width: 100%; min-width: 0;
+  color-scheme: dark;
+}
+.v2board .vb-stage {
+  container: vb-stage / inline-size;
+  overflow: hidden;
+  border-radius: 17px;
+  color: #e7f1ff;
+  background:
+    radial-gradient(ellipse at 50% 46%, #437cbb 0%, #244b80 36%, #102848 62%, transparent 84%),
+    linear-gradient(140deg, #132d56, #071325 70%);
+  box-shadow: inset 0 0 0 1px #8ac8ff35;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.v2board .vb-view {
+  position: relative;
+  height: 300px;
+  height: clamp(270px, 86cqw, 345px);
+  isolation: isolate;
+  overflow: hidden;
+}
+.v2board .vb-view::before, .v2board .vb-view::after {
+  content: ''; position: absolute; pointer-events: none;
+}
+.v2board .vb-view::before {
+  inset: 0;
+  background: radial-gradient(circle, #abd7ff52 .7px, transparent 1px) center / 19px 19px;
+  mask-image: radial-gradient(ellipse, black 45%, transparent 95%);
+}
+.v2board .vb-view::after {
+  z-index: -1; inset: 85% 13% -2%;
+  background: radial-gradient(ellipse, #01091599, transparent 66%);
+  filter: blur(5px);
+}
+.v2board .vb-view canvas {
+  position: absolute; inset: 0;
+  display: block; width: 100%; height: 100%;
+  padding: 0; border: none; background: transparent;
+  touch-action: none; cursor: grab;
+}
+.v2board canvas.vb-aura { pointer-events: none; mix-blend-mode: screen; }
+.v2board .vb-flat canvas.vb-aura { mix-blend-mode: normal; }
+.v2board .vb-view canvas:focus-visible { outline: 2px solid #84e2ff; outline-offset: -4px; border-radius: 16px; }
+.v2board .vb-tools {
+  display: flex; align-items: center; justify-content: center; gap: 3px;
+  flex-wrap: wrap;
+  padding: 7px 5px 8px;
+  border-top: 1px solid #b7d8ff21;
+  background: #05132aa8;
+}
+.v2board .vb-tools button, .v2board .vb-tools label {
+  box-sizing: border-box;
+  display: inline-flex; align-items: center; justify-content: center;
+  flex: 0 0 auto; margin: 0; padding: 0 4px;
+  width: auto; min-width: 30px; height: 33px; min-height: 0;
+  border: 1px solid #a1cfff27; border-radius: 8px;
+  background: #b4d5ff0f; box-shadow: none;
+  color: #ddeaff;
+  font: inherit; font-size: 12px; font-weight: 650; line-height: 1;
+  letter-spacing: -.035em; white-space: nowrap; cursor: pointer;
+}
+.v2board .vb-tools button:hover, .v2board .vb-tools button:focus-visible {
+  background: #28517e; border-color: #65bdff; color: white;
+}
+.v2board .vb-tools button:focus-visible { outline: 2px solid #99e1ff; outline-offset: 1px; }
+.v2board .vb-tools button[aria-pressed=true] { color: #86edff; border-color: #63daff; background: #153d64; }
+.v2board .vb-tools button:is([data-vb=less],[data-vb=more]) { font-size: 19px; font-weight: 450; }
+.v2board .vb-tools label { display: none; gap: 4px; border: 0; background: none; }
+.v2board .vb-tools input { margin: 0; padding: 0; width: 58px; min-width: 0; accent-color: #74d7ff; cursor: pointer; }
+.v2board .vb-tools svg path:last-child,
+.v2board .vb-dialog .vb-tools svg path:first-child { display: none; }
+.v2board .vb-dialog .vb-tools svg path:last-child { display: block; }
+@container vb-stage (min-width: 375px) {
+  .v2board .vb-tools { gap: 5px; }
+  .v2board .vb-tools button { padding: 0 7px; min-width: 34px; font-size: 13px; }
+}
+@container vb-stage (min-width: 485px) {
+  .v2board .vb-tools label { display: inline-flex; }
+}
+.v2board .vb-tools button[data-vb=macro]{color:#ffb6a0}
+.v2board .vb-flat .vb-tools :is([data-vb=spin],[data-vb=rear],[data-vb=ports],label) { display: none; }
+.v2board dialog.vb-dialog {
+  position: fixed; inset: 0; margin: 0; padding: 0;
+  width: 100%; max-width: none; height: 100%; max-height: none;
+  border: 0; border-radius: 0; background: #071325;
+  overscroll-behavior: contain;
+}
+.v2board .vb-dialog:not([open]) { display: none; }
+.v2board .vb-dialog .vb-stage { height: 100%; display: grid; grid-template-rows: minmax(0, 1fr) auto; border-radius: 0; }
+.v2board .vb-dialog .vb-view { height: 100%; }
+.v2board .vb-dialog .vb-tools { padding-bottom: max(10px,env(safe-area-inset-bottom)); }
+.v2board .vb-dialog .vb-tools button { height: 39px; }
+.v2board .vb-stage{background:#081528}.v2board .vb-view:before,.v2board .vb-view:after{display:none}.v2board canvas.vb-studio{pointer-events:none}.v2board .vb-model{filter:drop-shadow(0 10px 9px #00091c99)}.v2board .vb-view{height:clamp(270px,91cqw,410px)}.showcase .v2board>.vb-stage{background:transparent;border-radius:0;box-shadow:none}.showcase .v2board>.vb-stage .vb-view{height:clamp(404px,58vh,675px)}.showcase .v2board>.vb-stage .vb-tools{background:none;border:none;gap:6px;padding:8px 4px 15px}.v2board .vb-tools button{background:#142942;border-color:#3a526d}.v2board .vb-dialog .vb-view{height:100%}
+@media(max-width:760px){.showcase .v2board>.vb-stage .vb-view{height:clamp(245px,82cqw,390px);margin-top:25px}.showcase .v2board>.vb-stage .vb-tools{gap:3px;padding-bottom:9px;border-bottom:1px solid #acc8ff26}}

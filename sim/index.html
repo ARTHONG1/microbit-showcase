@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d1930">
+  <meta name="description" content="우주기지 구조 작전: 마이크로비트의 LED, 버튼, 센서와 조건문을 직접 실험하는 브라우저 시뮬레이션 8차시.">
+  <title>LIVE SIM | 마이크로비트 우주기지 구조 작전</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#simlab" aria-label="마이크로비트 미션 컨트롤 홈">
+        <span class="brand-symbol">✳</span>
+        <span class="brand-words"><strong>MISSION<br>CONTROL</strong><small>MICRO:BIT CLASSROOM</small></span>
+      </a>
+      <div class="side-label">WORKSPACE</div>
+      <nav class="side-nav" aria-label="자료 탐색 메뉴">
+        <a href="#simlab" data-nav="simlab"><span class="nav-icon">◉</span> LIVE SIM 8차시</a>
+        <a href="#mars" data-nav="mars"><span class="nav-icon">🚀</span> 화성 생존 미션 <span class="nav-count">참고</span></a>
+        <a href="#guide" data-nav="guide"><span class="nav-icon">☷</span> 교사용 운영안</a>
+      </nav>
+      <div class="side-label lesson-label">LIVE SIM / 구조 작전 <span>01 — 08</span></div>
+      <nav class="side-nav lesson-nav" aria-label="차시별 바로가기">
+        <a href="#lesson-1" data-nav="lesson-1"><span class="mission-number">01</span> LED 탐사대 배지</a>
+        <a href="#lesson-2" data-nav="lesson-2"><span class="mission-number">02</span> 기지 심장등</a>
+        <a href="#lesson-3" data-nav="lesson-3"><span class="mission-number">03</span> 감정 신호 배지</a>
+        <a href="#lesson-4" data-nav="lesson-4"><span class="mission-number">04</span> 흔들림 기록기</a>
+        <a href="#lesson-5" data-nav="lesson-5"><span class="mission-number">05</span> 자동 야간등</a>
+        <a href="#lesson-6" data-nav="lesson-6"><span class="mission-number">06</span> 공정한 선택기</a>
+        <a href="#lesson-7" data-nav="lesson-7"><span class="mission-number">07</span> 비콘 레이더</a>
+        <a href="#lesson-8" data-nav="lesson-8"><span class="mission-number">08</span> 구조 드론 결승전</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <span class="status-light"></span> ALL SYSTEMS READY
+        <small>8 × 40 MIN · 20 STUDENTS</small>
+      </div>
+    </aside>
+
+    <div class="main-column">
+      <header class="topbar">
+        <button id="mobile-menu" type="button" class="mobile-menu" aria-expanded="false" aria-controls="sidebar" aria-label="메뉴 열기">☰</button>
+        <div class="breadcrumb"><span>EDUCATION LAB</span><span class="crumb-separator">/</span><strong id="current-page">Live Simulation Lab</strong></div>
+        <div class="top-actions">
+          <span class="online-pill"><span class="status-light"></span> 시뮬레이션 준비 완료</span>
+          <a class="top-back" href="../#works">← 작품 목록</a>
+        </div>
+      </header>
+
+      <main id="main" tabindex="-1" aria-live="polite">
+        <div id="app-content"></div>
+      </main>
+      <footer class="footer"><span>MICRO:BIT · 8 LIVE MISSIONS</span><a class="footer-link" href="#guide">교사용 운영안 →</a></footer>
+    </div>
+  </div>
+</body>
+</html>

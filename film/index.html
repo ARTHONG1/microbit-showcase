@@ -1,0 +1,12 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>첫빛 — 별빛 탐사대 AI 프로젝트</title><link rel="icon" href="data:,"><link rel="stylesheet" href="style.css"><script defer src="film.js"></script><script defer src="player.js"></script></head>
+<body><main id="stage"><canvas id="film" width="1920" height="1080" aria-label="지구의 교신을 받은 달 기지가 스무 개의 신호로 밝아지는 단편 애니메이션"></canvas><audio id="music" src="assets/firstlight.mp3" preload="auto"></audio>
+<div id="load" role="status">달 기지와 연결 중…</div>
+<section id="poster" hidden><header><span>✦　별빛 탐사대　 <small>AI PROJECT</small></span><button id="lesson">수업용 장면 선택　＋</button></header>
+<div class="heading"><div class="eyebrow">F I R S T　 L I G H T</div><h1>첫빛</h1><p>내가 손을 흔들면,<br>너희 달에선 무슨 일이 일어나?</p>
+<div class="row"><button class="primary" id="play">▶　전체 상영 <span>0:56</span></button><button id="edit">내 신호 그리기</button></div><div id="count"></div></div>
+<footer><button id="ending">엔딩 미리보기　↗</button><button class="full">전체 화면　⛶</button></footer></section>
+<section id="player" hidden><div id="controls"><button id="back">‹ 처음</button><button id="toggle">일시 정지</button><input id="seek" type="range" min="0" max="56" step="0.01" value="0" aria-label="상영 위치"><output id="time"></output><button id="sound">소리 끄기</button><button class="full" aria-label="전체 화면 전환">⛶</button></div></section>
+<div id="hold" hidden><div class="eyebrow">달 기지　·　첫 손님 대기 중</div><h2>이제 네가 한번 움직여 볼래?</h2><button id="ignite">기지 점등　·　Space</button></div>
+<div id="cue" hidden><div class="eyebrow" id="ep"></div><h2 id="question"></h2><div class="row"><button id="again">다시 보기</button><button id="home" class="primary">처음 화면</button></div></div>
+<dialog id="editor"><button class="close" aria-label="닫기">×</button><div class="eyebrow">LIGHT RELAY</div><h2>내 신호 그리기</h2><p>작품을 나타내는 빛을 그려 봐.<br>위성과 달 기지에 네 신호가 나타나.</p><label>작품 번호　<select id="slot"></select></label><div id="grid"></div><div class="row"><button id="clear">비우기</button><button id="save" class="primary">신호 저장</button></div><p id="note">이 브라우저에서만 저장돼.</p></dialog>
+<dialog id="chapters"><button class="close" aria-label="닫기">×</button><div class="eyebrow">DIRECTOR’S CUT</div><h2>수업용 장면 선택</h2><p>한 장면이 끝나면 질문을 띄우고 멈춰요.<br>1·2화는 AI 실습, 3~5화는 자유 제작, 마지막은 전시예요.<br>6화는 점등 직전에 한 번 더 멈춰요. 손님이 작품을 작동시키면 선생님이 스페이스바를 눌러 주세요.</p><div id="list"></div></dialog></main></body></html>
