@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#061419"><title>마이크로비트와 AI · 공명 탐구 교재</title><link rel="icon" href="data:,"><style>:root{color-scheme:dark;--ink:#06141c;--ivory:#fff5df;--amber:#ffda9b;--aqua:#92fff1;--edge:clamp(16px,3.2vw,68px);--voyage-lab-bottom:114px}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:var(--ink)}#game,#game *{box-sizing:border-box}#game{font:15px/1.5 system-ui,'Apple SD Gothic Neo',sans-serif;color:var(--ivory);pointer-events:none;user-select:none;word-break:keep-all;position:fixed;inset:0;text-shadow:0 2px 12px #000a}#game [hidden]{display:none!important}#game button,#game dialog{pointer-events:auto;color:inherit;font:inherit;border:1px solid #fff1cd5c;border-radius:5px;background:#061821c9;backdrop-filter:blur(12px)}#game button{padding:11px 17px;min-height:42px;cursor:pointer;font-weight:650;touch-action:none;transition:background .16s,color .16s,border-color .16s}#game button:is(:hover,:focus-visible,.active){color:var(--amber);background:#1d343d;border-color:var(--amber)}#game button[aria-pressed=true]{color:var(--aqua);border-color:#76e1d6}#game .gold{background:linear-gradient(120deg,#f7ce8c,#fff1c9 55%,#f7c789);border:1px solid #fff3cb;box-shadow:0 0 28px #ffd58626,inset 0 0 0 3px #4627074a;color:#251e16}#game button.gold:hover{color:#241a0d;background:#fff2cb}#game h1,#game h2,#game p{margin:0}#game small{color:var(--amber);font-size:11px;font-weight:650;letter-spacing:.17em}#ocean,#curtain{position:absolute;inset:0;width:100%;height:100%;touch-action:none}#ocean{cursor:grab}#ocean:active{cursor:grabbing}#curtain{background:linear-gradient(#00152242,transparent 26%,transparent 34%,#02121ba8 72%,#000b13e3)}#game.playing #curtain{background:linear-gradient(#000d18b5,transparent 18%,transparent 72%,#00121aad)}#game.cinema #curtain{background:linear-gradient(#000 5%,transparent 5%,transparent 95%,#000 95%)}#cover,#end,#loading{position:absolute;left:50%;transform:translate(-50%,-50%);top:57%;text-align:center;width:98%;display:flex;flex-direction:column;align-items:center}#loading{top:50%;color:var(--amber)}#emblem{width:min(12vh,125px);color:var(--amber);filter:drop-shadow(0 2px 6px #000)}#cover h1{font:400 clamp(36px,8.1vw,150px)/1.04 'Times New Roman',serif;letter-spacing:.13em;text-indent:.13em;color:#fff4d6;text-shadow:0 3px 24px #140c07b5,0 2px 4px #160b00a1}#cover h2{font-size:clamp(16px,1.7vw,28px);letter-spacing:.36em;text-indent:.36em;font-weight:600;margin:1.2vh 0 0}#cover h2 span{color:var(--amber)}#cover p,#end p{margin:2.7vh 0;color:#eeede2;font-size:clamp(14px,1.24vw,21px);letter-spacing:.06em}#game .start{font-size:17px;letter-spacing:.14em;min-width:240px;padding:15px 28px}#cover small{margin-top:3.3vh;letter-spacing:.13em;color:#ffeacec9}#game #last{margin-top:10px;border:0;background:#01131c7d;font-size:13px}#tools,#commands,#top,#dock,#pads,.actions{display:flex;align-items:center;gap:8px}#tools{position:absolute;top:var(--edge);right:var(--edge)}#game.playing #tools{top:calc(var(--edge) + 56px)}#tools button{padding:7px 12px;font-size:13px;min-height:36px}#tools #full{font-size:21px;line-height:1}#top{position:absolute;left:var(--edge);right:var(--edge);top:var(--edge);align-items:flex-start;justify-content:space-between}#route h2{font-size:clamp(20px,2vw,34px);letter-spacing:-.03em;font-weight:630}#line{height:2px;width:215px;background:#c6e4ef45;margin-top:10px}#line i{display:block;background:var(--amber);height:100%;box-shadow:0 0 5px #fda63d}#prompt,#toastGame{position:absolute;left:50%;transform:translateX(-50%);text-align:center;max-width:90%;width:max-content}#prompt{top:15%;font-size:16px;letter-spacing:.02em}#mission,#toastGame{padding:9px 18px;background:linear-gradient(90deg,transparent,#001521dc 10%,#001521dc 90%,transparent);display:inline-block}#toastGame{bottom:19%;color:#fff2c7}#notes,#song{display:flex;gap:9px;justify-content:center;margin:8px auto}#notes i,#song i{display:grid;place-items:center;width:34px;height:34px;background:#051320af;border:1px solid #fff2bd78;border-radius:50%;font-style:normal;font-size:13px}#game i.filled{background:#184c51;color:white;border-color:#9dffe7}#game i.ai{box-shadow:0 0 13px #1be4d4;border:2px solid #8bf6df}#game i.hot{background:#b26816;box-shadow:0 0 22px #feaf65}#dock,#sail,#steer{position:absolute;bottom:max(var(--edge),env(safe-area-inset-bottom))}#dock{left:50%;transform:translateX(-50%);white-space:nowrap}#pads button{padding:13px 17px}#pads button.active{background:#ffe2a0;color:#211e13}#game kbd{color:var(--amber);margin-right:6px;font:13px ui-monospace,monospace}#game #playAI{border-color:#77d2c5;color:var(--aqua);padding:13px 19px}#sail{right:var(--edge);text-align:right}#sail small{display:block;margin-top:7px;letter-spacing:.06em}#steer{left:var(--edge);display:grid;grid-template-columns:repeat(3,44px);gap:4px}#steer button{padding:4px}#steer button:last-child{grid-column:2}#steer button:first-child,#steer button:nth-child(3){transform:translateY(23px)}#skip{position:absolute;right:var(--edge);bottom:7%}#end{top:68%;text-shadow:0 1px 15px black;background:linear-gradient(0deg,#00111df0,#031626ce 70%,transparent);width:100%;padding:6vh 12px 14vh}#end h2{font-size:clamp(22px,3vw,51px);letter-spacing:-.04em;margin-top:13px}#end p{margin:14px 0 4px}.actions{justify-content:center;flex-wrap:wrap;margin:18px auto}#game dialog{width:min(93vw,490px);background:#081e27f7;border-radius:14px;padding:25px}#game dialog::backdrop{background:#0009}#game dialog p{margin:16px 0;line-height:1.8;color:#d6e2e1}#game dialog h2{margin-top:6px}#game dialog .actions button{font-size:13px;padding:8px}#continue{width:100%}
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#061419"><title>공명 · 빛으로 연주하는 도시 | 마이크로비트와 AI</title><link rel="icon" href="data:,"><style>:root{color-scheme:dark;--ink:#06141c;--ivory:#fff5df;--amber:#ffda9b;--aqua:#92fff1;--edge:clamp(16px,3.2vw,68px);--voyage-lab-bottom:114px}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:var(--ink)}#game,#game *{box-sizing:border-box}#game{font:15px/1.5 system-ui,'Apple SD Gothic Neo',sans-serif;color:var(--ivory);pointer-events:none;user-select:none;word-break:keep-all;position:fixed;inset:0;text-shadow:0 2px 12px #000a}#game [hidden]{display:none!important}#game button,#game dialog{pointer-events:auto;color:inherit;font:inherit;border:1px solid #fff1cd5c;border-radius:5px;background:#061821c9;backdrop-filter:blur(12px)}#game button{padding:11px 17px;min-height:42px;cursor:pointer;font-weight:650;touch-action:none;transition:background .16s,color .16s,border-color .16s}#game button:is(:hover,:focus-visible,.active){color:var(--amber);background:#1d343d;border-color:var(--amber)}#game button[aria-pressed=true]{color:var(--aqua);border-color:#76e1d6}#game .gold{background:linear-gradient(120deg,#f7ce8c,#fff1c9 55%,#f7c789);border:1px solid #fff3cb;box-shadow:0 0 28px #ffd58626,inset 0 0 0 3px #4627074a;color:#251e16}#game button.gold:hover{color:#241a0d;background:#fff2cb}#game h1,#game h2,#game p{margin:0}#game small{color:var(--amber);font-size:11px;font-weight:650;letter-spacing:.17em}#ocean,#curtain{position:absolute;inset:0;width:100%;height:100%;touch-action:none}#ocean{cursor:grab}#ocean:active{cursor:grabbing}#curtain{background:linear-gradient(#00152242,transparent 26%,transparent 34%,#02121ba8 72%,#000b13e3)}#game.playing #curtain{background:linear-gradient(#000d18b5,transparent 18%,transparent 72%,#00121aad)}#game.cinema #curtain{background:linear-gradient(#000 5%,transparent 5%,transparent 95%,#000 95%)}#cover,#end,#loading{position:absolute;left:50%;transform:translate(-50%,-50%);top:57%;text-align:center;width:98%;display:flex;flex-direction:column;align-items:center}#loading{top:50%;color:var(--amber)}#emblem{width:min(12vh,125px);color:var(--amber);filter:drop-shadow(0 2px 6px #000)}#cover h1{font:400 clamp(36px,8.1vw,150px)/1.04 'Times New Roman',serif;letter-spacing:.13em;text-indent:.13em;color:#fff4d6;text-shadow:0 3px 24px #140c07b5,0 2px 4px #160b00a1}#cover h2{font-size:clamp(16px,1.7vw,28px);letter-spacing:.36em;text-indent:.36em;font-weight:600;margin:1.2vh 0 0}#cover h2 span{color:var(--amber)}#cover p,#end p{margin:2.7vh 0;color:#eeede2;font-size:clamp(14px,1.24vw,21px);letter-spacing:.06em}#game .start{font-size:17px;letter-spacing:.14em;min-width:240px;padding:15px 28px}#cover small{margin-top:3.3vh;letter-spacing:.13em;color:#ffeacec9}#game #last{margin-top:10px;border:0;background:#01131c7d;font-size:13px}#tools,#commands,#top,#dock,#pads,.actions{display:flex;align-items:center;gap:8px}#tools{position:absolute;top:var(--edge);right:var(--edge)}#game.playing #tools{top:calc(var(--edge) + 56px)}#tools button{padding:7px 12px;font-size:13px;min-height:36px}#tools #full{font-size:21px;line-height:1}#top{position:absolute;left:var(--edge);right:var(--edge);top:var(--edge);align-items:flex-start;justify-content:space-between}#route h2{font-size:clamp(20px,2vw,34px);letter-spacing:-.03em;font-weight:630}#line{height:2px;width:215px;background:#c6e4ef45;margin-top:10px}#line i{display:block;background:var(--amber);height:100%;box-shadow:0 0 5px #fda63d}#prompt,#toastGame{position:absolute;left:50%;transform:translateX(-50%);text-align:center;max-width:90%;width:max-content}#prompt{top:15%;font-size:16px;letter-spacing:.02em}#mission,#toastGame{padding:9px 18px;background:linear-gradient(90deg,transparent,#001521dc 10%,#001521dc 90%,transparent);display:inline-block}#toastGame{bottom:19%;color:#fff2c7}#notes,#song{display:flex;gap:9px;justify-content:center;margin:8px auto}#notes i,#song i{display:grid;place-items:center;width:34px;height:34px;background:#051320af;border:1px solid #fff2bd78;border-radius:50%;font-style:normal;font-size:13px}#game i.filled{background:#184c51;color:white;border-color:#9dffe7}#game i.ai{box-shadow:0 0 13px #1be4d4;border:2px solid #8bf6df}#game i.hot{background:#b26816;box-shadow:0 0 22px #feaf65}#dock,#sail,#steer{position:absolute;bottom:max(var(--edge),env(safe-area-inset-bottom))}#dock{left:50%;transform:translateX(-50%);white-space:nowrap}#pads button{padding:13px 17px}#pads button.active{background:#ffe2a0;color:#211e13}#game kbd{color:var(--amber);margin-right:6px;font:13px ui-monospace,monospace}#game #playAI{border-color:#77d2c5;color:var(--aqua);padding:13px 19px}#sail{right:var(--edge);text-align:right}#sail small{display:block;margin-top:7px;letter-spacing:.06em}#steer{left:var(--edge);display:grid;grid-template-columns:repeat(3,44px);gap:4px}#steer button{padding:4px}#steer button:last-child{grid-column:2}#steer button:first-child,#steer button:nth-child(3){transform:translateY(23px)}#skip{position:absolute;right:var(--edge);bottom:7%}#end{top:68%;text-shadow:0 1px 15px black;background:linear-gradient(0deg,#00111df0,#031626ce 70%,transparent);width:100%;padding:6vh 12px 14vh}#end h2{font-size:clamp(22px,3vw,51px);letter-spacing:-.04em;margin-top:13px}#end p{margin:14px 0 4px}.actions{justify-content:center;flex-wrap:wrap;margin:18px auto}#game dialog{width:min(93vw,490px);background:#081e27f7;border-radius:14px;padding:25px}#game dialog::backdrop{background:#0009}#game dialog p{margin:16px 0;line-height:1.8;color:#d6e2e1}#game dialog h2{margin-top:6px}#game dialog .actions button{font-size:13px;padding:8px}#continue{width:100%}
 @media(max-width:840px){:root{--edge:14px}#game button{padding:9px 11px;font-size:13px}#game small{font-size:10px}#line{width:150px}#sail small{display:none}#game #playAI,#pads button{padding:11px 13px}#steer{grid-template-columns:repeat(3,38px)}#prompt{top:21%;font-size:14px}#mission{padding:8px 22px}#song{gap:3px}#song i{width:23px;height:23px;font-size:11px}}
 @media(max-width:680px){:root{--voyage-lab-bottom:166px}#cover{top:53%}#cover h1{font-size:9.5vw;letter-spacing:.06em}#cover h2{letter-spacing:.22em}#cover small{letter-spacing:0;font-size:9px}#cover p{font-size:13px}#game .start{padding:12px;min-width:200px}#commands{gap:4px}#commands button{padding:8px;min-height:38px}#route small{letter-spacing:.04em;font-size:9px}#route h2{font-size:16px}#line{width:125px}#game.playing #tools{top:59px}#game #tools button{padding:5px 9px;min-height:30px;font-size:12px}#game #full{display:none}#dock{bottom:calc(12px + env(safe-area-inset-bottom));gap:6px}#pads{gap:5px}#game #playAI,#pads button{padding:10px}#game kbd{margin-right:1px}#steer,#sail{bottom:calc(66px + env(safe-area-inset-bottom))}#toastGame{bottom:28%;font-size:13px}#end{top:62%}#song{gap:2px}#song i{width:21px;height:21px}#game .actions button{padding:8px}}
 @media(max-height:530px){#emblem,#cover small,#sail small{display:none}#cover{top:56%}#cover h1{font-size:13vh}#cover h2{font-size:16px}#game .start{padding:9px}#prompt{top:6%;max-width:41%;font-size:12px}#notes i{width:27px;height:27px}#end{top:57%}#game #toastGame{bottom:27%;font-size:12px}#steer{grid-template-columns:repeat(3,34px)}#steer button{min-height:34px}#game #dock kbd{display:none}}
@@ -295,6 +295,38 @@
 }
 @media(max-height:530px){#game #cover{top:57%;max-height:82dvh}#game #cover h1{font-size:7vh}#game #cover .bookMark{margin:1px 0}#game #cover .entry,#game #teach{margin-top:4px}#game #cover button{min-height:32px;padding:5px 10px}}
 @media(max-width:430px){#game #prologue header b{display:none}#game #prologue header{gap:4px;justify-content:space-between}#game #prologue header button{font-size:12px;padding:4px}#game #cover .entry:not(.school) button{padding:6px 7px}}
+/* An annotated field notebook over the same underwater stage. */
+#game #cover{top:53%;max-height:89dvh;overflow:auto;pointer-events:auto;scrollbar-width:thin;word-break:keep-all}
+#game #cover>*{flex-shrink:0}#game #cover h1{font-size:clamp(27px,min(8vw,7.7vh),90px)}#game #cover h1 em{font:inherit}
+#game #cover .short button,#game #cover #teach{margin:0;background:#04222cb0;border-color:#b8e3dd55;font-size:13px;padding:6px 12px}
+#game #cover .school button{font-size:15px;color:#befcf7}#game #cover .entry:not(.school,.short) button{background:#01182587;border-color:transparent;color:#cadddf}
+#game #cover p{margin:1.6vh 0 2.6vh}#game #cover small{margin-top:1.8vh}#game #projectStart{min-width:min(315px,88vw)}
+#game.inStudio #stars,#game.inStudio #keep,#game.inStudio .bkWriting,#game.inStudio #bookTxt{display:none}
+#game.inStudio #journalOpen{margin-left:auto;color:#97fff1;border-color:#67decf}
+#game #journal{width:min(1090px,96vw);height:min(930px,95dvh);max-height:none;max-width:none;padding:0;border:1px solid #cebd90aa;border-radius:16px;overflow:hidden;box-shadow:0 18px 90px #000b;text-shadow:none;user-select:text;background:#061d2a;color:#e8f7f5;font:16px/1.6 system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+#journal::backdrop{background:#02121cd9}#game #journal[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+#journal header,#journal footer{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px clamp(12px,2.3vw,32px)}
+#journal header{color:#ffe2ab;letter-spacing:.05em}#game #journal button{min-height:39px;font-size:14px;line-height:1.4;padding:8px 14px;white-space:normal;letter-spacing:0}
+#game #journal button:disabled{opacity:.56;cursor:not-allowed}#game #journal :focus-visible{outline:3px solid #fbaf52;outline-offset:-3px}
+#jGrid{display:grid;grid-template-columns:212px minmax(0,1fr);min-height:0;border-block:1px solid #bbddd934}
+#jNav,#jPage{min-width:0;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;padding:14px}
+#jNav{background:#0c2c39;display:flex;flex-direction:column;gap:5px}#jNav small,#jPage small{color:#92e9de;font-size:13px;letter-spacing:.04em}#jNav small{padding:10px 8px 4px}
+#game #jNav button{flex-shrink:0;text-align:left;border:1px solid transparent;background:none;padding:9px 10px;color:#def3f2}
+#game #jNav button[aria-current],#game #jNav button:enabled:hover{background:#174752;border-color:#88e2d6;color:#fcffe7}
+#jPage{background:linear-gradient(130deg,#123847,#071e2d 64%);padding:clamp(17px,2.4vw,34px)}
+#game #jTitle{font:bold clamp(21px,2.2vw,32px)/1.35 system-ui,sans-serif;color:#fff0cb;letter-spacing:-.035em;margin:6px 0 10px;outline:none}
+#jPage p{margin:7px 0 14px;color:#cae3e5}#jPage h3{font-size:18px;color:#ffe1a2;margin:19px 0 9px}#jPage .jTarget{color:#91eee4}
+.jPlan{display:grid;grid-template-columns:auto minmax(0,1fr);margin:17px 0;gap:10px 16px;font-size:15px}.jPlan b{color:#a5efeb}
+.jCells{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}.jCells div{display:grid;text-align:center;gap:5px}.jCells b,.jReadings{font-size:14px;color:#b6eae6}
+#game .jCells [aria-pressed=true]{border-color:#f4c999;background:#ffe1ab;color:#07202c;font-weight:700}
+#jPage .jLog,#jPage blockquote{border-left:3px solid #7ad8d0;background:#041925aa;padding:12px 16px;margin:10px 0 15px;font-size:15px;line-height:1.8;font-variant-numeric:tabular-nums}
+.jField{display:block;font-weight:650;margin:18px 0 10px}#jPage textarea{display:block;width:100%;border-radius:8px;border:1px solid #8eaab2;background:#f3f9f6;color:#102733;resize:vertical;margin-top:7px;min-height:74px;font:400 16px/1.55 system-ui;padding:10px;user-select:text;box-sizing:border-box}#jPage textarea::placeholder{color:#53676f}
+#jPage .jFoot,#jHelp{font-size:13px;color:#bfd8df}#journal footer button{flex-shrink:0}#jHelp{text-align:center}
+#journal.visitor #jNav,#journal.visitor #jSave{display:none}#journal.visitor #jGrid{grid-template-columns:1fr}#journal.visitor #jPage{padding:clamp(20px,5vw,65px) max(5vw,12%);font-size:19px}#journal.visitor blockquote{font-size:21px;color:#ffe6af}
+#jSlider{display:block;width:100%;accent-color:#ffd388;min-height:50px}#jPage output{color:#92fff1;font-variant-numeric:tabular-nums}
+#classroom #jTeacher details{margin-top:8px}#classroom #jTeacher summary{color:#a5eee6}
+@media(max-width:740px){#jGrid{grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr)}#jNav{flex-direction:row;padding:6px}#jNav small{display:none}#game #jNav button{padding:6px 10px}#journal.visitor #jGrid{grid-template-rows:minmax(0,1fr)}#journal.visitor #jPage{padding:16px}#game #journal{font-size:15px}#journal header,#journal footer{gap:5px;padding:6px 9px}#journal header{font-size:13px}#game #journal button{padding:7px 8px;font-size:13px}#jHelp{font-size:12px}#journal footer{flex-wrap:wrap}#jHelp{order:-1;width:100%}.jPlan{gap:7px 9px;font-size:14px}#game.inStudio #prologue header b{display:none}#game.inStudio #prologue header{gap:4px;flex-wrap:wrap;margin-left:0}#game.inStudio #journalOpen{margin-left:0}#game #cover .entry{gap:3px}#game #cover .entry:not(.school) button{padding:5px;font-size:12px}}
+@media(max-height:520px){#game #journal{height:99dvh}#journal header,#journal footer{padding:3px 7px}#game #journal button{min-height:30px;padding:4px 8px}#game #cover p{margin:3px 0}}
 </style></head>
 <body>
 <canvas id="ocean" aria-label="수몰 도시와 탐사선 · 드래그로 시점 변경"></canvas>
@@ -303,18 +335,23 @@
  <div id="loading" role="status">수면 아래의 도시를 깨우는 중…</div>
  <section id="cover" hidden>
   <div id="emblem"><svg viewBox="0 0 110 76" stroke="currentColor" fill="none" stroke-width="1.3"><circle cx="55" cy="36" r="27"/><path d="M4 36H28M82 36H106M55 1L75 36L55 71L35 36Z M40 36H70M47 25V47M63 25V47M55 8V64M51 17V55M59 17V55"/></svg></div>
-  <div class="bookMark">공명　/　수몰된 대성당　 ·　 초등 5–6</div>
-  <h1>마이크로비트와 <em>AI</em></h1>
-  <p>같은 빛을 보고도 두 AI는 다르게 판단할까?</p>
-  <button class="start gold" id="openBook">탐구 교재 열기　→</button>
-  <button id="teach">실습 바로 시작　·　최초의 공명</button>
+  <div class="bookMark">공명　/　마이크로비트와 AI　 ·　 초등 5–6</div>
+  <h1><em>빛</em>으로 연주하는 도시</h1>
+  <p>설명서만 보고 친구가 연주할 수 있는 AI 악기를 만들어 봐.</p>
+  <button class="start gold" id="projectStart">6시간 프로젝트 시작　→</button>
   <div class="entry school"><button id="study">수업 이어하기</button><button id="teacher">교사용 안내</button></div>
+  <div class="entry short"><button id="openBook">개념 교재</button><button id="teach">40분 빠른 실습</button></div>
   <div class="entry"><button id="start">빛의 배지로 출항</button><button id="create">AI 공방 · 작품 열기</button><button id="demo">자유 연주</button></div>
   <button id="last" hidden>지난 항해의 곡 듣기</button>
-  <small>2인 1조　 /　 40분　 /　 V2 또는 가상 보드</small>
+  <small>2인 1조　 /　 40분 × 9차시　 /　 V2 또는 가상 보드</small>
  </section>
+ <dialog id="journal" aria-labelledby="jTitle">
+  <header><b>공명　/　빛으로 연주하는 도시</b><button id="jClose">닫기 ×</button></header>
+  <div id="jGrid"><nav id="jNav" aria-label="프로젝트 여정"></nav><div id="jPage"></div></div>
+  <footer><button id="jSave">수업 저장</button><span id="jHelp" role="status"></span><button id="jNext" class="gold"></button></footer>
+ </dialog>
  <section id="prologue" hidden aria-label="최초의 공명">
-  <header><b>공명　<span> /　최초의 공명</span></b><div id="stars" aria-hidden="true"></div><button id="readBook">탐구 교재</button><button id="saveStudy" hidden>수업 저장</button><button id="quiet">소리 끄기</button><button id="leave">표지로</button></header>
+  <header><b>공명　<span> /　최초의 공명</span></b><div id="stars" aria-hidden="true"></div><button id="journalOpen" hidden>제작 노트</button><button id="readBook">탐구 교재</button><button id="saveStudy" hidden>수업 저장</button><button id="quiet">소리 끄기</button><button id="leave">표지로</button></header>
   <div id="sanctum">
    <div id="orbit" aria-hidden="true"><canvas id="aether"></canvas><div id="relic" inert></div></div>
    <div id="echo"><small id="depth"></small><strong id="feedback"></strong></div>
@@ -341,7 +378,7 @@
  <div id="tools" hidden><button id="sound">소리 켜짐</button><button id="full" aria-label="전체 화면">⛶</button></div>
  <div id="toastGame" role="status" hidden></div>
  <button id="skip" hidden>연출 건너뛰기　›</button>
- <section id="end" hidden><small>THE SUNKEN CATHEDRAL</small><h2>도시가 너의 곡을 기억해.</h2><p id="summary"></p><div id="song"></div><div class="actions"><button id="portfolio" class="gold" hidden>팀 발표 카드</button><button id="endBook" hidden>탐구 교재</button><button id="saveEnd" hidden>수업 저장</button><button id="again" class="gold">내 곡 듣기</button><button id="wav">음원 저장</button><button id="download">악보 저장</button><button id="archive">작품 저장</button><button id="record">연주 기록</button><button id="restart">처음으로</button></div></section>
+ <section id="end" hidden><small>THE SUNKEN CATHEDRAL</small><h2>도시가 너의 곡을 기억해.</h2><p id="summary"></p><div id="song"></div><div class="actions"><button id="journalEnd" hidden class="gold">관객 시험</button><button id="portfolio" class="gold" hidden>팀 발표 카드</button><button id="endBook" hidden>탐구 교재</button><button id="saveEnd" hidden>수업 저장</button><button id="again" class="gold">내 곡 듣기</button><button id="wav">음원 저장</button><button id="download">악보 저장</button><button id="archive">작품 저장</button><button id="record">연주 기록</button><button id="restart">처음으로</button></div></section>
  <div id="saveWarning" role="status" hidden>탭 보관 불가 · 수업 저장으로 파일을 받아 줘.</div>
  <dialog id="book" aria-labelledby="bookHeading">
   <header><b>공명　/　탐구 교재</b><span id="bookCount"></span><button id="bookClose">닫기</button></header>
@@ -3105,6 +3142,7 @@ function arrange(){
 }
 function setup(){
  $('routeBook').hidden=$('endBook').hidden=$('boardRoute').hidden=$('portfolio').hidden=$('saveRoute').hidden=$('saveEnd').hidden=!course;game.classList.toggle('own',own);$('console').hidden=!own;$('dock').hidden=own;$('tune').hidden=!own;
+ $('train').hidden=!!journey;if(journey)$('tune').hidden=$('portfolio').hidden=$('endBook').hidden=true;
  $('playAI').hidden=true;$('archive').hidden=$('record').hidden=!own;
  $('guide').textContent=course?'다리마다 문제를 풀고 센서로 네 음을 연주해. 같은 신호는 한 번만 울려. 마지막 다리에서는 첫 음 뒤에 선택한 버튼으로 쉬어 봐. 공방에서 작품 자체를 바꾸면 자유 항해로 전환돼.':own?'빛의 고리에 도착하면 센서 상태를 바꿔 네 음을 연주해. 같은 값을 유지하면 다시 울리지 않아. 친구 시험에서 판정을 확인하고 공방에서 고친 뒤 이 자리로 돌아올 수 있어. 실물 V2는 공방 USB에서 실측과 출력을 선택해.':'고리마다 1·2·3 또는 북·현·종으로 네 음을 연주해. AI 공방에서 만든 악기로 바꾸면 그때부터 작품이 낸 음만 기록해.';
 }
@@ -3200,7 +3238,7 @@ $('resume').onclick=()=>{$('analysis').close();thaw();listen()};
 $('analysis').oncancel=e=>{e.preventDefault();$('resume').click()};
 $('archive').onclick=()=>{const error=fusion.api.save();if(error)notify(error)};
 $('record').onclick=()=>saveFile(new Blob([JSON.stringify({format:'resonance-song/1',song},null,2)],{type:'application/json'}),'json');
-function cover(){classSave();book.leave();course=null;courseModel='';fusion.api.shutdown();stopLab();own=false;setup();score.stopReplay();score.pause(true);playTime=-1;paused=false;mode('cover');$('start').firstChild.textContent=fusion.api.showcase?'빛의 배지로 출항　':'내 악기로 출항　'}
+function cover(){classSave();book.leave();studio.clear();course=null;courseModel='';fusion.api.shutdown();stopLab();own=false;setup();score.stopReplay();score.pause(true);playTime=-1;paused=false;mode('cover');$('start').firstChild.textContent=fusion.api.showcase?'빛의 배지로 출항　':'내 악기로 출항　'}
 $('homeward').onclick=()=>{if(!song.length||confirm('현재 항해를 마칠까? 공방 작품은 유지돼.')){settings.close();cover()}};
 
  // Guided controls for the same project that sails. Only the presentation lives here.
@@ -3232,7 +3270,7 @@ function resumeLesson(data){
  };
  const attempt=fn=>()=>{try{fn()}catch(e){hint(e.message,true)}};
  const action=(id,fn)=>$(id).onclick=attempt(fn);
- const gateNext=(text,fn,ok=true)=>{next.textContent=text;next.disabled=!ok;next.onclick=attempt(fn)};
+ const gateNext=(text,fn,ok=true)=>{next.textContent=text;next.disabled=!ok;next.onclick=attempt(()=>{if(!journey||!studio.intercept(step,adding,model.version))fn()})};
  const name=id=>model.groups.find(g=>g.id===id)?.name||'보류';
  const spark=(i,play=true)=>{burst=performance.now();timbre=i;flash=.86;pulse=[0,-62,0];if(play)score.note(i)};
  function sync(){
@@ -3360,6 +3398,7 @@ function resumeLesson(data){
   else if(n===4)exam();
   else workshopFinal();
   if(step)refresh(lab.state());
+  if(journey)studio.lesson(step,()=>[lab.state(),physical]);
   classSave();
   $('objective').focus({preventScroll:true});$('lesson').scrollTop=hub.scrollTop=0;
  }
@@ -3522,7 +3561,7 @@ function resumeLesson(data){
   stopLab();lab.bind(lights);info=fusion.api.info();voicesNow=fusion.configure(info.p);
   voicesNow.forEach((v,i)=>v.pick.n=voicesPicked[i]);fusion.api.mappingChanged();
   hint(!bothPlayable?'두 이름이 잘 구분되지 않아. 예시 보충에서 두 무리를 멀리 띄워 줘.':
-   played.size?'연주 기록을 이어 왔어. 한 번 더 연주하거나 출항해 보자.':'LED는 보드에, 음악은 PC에서 울려. 빛을 바꿔 한 음 이상 연주해 봐.');
+   journey&&bothPlayable&&played.size<2?'두 신호를 모두 울려 봐. 밝기를 바꾼 뒤 첫 음 확인 문구가 뜨면 반대쪽으로 바꿔 줘.':played.size?'연주 기록을 이어 왔어. 한 번 더 연주하거나 출항해 보자.':'LED는 보드에, 음악은 PC에서 울려. 빛을 바꿔 한 음 이상 연주해 봐.');
   next.disabled=!bothPlayable||!played.size;perform();
  }
  function perform(){
@@ -3534,7 +3573,7 @@ function resumeLesson(data){
    preview=values.light==null?'입력 대기':i<0?'판단 보류 · 무음':`${model.groups[i].name}　→　${lights[i]} · ${instruments[n]}`;
    if(loops(voicesNow[i]?.id||'',ms,values.light==null)&&i>=0){
     if(!played.has(i)){played.add(i);classSave()}
-    spark(n);if(!bothPlayable)return;next.disabled=false;hint(played.size===2?'두 신호가 모두 울렸어. 이제 도시에서 네 곡을 만들자!':'첫 음이 울렸어! 다른 밝기도 연주해 볼래?');
+    spark(n);if(!bothPlayable)return;next.disabled=false;hint(played.size===2?'두 신호가 모두 울렸어. 이제 도시에서 네 곡을 만들자!':'첫 음이 울렸어! 반대쪽 밝기도 연주해 봐.');
    }
   });
  }
@@ -3650,7 +3689,7 @@ function courseHud(){
  $('challenge').hidden=!needsTrial();
  if(!course||gate===3||wait>0)return;
  const message=needsTrial()?'다리의 문제를 풀어 줘':!arrived()?(auto?`다음 다리 · ${gateNames[gate]}`:'▲ 전진 · 빛의 고리로 이동'):needRest()?`${course.button.toUpperCase()} 버튼을 0.5초 눌러 쉼을 만들어 봐`:song.length===9?'쉼 성공! 버튼을 놓고 세 음을 이어 줘':gate===2&&song.length===8?'빛을 바꿔 첫 음을 내고 잠깐 멈춰 봐':'빛을 가렸다 열어 두 소리를 번갈아 내 봐';
- $('mission').textContent=message;
+ $('mission').textContent=journey&&gate===0&&!needsTrial()?studio.targetHint()+' · '+message:message;
 }
 function resetRest(){silenceAt=restFrame=null}
 function senseRest(r,values,ms){
@@ -3688,6 +3727,7 @@ function drawTrial(){
  $('trialTitle').textContent=gateNames[gate];$('trialIndex').textContent=`${zones[gate]}  /  ${gate+1} · 3     AI v${m.version}`;
  const line=(text,tag='p')=>{const el=$el(tag,text);body.append(el);return el};
  const actions=()=>{const row=line('','div');row.className='actions';return row};
+ if(journey&&gate===0)line('8차시 · 첫 네 음 목표　'+journey.motif.map(i=>instruments[course.seed.voicesPicked[i]]).join(' → '));
  const warn=$('trialError');warn.textContent='';
  function button(row,id,title,fn,gold=false){
   const b=$el('button',title);b.id=id;b.classList.toggle('gold',gold);row.append(b);
@@ -3816,7 +3856,7 @@ const classroom=(()=>{
   return details;
  }
  function teacher(){
-  const {dialog,main,foot}=open('수업용 도움말','공명　 /　 초등 5·6학년　 ·　 2인 1조');
+  const {dialog,main,foot}=open('빛으로 연주하는 도시 · 교사 안내','공명　 /　 초등 5·6학년　 ·　 2인 1조');
   // Fixed instructional copy only. Never interpolate student or Lab text here.
   main.innerHTML=`
    <section class="cl-intro">
@@ -3828,7 +3868,7 @@ const classroom=(()=>{
     <div class="cl-ends"><span>0 · 가리기</span><span>255 · 비추기</span></div>
     <p>지금은 숫자만 바뀌어요. 튜토리얼에서는 우리가 이름을 붙인 예시로 PC가 빛을 분류하는 법을 배워요.</p>
    </section>
-   <section><h3>40분 운영안</h3>
+   <section><h3>선택 · 40분 빠른 실습 운영안</h3>
     <p><b>도달 목표</b>　센서의 숫자와 AI의 판단을 구별하고, 예시를 바꾸기 전후의 판단을 한 가지 근거로 설명합니다. 완주보다 설명을 먼저 평가합니다.</p>
     <p><b>연주자</b>는 빛과 버튼을 조절하고, <b>관찰자</b>는 판단을 보기 전에 예상과 이유를 말하고 실제 결과를 기록합니다. 짝 시험 전과 다리 2에서 역할을 바꿉니다.</p>
     <ol class="cl-time">
@@ -3861,13 +3901,30 @@ const classroom=(()=>{
     <p><b>같은 빛에서 더 맞으면 다른 교실에서도 잘할까?</b> 시험 결과를 보고 고쳤어요. 학습과 보완에 쓰지 않은 새 빛을 따로 확인해야 합니다. 일치 수가 줄거나 같아도 이유를 탐색하세요.</p>
     <p><b>소리가 안 나면 모두 AI 때문일까?</b> 판단 보류, 같은 신호 유지, 사람이 정한 버튼 쉼은 다릅니다. 화면의 판단과 버튼을 함께 살펴보세요.</p>
    </details>`;
+  const plan=el('section');plan.id='jTeacher';
+  plan.append(el('h3','한 작품으로 6시간 · 9차시 × 40분'),
+   el('p','의뢰: 처음 온 친구도 설명서만 보고 네 칸을 연주할 수 있는 빛 악기를 만듭니다. 센서 → 예시 → AI 판단 → 사람이 정한 출력 → 관객 반응을 한 작품에서 추적하세요.'),
+   el('p','쉬는 시간 별도. 두 명에 PC 한 대와 이어폰, 가상 보드 또는 V2 한 대. 처음에는 작은 음량으로 두세요. 조작자와 관찰자를 매 차시 바꿉니다. 1~3, 4~6, 7~9차시를 120분씩 나눠도 됩니다.'),
+   el('p','첫 시간은 프로젝트 시작 → 보드 선택. 이후에는 수업 이어하기. 매 차시 마지막 10분에 노트 한 줄을 확인하고 수업 저장을 눌러 차시가 표시된 파일을 팀별 폴더에 보관하세요. 다음 차시로 넘어가기 전 저장했으면 노트에서 바로 이어갑니다. 복귀는 가상으로 시작하며 USB는 다시 연결합니다.'));
+  stations.forEach((st,i)=>{
+   const block=el('details');block.append(el('summary',`${i+1}차시　${st.name}`),el('h3',st.question));
+   st.tasks.forEach((s,k)=>block.append(el('p',['0–5분','5–30분','30–40분'][k]+'　'+s)));
+   for(const [label,key] of [['발문','ask'],['막히면','assist'],['먼저 마치면','stretch'],['확인할 근거','proof']])block.append(el('p',label+'　'+st[key]));
+   plan.append(block);
+  });
+  plan.append(el('h3','교차 시험과 발표 운영'),el('p','10팀이면 이웃 두 팀씩 5쌍으로 묶습니다. 8차시와 9차시에 같은 관객이 같은 자리에서 가상 빛 막대를 씁니다. 제작자는 말하지 않고 관찰합니다. 9차시 마지막 10분은 두 팀씩 동시에 대조 발표(각 2분), 질문 2분, 카드·수업 파일 저장 4분입니다.'),
+  el('p','평가 · 센서와 AI의 차이, 시험값 분리와 v1·v2 대조, AI와 사람이 정한 쉼 구분, 관객 두 번의 근거와 수정 이유를 각각 설명함 / 도움받아 설명함 / 다시 시도로 표시하세요. 일치 수 자체는 점수가 아닙니다.'),
+  el('p','결석·기기 문제: 짝의 최신 수업 파일에서 이전 노트를 먼저 읽습니다. USB가 안 되면 가상으로 바꾸고 측정 출처를 확인하세요. 관객을 구하기 어려우면 교사가 처음 보는 관객 역할을 합니다. 제출은 발표 카드(TXT 또는 인쇄)와 수업 저장 파일입니다.'));
+  const quick=el('details');quick.append(el('summary','선택 · 40분 빠른 실습 운영안'));
+  const intro=main.querySelector('.cl-intro'),short=intro.nextElementSibling;
+  quick.append(short);main.append(quick);main.prepend(plan);
   const range=main.querySelector('#classLight');
   range.oninput=()=>{
    main.querySelector('output').value=range.value;
    main.querySelector('.cl-intro').style.setProperty('--light',String(Number(range.value)/255));
   };
   main.append(rubric());
-  foot.append(el('span','첫 수업은 가상 보드로도 충분합니다.'),button('탐구 교재 열기 →',()=>{
+  foot.append(button('프로젝트 시작 →',()=>{dialog.close();document.getElementById('projectStart').click()}),button('개념 교재 열기',()=>{
    dialog.close();document.getElementById('openBook').click();
   },'gold'));
   dialog.showModal();
@@ -3931,7 +3988,7 @@ const classroom=(()=>{
   scoreStrip(article,data.song);
   if(m){
    const counts=list(m.trained).map((rows,i)=>`${clean(m.groups?.[i]?.name,40)||'분류 '+(i+1)} ${list(rows).length}개`);
-   article.append(el('p',counts.length?`첫 모델 ${v(m.version)} 학습 예시　·　${counts.join(' / ')}`:'첫 모델의 학습 기록이 없어요.'));
+   article.append(el('p',counts.length?`최종 모델 ${v(m.version)} 학습 예시　·　${counts.join(' / ')}`:'첫 모델의 학습 기록이 없어요.'));
   }
   if(!m&&!gates.length){article.append(el('p','빛 시험 기록이 없어요. 어떤 소리를 어떤 순서로 골랐는지 소개해 보세요.'));return}
   article.append(el('h3',blocks.some(b=>b.paired)?'같은 입력으로 다시 비교했어요':'우리의 시험 기록'));
@@ -3994,6 +4051,16 @@ const classroom=(()=>{
   const privacy=el('p','교재에 쓴 탐구 기록도 함께 제출돼요. 본명·학교·연락처는 쓰지 않아요. 별명을 지우면 카드에는 익명으로 표시돼요. 여기서 고친 별명과 성찰은 닫으면 사라지니 먼저 카드를 저장하세요.');
   privacy.id='classPrivacy';
   const article=el('article');article.append(el('h3',title,'cl-title'));report(article,data);
+  if(journey?.finished){
+   privacy.textContent='9차시 성찰과 별명은 제작 노트에서 가져왔어요. 개인 정보가 없는지 확인하고 카드와 수업 파일을 따로 저장하세요.';
+   reflection.value=journey.notes[8];reflection.readOnly=team.readOnly=true;
+   article.append(el('h3','빛으로 연주하는 도시 · 처음과 마지막'),el('p',studio.evidence(0)[0]),el('p',studio.evidence(7)[0]),el('p',studio.evidence(8).at(-1)));
+   stations.forEach((st,i)=>{
+    article.append(el('h3',`${i+1}차시 · ${st.name}`));
+    for(const line of studio.evidence(i))article.append(el('p',line));
+    if(i!==8)article.append(el('p',(i===6?'처음 설명서':'팀 기록')+'　'+journey.notes[i]));
+   });
+  }
   if(data.reflections?.length){
    article.append(el('h3','우리 탐구 기록'));
    for(const line of data.reflections)article.append(el('p',clean(line,150)));
@@ -4039,7 +4106,7 @@ function packet(){
  const project=fusion.api.info().p;
  if(course&&(JSON.stringify(project)!==courseModel||$('arrange').open||!$('workshop').hidden))return null;
  const route=course?{course,notes:song.map(({i,at,ai,gap,signal})=>({i,at,ai,gap,signal})),distance:d,picks:voicesNow.map(v=>v.pick.n)}:null;
- return {format:checkpointKey,project,history:[],lesson,route,book:book.pack()};
+ return {format:checkpointKey,project,history:[],lesson,route,book:book.pack(),...(journey?{journey}:{})};
 }
 function classSave(){
  if(phase==='prologue')$('saveStudy').hidden=!lessonPack();
@@ -4051,6 +4118,7 @@ function readPacket(text){
  const data=fusion.api.inspect(text),{project:p,lesson,route}=data;
  if(data.book!==undefined&&!book.valid(data.book))throw Error();
  if(data.format!==checkpointKey||data.history.length||!!lesson===!!route)throw Error();
+ validateJourney(data);
  if(lesson){if(!validLesson(lesson,p))throw Error();return data}
  const {course:c,notes,distance,picks}=route,{seed,gates,extra,ready,button}=c;
  if(seed.step!==5||!seed.played.length||!Array.isArray(notes)||notes.length>12||!Array.isArray(picks)||picks.length!==2||picks[0]===picks[1]||!picks.every(i=>[0,1,2].includes(i)))throw Error();
@@ -4091,11 +4159,14 @@ function readPacket(text){
  }
  return data;
 }
-function downloadStudy(text){saveFile(new Blob([text],{type:'application/json'}),'resonance.json')}
+function downloadStudy(text){
+ const {journey:j,lesson:l}=JSON.parse(text),name=j?'공명-'+(studio.stage(j,l)+1)+'차시'+(j.finished?'-완성':''):undefined;
+ saveFile(new Blob([text],{type:'application/json'}),'resonance.json',name);
+}
 function saveStudy(){
  try{
   const text=JSON.stringify(packet());readPacket(text);
-  downloadStudy(text);classSave();
+  downloadStudy(text);classSave();return true;
  }catch{alert('수업을 저장하지 못했어. 공방에서 작품이 바뀌었는지 확인해 줘. 이전 이어하기는 남아 있어.')}
 }
 for(const id of ['saveStudy','saveRoute','saveEnd','saveTrial'])$(id).onclick=saveStudy;
@@ -4106,7 +4177,7 @@ function restoreStudy(text){
  let data;
  try{data=readPacket(text)}catch{$('resumeStatus').textContent='열 수 없는 수업이야. 공명 수업 저장 파일(.resonance.json)을 골라 줘.';return}
  if(!keepOrReplace(text)||!fusion.api.resumeProject(data))return;
- book.reset(data.book);resumeBox.close();
+ studio.load(data.journey);book.reset(data.book);resumeBox.close();
  if(data.lesson)resumeLesson(data.lesson);
  else{
   const {course:saved,notes,distance,picks}=data.route;
@@ -4123,7 +4194,7 @@ $('study').onclick=()=>{
  let text=null,msg='이 탭에 저장된 수업이 없어.';
  try{
   text=sessionStorage.getItem(checkpointKey);
-  if(text){const data=readPacket(text);msg=data.lesson?`최초의 공명 · 미션 ${data.lesson.step} / 5`:`${data.project.name} · ${data.route.notes.length} / 12음`}
+  if(text){const data=readPacket(text);msg=data.journey?`빛으로 연주하는 도시 · ${studio.stage(data.journey,data.lesson)+1} / 9차시${data.journey.finished?' · 완성':''}`:data.lesson?`최초의 공명 · 미션 ${data.lesson.step} / 5`:`${data.project.name} · ${data.route.notes.length} / 12음`}
  }catch{msg='탭 기록을 열 수 없어. 저장한 파일을 선택해 줘.';text=null}
  $('resumeStatus').textContent=msg;$('backupStudy').hidden=$('localStudy').hidden=!text;
  $('localStudy').onclick=()=>restoreStudy(text);$('backupStudy').onclick=()=>downloadStudy(text);resumeBox.showModal();
@@ -4142,7 +4213,7 @@ $('wipeStudy').onclick=()=>{
  if(!confirm('다음 팀을 위해 이 탭의 수업과 지난 곡을 지우고, 공방에 열린 작품도 닫을까?\n필요한 건 먼저 저장해 줘. 다운로드와 따로 저장한 공방 작품은 남아.'))return;
  // Never erase the checkpoint when the editor's unsaved-work prompt is cancelled.
  if(!fusion.api.closeForNextTeam())return;
- book.reset();lessonSession.clear();score.stopReplay();playTime=-1;last=[];song=[];opened=[];gate=d=ending=0;
+ studio.clear();book.reset();lessonSession.clear();score.stopReplay();playTime=-1;last=[];song=[];opened=[];gate=d=ending=0;
  info=snapshot=transition=null;voicesNow=[];keysNow=[];
  for(const id of ['song','notes','summary','instrumentTitle','routing','trace','exam','question','knobs'])$(id).replaceChildren();
  $('start').firstChild.textContent='빛의 배지로 출항　';$('last').hidden=$('saveWarning').hidden=true;
@@ -4299,9 +4370,368 @@ const book=(()=>{
  $('bookClose').onclick=()=>box.close();
  $('bookLab').onclick=()=>{box.close();if(phase==='cover')$('teach').click();else if(phase==='end')$('portfolio').click();else if(settings.open)settings.close()};
  for(const id of ['openBook','readBook','routeBook','endBook'])$(id).onclick=open;
- return {valid,reset,pack:()=>data,reflections:()=>data.notes.map((n,i)=>n.trim()?topics[i][0]+' · '+n.trim():'').filter(Boolean),
+ return {valid,reset,comparison:()=>predict(120).join(' / '),pack:()=>data,reflections:()=>data.notes.map((n,i)=>n.trim()?topics[i][0]+' · '+n.trim():'').filter(Boolean),
   leave(){if(live())reset()},open};
 })();
+
+const stations = [
+  {
+    name: '네 칸의 의뢰',
+    question: '처음 온 친구에게 네 번의 빛으로 어떤 마음을 전할까?',
+    brief: '잠든 도시에서 첫 의뢰가 왔어. 처음 온 친구가 설명서만 보고 빛 신호 네 개를 차례로 연주할 수 있는 악기를 만들어 줘.',
+    tasks: [
+      '가상 보드나 준비된 실물 V2를 골라. 의뢰를 읽고 각자 도시의 어느 곳에 어떤 친구가 처음 왔는지 이야기해 봐.',
+      '한 명은 주먹을 쥐면 어두움, 펴면 밝음으로 네 박을 보여 줘. 짝은 따라 하고 어떤 느낌인지 말해. 역할을 바꿔 두 번째 안도 해 보자. 누구에게 무엇을 전할지 정하고, 두 신호를 모두 써서 목표 네 칸을 직접 채워.',
+      '짝이 왼쪽부터 한 칸씩 짚으면 네가 손으로 연주해. 서로 바꿔 한 번 더 맞춰 보고, 고른 순서와 까닭을 옆 팀에 소개한 뒤 수업을 저장해.'
+    ],
+    prompt: '어떤 친구에게 무슨 느낌을 주려고 이 순서로 골랐어?',
+    example: '처음 __에 온 친구가 __을 느끼도록 마지막 두 칸을 __로 정했어.',
+    ask: '말로 도와줄 수 없다면, 나중에 친구가 연주에 성공했는지 무엇과 무엇을 비교하면 될까?',
+    assist: '도시 입구에서 반기는 장면과 안개 속에서 길을 알려 주는 장면을 제안한다. 첫 칸과 끝 칸부터 짝이 하나씩 고르게 한다.',
+    stretch: '가운데 한 칸만 바꾼 두 안을 손으로 보여 준다. 뜻을 모르는 친구가 어느 쪽을 더 잘 기억해 따라 하는지 확인한다.',
+    proof: '두 신호로 직접 채운 목표 네 칸, 처음 온 친구와 전하려는 느낌, 특정 칸을 고른 이유.'
+  },
+  {
+    name: '빛을 재는 손',
+    question: '같은 자리에서 빛을 가렸다가 손을 떼면 빛 숫자는 매번 어떻게 바뀔까?',
+    brief: '관측소에 불이 들어왔어. 빛과 기울기와 소리를 느끼는 센서를 깨워 악기에 쓸 숫자를 찾아보자.',
+    tasks: [
+      '교재 01에서 손으로 가리기와 손 떼기를 해 봐. 숫자가 어느 쪽에서 더 클지 먼저 말하고 실습으로 돌아와.',
+      '실습에서 빛·기울기·소리 막대를 하나씩 움직여 세 센서를 깨워. 실물은 앞면 가리기, 좌우로 기울이기, 박수 치기를 해. 한 명이 빛을 낮추고 높이면 짝은 앱에서 가림과 열림 값을 한 번씩 직접 찍어 기록해. 역할을 바꿔 가며 세 쌍을 모아.',
+      '가림 세 값과 열림 세 값을 번갈아 읽어. 차이가 가장 작은 한 쌍을 찾아 그때 손이나 막대가 어디 있었는지 말하고 여섯 값을 확인해 수업을 저장해.'
+    ],
+    prompt: '세 쌍 중 한 쌍을 골라 가렸을 때와 열었을 때의 차이를 어떻게 설명할래?',
+    example: '__번째에 가림은 __, 열림은 __였어. __하니 빛 숫자가 __했어.',
+    ask: '지금 센서가 알려 준 건 숫자일까, ‘어두움’이라는 이름일까? 기울여서 바뀐 숫자도 빛일까?',
+    assist: '교재 그림이 아닌 실습 화면에서 기록한다. 실물은 보드를 평평하게 두고 앞면만 덮는다. 가상은 빛 막대의 양 끝에서 먼저 변화를 확인한다.',
+    stretch: '기록한 가림과 열림 사이에 올 값을 예상한다. 손으로 반만 가리거나 막대를 중간에 놓고 두 사람이 번갈아 실제 값을 읽어 비교한다.',
+    proof: '세 센서의 반응, 앱에서 직접 기록한 가림 3회와 열림 3회, 같은 회차의 두 숫자를 근거로 한 설명.'
+  },
+  {
+    name: '빛에 붙인 이름',
+    question: '다른 자리의 빛도 구별하려면 어떤 예시를 모아야 할까?',
+    brief: '빛의 저장고에 숫자만 가득해. 우리가 숫자마다 붙인 이름, 곧 라벨이 AI가 배울 예시가 돼.',
+    tasks: [
+      '교재 02에서 같은 수가 다섯 번 나온 모둠과 다른 수를 모은 모둠을 비교해. 우리 여섯 값 중 어디까지 어두움이라 부를지 정해.',
+      '실습에서 한 명은 손의 높이나 빛 막대를 바꾸고 짝은 숫자와 이름을 소리 내 읽고 해당하는 +를 눌러. 어두움 3개와 밝음 2개를 모은 뒤 역할을 바꿔 각각 5개까지 채워. 두 무리 사이에 아직 쓰지 않은 빛도 남겨 둬.',
+      '빛의 분포에서 두 무리가 가장 가까운 곳을 짚어. 기준과 다른 점은 없는지 서로 확인하고, 예시 열 개와 우리 기준을 소개한 뒤 학습 전에 수업을 저장해.'
+    ],
+    prompt: '우리 팀은 어떤 기준으로 두 이름을 붙였는지 실제 예시로 설명할래?',
+    example: '우리는 __을 기준으로 나눴어. 빛 __에는 어두움, 빛 __에는 밝음을 붙였어.',
+    ask: '숫자가 조금 달라도 같은 이름으로 묶은 두 점을 찾아볼까? 둘의 공통점은 뭐야?',
+    assist: '이미 모은 수에서 3칸 이상 떨어진 값을 찾는다. 실물에서 범위가 좁으면 1칸 모드를 쓰고, 방금 잘못 붙인 이름은 그 줄의 ↶로 되돌린다.',
+    stretch: '교재 02의 두 모둠과 우리 팀에서 어두움의 최댓값과 최솟값 차이를 각각 구한다. 어느 모둠이 더 다양한 밝기를 담았는지 비교한다.',
+    proof: '서로 다른 빛에 직접 붙인 어두움 5개와 밝음 5개, 두 무리에서 한 값씩 골라 설명한 분류 기준.'
+  },
+  {
+    name: '같은 빛 두 답',
+    question: '똑같은 빛 숫자를 보고도 두 AI의 답이 다를 수 있을까?',
+    brief: '관측소에 서로 다른 예시로 배운 두 모델이 있어. 우리 예시 열 개로도 첫 모델 v1을 깨워 보자.',
+    tasks: [
+      '두 무리 사이에서 가르친 적 없는 빛 하나를 골라. 각자 어느 쪽과 더 닮았는지 예상하고 근처의 점을 짚어 이유를 말해.',
+      '‘내 데이터로 AI 학습하기’를 누르고 새 빛으로 ‘이 빛은 어떻게 보여?’를 한 번 이상 눌러. 짝과 양쪽의 가까운 예시 세 개씩을 읽어. 역할을 바꿔 교재 03에서 빛 120에 대한 가·나의 답이 같을지 예상한 뒤 확인해. 막대를 옮겨 답이 같은 곳도 찾아.',
+      '한 명은 빛 120에서 가·나의 답을, 짝은 실습에서 질문한 빛과 우리 모델의 답을 말해. 무엇을 다르게 배웠는지 점을 보며 설명하고 시험 전에 수업을 저장해.'
+    ],
+    prompt: '빛 120에서 가와 나의 판단이 달랐던 까닭을 두 모델의 예시로 어떻게 설명할래?',
+    example: '빛 120에서 가 모델의 답은 __, 나 모델의 답은 __이야. 120 근처의 예시 이름이 __해서 그래.',
+    ask: '빛 숫자와 비교 방법은 같은데, 120 옆에 있는 점의 이름은 두 모델에서 어떻게 달라?',
+    assist: '교재 03에서 가의 130과 나의 110에 붙은 이름부터 읽는다. 우리 모델의 비율은 정답률이 아니라 닮은 정도이며 비슷하면 판단을 보류할 수 있다.',
+    stretch: '교재 03에서 막대를 양 끝부터 120 쪽으로 옮겨 두 답이 같을 때와 다를 때의 숫자를 한 개씩 찾는다. 실습에서 이미 질문한 값으로도 세 모델의 답을 비교한다.',
+    proof: 'v1에 직접 질문한 새 빛과 판단, 교재 03의 예상과 확인 결과(120에서 가는 밝음, 나는 어두움), 예시 차이에 대한 설명.'
+  },
+  {
+    name: '짝의 첫 시험',
+    question: '짝이 뜻한 신호와 첫 모델의 판단은 어떤 빛에서 같거나 다를까?',
+    brief: '안개 회랑에선 빛이 전과 달라 보여. 가르칠 때 쓴 숫자를 빼고 짝이 직접 첫 시험을 내자.',
+    tasks: [
+      '교재 04를 읽어. 예시와 이미 질문한 빛을 왜 빼는지 서로 설명하고, 지난번 빛을 조절한 사람이 이번엔 기록을 맡아.',
+      '‘다른 장소에서 시험하기’로 가. 짝이 어두움이나 밝음을 먼저 말하고 새 빛을 만들면 기록자는 짝이 말한 쪽으로 시험해. 세 번 뒤 역할을 바꿔. 두 이름을 모두 쓰고 중간 밝기도 섞어 총 5~8개를 시험해. 아직 새 예시는 넣지 마.',
+      '표에서 한 줄씩 골라 빛, 친구의 뜻, v1의 답을 읽어. 판단 보류는 일치로 세지 않아. 다음에 더 살필 빛을 정하고 첫 시험표에서 멈춰 수업을 저장해.'
+    ],
+    prompt: '첫 시험표에서 다시 살펴보고 싶은 한 줄을 고른 이유는 뭐야?',
+    example: '빛 __에서 짝은 __, v1은 __이었어. __해서 이 빛 근처를 더 살펴보고 싶어.',
+    ask: 'AI의 답부터 보고 짝의 뜻을 바꾸면 이 시험으로 무엇을 알 수 없게 될까?',
+    assist: '버튼은 AI가 낼 것 같은 답이 아니라 짝이 먼저 말한 이름이다. 실물 값이 흔들리면 ‘지금 빛 고정’을 쓴다. 모두 맞아도 중간에 가까운 한 줄을 고른다.',
+    stretch: '시험이 8개 미만이면 가장 자신 있는 빛과 헷갈리는 빛 중 남은 횟수만큼 더 시험한다. 8개라면 양 끝과 중간의 결과를 나눠 일치 수와 전체 수를 비교한다.',
+    proof: '친구의 뜻 두 종류가 담긴 v1 시험 5~8개, 일치 수와 살펴볼 한 줄. 새 예시를 추가하기 전 상태.'
+  },
+  {
+    name: '다시 배운 빛',
+    question: '예시를 두 개 더 가르치면 같은 시험에서 무엇이 달라질까?',
+    brief: '안개 회랑의 첫 시험표가 남아 있어. 시험 문제는 그대로 두고 AI가 배울 예시만 바꿔 보자.',
+    tasks: [
+      '첫 시험표에서 고른 빛을 짚어. 그 근처에 어떤 이름의 예시를 더하면 좋을지 각자 하나씩 제안하고 결과를 예상해.',
+      '‘새 예시로 다시 가르치기’를 눌러. 시험값과 이미 질문한 값은 남겨 두고, 한 명이 다른 새 빛을 만들면 짝은 이름을 붙여. 역할을 바꿔 하나 더 보태. ‘다시 학습하고 비교하기’를 눌러 같은 표의 v1과 v2를 줄마다 읽어.',
+      '각자 한 줄씩 맡아 처음과 나중의 판단을 말하고 전체 일치 수도 비교해. 낯선 빛은 항해 때 따로 시험하기로 하고 비교표에서 수업을 저장해.'
+    ],
+    prompt: '새 예시 두 개를 보탠 뒤 같은 시험 한 줄에서 v1과 v2의 답은 어땠어?',
+    example: '빛 __에서 짝의 뜻은 __이었어. v1은 __, v2는 __이라서 판단이 __했어.',
+    ask: '일치한 개수가 같으면 모든 줄의 판단도 같을까? 이 표만 보고 다른 교실에서도 잘 맞는다고 말할 수 있을까?',
+    assist: '시험값 자체가 아닌 가까운 새 숫자를 찾게 한다. 판단이 그대로이거나 일치 수가 줄어도 다시 고치지 말고 한 줄을 왼쪽부터 읽게 한다.',
+    stretch: '표를 ‘둘 다 일치·v1만 일치·v2만 일치·둘 다 불일치’로 나눠 손가락으로 센다. 두 버전의 일치 수를 각각 다시 계산해 화면과 대조한다.',
+    proof: '시험과 겹치지 않는 추가 예시 2개, 같은 빛에 대한 짝의 뜻과 v1·v2 판단, 전후 일치 수와 새 시험이 필요한 이유.'
+  },
+  {
+    name: '빛 악기 공방',
+    question: '친구가 두 소리를 구별하고 목표 순서대로 연주하려면 어떤 안내가 필요할까?',
+    brief: '선착장에 북과 현, 종 소리와 LED 그림이 도착했어. 빛을 나누는 일은 AI가, 어떤 소리를 낼지 정하는 일은 우리가 맡아.',
+    tasks: [
+      '목표 네 칸을 다시 읽어. 교재 05에서 B를 눌렀다 놓아 보고, 같은 밝음인데도 소리 표시가 바뀌는 까닭을 짝과 말해.',
+      '‘악기 만들기’에서 어두움과 밝음에 서로 다른 소리와 LED 그림을 골라. 한 명은 빛을 낮췄다 높이고 짝은 LED와 PC 소리를 확인해. 역할을 바꿔 두 소리를 모두 울려 보고 각각 잘 울린 빛 숫자를 찾아. 악기 이름도 붙여.',
+      '두 숫자와 네 칸 순서를 넣어 친구용 설명서를 써. 짝은 글만 읽고 막대를 옮길 위치를 차례로 짚어 봐. 헷갈린 말을 고치고 출항 전에 수업을 저장해.'
+    ],
+    prompt: '처음 온 친구가 가상 빛 막대로 네 음을 연주하도록 어떤 설명서를 건넬래?',
+    example: '막대를 __에 두면 __ 소리, __에 두면 __ 소리야. __ → __ → __ → __ 순서로 맞추고 한 칸씩 기록해.',
+    ask: '친구가 ‘조금 더 밝게’를 다르게 생각하면 어떡할까? 어떤 숫자와 소리를 짝지어 알려 줄 수 있어?',
+    assist: '같은 판단이 이어지면 한 번만 울린다. 가상은 두 예시 버튼을 번갈아 누르고, 실물은 앞면을 덮었다 뗀 뒤 잠깐 기다린다. 설정을 바꾸면 두 소리 모두 다시 확인한다.',
+    stretch: '짝이 화면을 보지 않고 소리만 듣고 어두움과 밝음을 맞혀 본다. 역할을 바꿔 이번에는 PC 소리를 줄이고 LED 그림만 보고 맞힌 뒤 음량을 되돌린다.',
+    proof: '악기 제목, 서로 다른 소리와 LED 두 쌍, 두 신호를 실제로 울린 기록, 막대 위치와 목표 순서를 담은 첫 설명서.'
+  },
+  {
+    name: '세 다리 공연',
+    question: '우리의 첫 네 음과 설명서만 본 친구의 네 음은 목표와 얼마나 같을까?',
+    brief: '도시까지 다리가 세 개 남았어. 다리마다 네 음을 울리고, 도착하면 다른 팀에게 악기를 처음 맡겨 보자.',
+    tasks: [
+      '목표 네 칸을 소리 이름으로 읽고 출항해. 가상 막대나 실물 보드를 맡을 연주자와 판단을 읽을 관찰자를 정해.',
+      '첫 다리에서 새 빛의 답을 예상하고 네 음을 내. 둘째는 역할을 바꿔 짝 시험 후 다른 예시 하나로 v3을 만들고, 같은 빛의 답을 비교한 뒤 네 음을 내. 셋째는 새 빛을 시험하고 A나 B를 골라. 9번째 음 뒤 그 버튼을 0.5초 이상 눌러 쉬고, 놓은 뒤 세 음을 이어 줘.',
+      '열두 음 중 첫 네 음을 목표와 칸별로 비교해. 다른 팀에 설명서만 보여 줘. 친구가 관객용 가상 빛 막대로 네 번 기록하는 동안 힌트 없이 지켜봐. 최종 모델 v3의 자동 대조 결과와 친구의 행동을 살펴보고 수업을 저장해.'
+    ],
+    prompt: '친구가 어느 칸에서 어떻게 했고, 그 모습을 보고 설명서의 무엇을 고치고 싶어?',
+    example: '__번째 칸에서 친구가 __했어. 목표와 __했어. 설명서의 __을 __로 고칠래.',
+    ask: '다리에서는 같은 신호가 계속되면 몇 번 울렸어? 관객이 한 칸씩 기록한 결과와 우리 항해의 첫 네 음은 왜 다를 수 있을까?',
+    assist: '다리에서 음이 안 쌓이면 두 판단이 번갈아 나오게 빛을 바꾼다. 아홉 음 뒤 판단 보류가 아닌 상태에서 선택한 버튼을 길게 누른다. 관객 시험은 실물 팀도 전용 가상 막대를 쓴다.',
+    stretch: '‘내 곡 듣기’에서 한 명은 손가락으로 음을 세고 짝은 쉼에서 손을 든다. 서로 바꿔 다시 듣고 쉼이 몇 번째 음과 몇 번째 음 사이인지 확인한다.',
+    proof: '세 다리의 예측·짝 시험·v3 재학습·새 시험, 9음 뒤 쉼이 있는 12음, 목표와 첫 4음 비교, 관객 4칸 자동 대조와 수정할 점.'
+  },
+  {
+    name: '다시 온 관객',
+    question: '설명서만 고쳐 다시 건네면 친구의 연주가 어떻게 달라질까?',
+    brief: '도시에 다시 손님이 왔어. 악기와 목표는 그대로 두고 한 번 더 공연한 뒤, 두 번의 결과를 도시의 발표 카드에 남기자.',
+    tasks: [
+      '지난 관객의 네 칸을 목표와 나란히 읽어. 한 명은 친구가 했던 행동을, 짝은 그때 읽은 문구를 말해. 모두 맞았다면 오래 살핀 칸을 골라.',
+      '헷갈린 말 한 곳을 숫자나 순서가 드러나게 고쳐. 목표와 v3은 그대로 둬. 지난번과 관찰 역할을 바꾸고, 다른 팀 친구에게 고친 설명서만 건네. 관객용 가상 막대로 네 칸을 다시 기록하게 해. 두 번의 자동 대조 결과를 같은 칸끼리 비교해.',
+      '제작 노트에 한 줄 성찰을 남기고 발표 카드를 열어. 한 명은 고친 문구와 전후 결과를, 짝은 AI가 배운 것과 사람이 정한 쉼을 발표해. 질문을 하나 받고 카드를 먼저 저장하고 창을 닫은 뒤 수업도 저장해.'
+    ],
+    prompt: '설명서를 고친 뒤 두 번의 연주 결과를 비교하며 무엇을 배웠어?',
+    example: '__을 __로 고쳤어. 목표와 맞은 칸은 처음 __개, 다시 __개였어. 다음엔 __도 확인할래.',
+    ask: '맞은 칸 수가 그대로여도 달라진 칸이 있을까? 친구가 연습한 효과와 설명서를 고친 효과를 어떻게 구별할 수 있을까?',
+    assist: '고친 문구와 관련된 한 칸부터 목표·첫 연주·다시 연주 순으로 읽는다. 결과가 같거나 덜 맞아도 관찰한 사실과 다음에 바꿔 볼 점을 말하게 한다.',
+    stretch: '아직 악기를 모르는 친구 둘에게 첫 설명서와 고친 설명서를 하나씩 읽어 준다. 각자 손으로 막대 위치 네 곳을 짚게 하고 어느 문구에서 해석이 갈리는지 비교한다.',
+    proof: '처음과 고친 설명서의 차이, 같은 목표와 v3으로 치른 두 번의 관객 4칸 결과, 보완 결과와 다음 질문이 담긴 발표 카드.'
+  }
+];
+
+// The studio is a companion to the live V2 lesson, not a second model or gradebook.
+let journey=null;
+const studio=(()=>{
+ const box=$('journal'),page=$('jPage'),nav=$('jNav'),next=$('jNext'),help=$('jHelp');
+ const labels=['어두움','밝음'],times=['도입 5분','제작 25분','공유 10분'],topics=[-1,0,1,2,3,3,4];
+ const blank=()=>({v:1,started:false,motif:[-1,-1,-1,-1],readings:[],notes:Array(9).fill(''),guests:[[],[]],revision:'',second:false,finished:false});
+ const add=(p,tag,text='',cls='')=>{const e=$el(tag,text);if(cls)e.className=cls;p.append(e);return e};
+ const btn=(p,id,text,fn)=>{const b=add(p,'button',text);b.id=id;b.onclick=fn;return b};
+ const stage=(j,l)=>!l?j.second?8:7:l.step===1?+j.started:l.step===4?4+Number(l.adding):l.step===5?6:l.step;
+ const day=()=>stage(journey,lessonPack());
+ const model=()=>fusion.api.info().p.models[0];
+ const series=a=>a.map(i=>labels[i]||'—').join(' → ');
+ const targetHint=()=>'목표 '+journey.motif.map(i=>labels[i][0]).join('·');
+ let lastDay=-1,advance=false;
+ function clear(){
+  journey=null;lastDay=-1;advance=false;box.close();nav.replaceChildren();page.replaceChildren();
+  next.onclick=null;help.textContent='';$('journalEnd').hidden=$('journalOpen').hidden=true;
+  $('readBook').textContent='탐구 교재';game.classList.remove('inStudio');
+ }
+ function load(j){clear();if(j){journey=j;game.classList.add('inStudio')}}
+ $('projectStart').onclick=()=>{if(!fusion.api)return notify('공방을 준비 중이야.');book.reset();load(blank());$('teach').click()};
+ $('jSave').onclick=()=>{if(saveStudy())help.textContent='다운로드에서 수업 파일을 확인해. 다음 시간에 ‘수업 이어하기’로 열어 줘.'};
+ $('jClose').onclick=()=>box.close();$('journalOpen').onclick=$('journalEnd').onclick=()=>open();
+ function lesson(step,source){
+  $('journalOpen').hidden=!step;$('readBook').textContent='개념';
+  if(!step){$('chapter').textContent='1차시　/　9　 ·　 40분';$('objective').textContent='빛 악기 제작 의뢰';$('story').textContent=stations[0].brief+' 보드를 고르면 우리 팀 제작 노트가 열려.';return}
+  const i=day();$('journalOpen').textContent=`${i+1}차시 노트`;$('chapter').textContent=`${i+1} / 9　·　${stations[i].name}　·　40분`;
+  if(step===1)capture(source);
+  if(step===2){
+   const ref=add($('task'),'details');add(ref,'summary','2차시에서 잰 빛으로 기준 세우기');
+   observations().forEach(v=>add(ref,'div',v));
+   add(ref,'p','그대로 학습시키지는 않아. 어느 쪽에 이름을 붙일지 먼저 정해.');
+   if(!source()[1])journey.readings.forEach(({value},k)=>btn(ref,'jRecall'+k,`${k%2?'열림':'가림'} ${value} 불러오기`,()=>{
+    const input=$('control-light');input.value=value;input.oninput();$('tip').textContent=`빛 ${value}을 가져왔어. 이름을 골라 +를 눌러야 학습 예시로 들어가.`;
+   }));
+  }
+  if(i!==lastDay){lastDay=i;open()}
+ }
+ function capture(source){
+  const task=$('task'),row=add(task,'div','','duo'),list=add(task,'div','','jReadings');
+  const snap=btn(row,'jCapture','',()=>{
+   const [s,usb]=source();if(s.light==null||usb&&s.usbState!=='ready')return $('tip').textContent='USB 연결 또는 가상 빛 값을 확인해 줘.';
+   if(journey.readings.length<6)journey.readings.push({value:s.light,usb});update();classSave();
+  });
+  const undo=btn(row,'jUndo','한 번 취소',()=>{journey.readings.pop();update();classSave()});
+  function update(){const n=journey.readings.length;undo.disabled=!n;snap.disabled=n===6;
+   snap.textContent=n===6?'세 쌍 기록 완료':`${1+Math.floor(n/2)}쌍 · ${n%2?'열림':'가림'} 찍기`;
+   list.textContent=observations().join('　/　')||'빛을 낮추고 가림, 높이고 열림을 찍어. 세 번 반복해 봐.';
+  }update();
+ }
+ function observations(){
+  const a=journey.readings,fmt=r=>r?`${r.value}(${r.usb?'V2':'가상'})`:'…';
+  return [0,2,4].filter(i=>a[i]).map(i=>`가림 ${fmt(a[i])} → 열림 ${fmt(a[i+1])}`+(a[i+1]?` · 차이 ${a[i+1].value-a[i].value}`:''));
+ }
+ // Training and re-training stay inside their lesson. Only cross-day actions stop at the notebook.
+ function intercept(step,adding,version){
+  if(step===3&&!version||step===4&&adding&&version===1)return false;
+  if(advance)return false;open();return true;
+ }
+ function missing(i){
+  const j=journey,l=lessonPack(),m=model();
+  if(i===0&&(j.motif.includes(-1)||new Set(j.motif).size!==2))return '두 신호를 모두 써서 네 칸을 채워 줘.';
+  if(i===1&&(j.readings.length<6||l.awake.length<3))return '실습에서 센서 세 가지와 빛 세 쌍을 확인해 줘.';
+  if(i===2&&m.groups.some(g=>g.samples.length<5))return '두 이름에 예시 5개씩 모아 줘.';
+  if(i===3){if(!m.version||l.probe===null)return '학습 뒤 처음 보는 빛을 물어봐.';if(book.pack().guess==null)return '개념 03에서 두 모델의 답을 예상해 봐.'}
+  if(i===4&&(m.tests.length<5||new Set(m.tests.map(t=>t.truth)).size<2))return '두 이름을 모두 써서 5~8개 시험해. 꽉 찼다면 마지막 시험을 취소해.';
+  if(i===5&&m.version!==2)return '새 예시를 더해 다시 학습해 줘.';
+  if(i===6&&(!l.piece.trim()||l.played.length<2))return '악기 이름을 쓰고 두 소리를 모두 울려 줘.';
+  if(i>6&&j.guests[i-7].length<4)return '관객에게 네 칸을 맡겨 줘.';
+  if(i>0&&i<7&&$('onward').disabled)return '실습에서 다음 단계 조건을 확인해 줘.';
+  return '';
+ }
+ function evidence(i){
+  const j=journey,l=lessonPack()||course.seed,m=model();
+  const first=m.groups.map(g=>g.samples.slice(0,5)),plain=q=>Math.round(q[0]*255);
+  const v1={...m,version:1,trained:first};
+  if(i===0)return ['목표　'+series(j.motif)];
+  if(i===1)return observations();
+  if(i===2)return [...observations(),...first.map((a,k)=>`${labels[k]} ${a.length}/5　${a.map(plain).join(' · ')}`)];
+  if(i===3)return [l.probe==null?'질문 전':`우리 v1 · 빛 ${l.probe} → ${classify(v1,l.probe)}`,book.pack().guess==null?'개념 03에서 빛 120의 결과를 예상해 봐.':`빛 120 · 예상 ${book.pack().guess?'다름':'같음'} → ${book.comparison()}`];
+  if(i===4||i===5){
+   const rows=m.tests.filter(t=>t.version===1),compare=i===5&&m.version>=2;
+   const trained=m.groups.map(g=>course?.extra?.label===g.name?g.samples.slice(0,-1):g.samples);
+   const revised={...m,version:2,trained},answers=rows.map(t=>fusion.api.predict(revised,t.q));
+   const before=rows.filter(t=>t.before===t.truth).length,after=rows.filter((t,k)=>answers[k]===t.truth).length;
+   return [`같은 시험 ${rows.length}개 · v1 일치 ${before}개`+(compare?` → v2 일치 ${after}개`:''),
+    ...(i===5?trained.map((g,k)=>`${labels[k]} 추가 · ${g.slice(5).map(plain).join(', ')||'없음'}`):[]),
+    ...rows.map((t,k)=>`빛 ${plain(t.q)} · 짝 ${winnerName(m,t.truth)} / v1 ${winnerName(m,t.before)}`+(compare?` → v2 ${winnerName(m,answers[k])}`:''))];
+  }
+  if(i===6)return [`${l.piece||'이름 미정'}　·　두 신호 확인 ${l.played.length}/2`,...labels.map((name,k)=>`${name} → LED ${l.lights[k]} · ${instruments[l.voicesPicked[k]]}`)];
+  return i===7?[performanceLine(),...guestLines(0)]:[`고친 설명서 · ${j.revision||'작성 전'}`,...guestLines(1),comparison()];
+ }
+ const count=a=>a.filter((v,i)=>v===journey.motif[i]).length;
+ function performanceLine(){const m=model(),a=song.slice(0,4).map(n=>m.groups.findIndex(g=>g.id===n.signal.result.ai[m.id].winner));return `첫 다리 v2 · ${series(a)}　${count(a)}/4 일치`}
+ function judge(v){const m=model(),id=fusion.api.predict(m,[v/255]);return m.groups.findIndex(g=>g.id===id)}
+ function guestLines(k){
+  const a=journey.guests[k],picks=course.seed.voicesPicked;
+  return [`관객 ${k+1}회 · v3　${a.length===4?count(a.map(judge))+'/4 일치':a.length+'칸 입력'}`,...a.map((v,i)=>{
+   const hit=judge(v);return `${i+1}칸 · 목표 ${labels[journey.motif[i]]} / 빛 ${v} → ${hit<0?'판단 보류 · 무음':labels[hit]+' · '+instruments[picks[hit]]} ${hit===journey.motif[i]?'✓':'≠'}`;
+  })];
+ }
+ function comparison(){const [a,b]=journey.guests.map(g=>count(g.map(judge)));return journey.guests[1].length===4?`목표와 일치한 칸　${a}/4 → ${b}/4 · ${b>a?'늘었어':b<a?'줄었어':'같아'}. 두 번만으로 원인을 단정할 수 없어.`:'같은 목표와 v3으로 다시 시험해.'}
+ function field(id,label,example,value,change){
+  const wrap=add(page,'label',label,'jField'),input=add(wrap,'textarea');input.rows=2;input.maxLength=110;input.id=id;input.value=value;input.placeholder=example;input.autocomplete='off';
+  input.oninput=()=>{change(input.value.replace(/[\x00-\x1f]/g,' '));classSave()};return input;
+ }
+ function motif(){
+  const wrap=add(page,'div','','jCells');journey.motif.forEach((val,k)=>{
+   const group=add(wrap,'div');group.setAttribute('role','group');group.setAttribute('aria-label',`${k+1}칸`);add(group,'b',`${k+1}칸`);
+   labels.forEach((text,i)=>{const b=btn(group,`jBeat${k}_${i}`,text,()=>{
+    journey.motif[k]=i;[...group.querySelectorAll('button')].forEach((el,n)=>el.setAttribute('aria-pressed',n===i));classSave();actions(0);
+   });b.setAttribute('aria-pressed',val===i)});
+  });
+  add(page,'p','같은 신호도 이어서 골라도 돼. 도시에서는 신호가 바뀔 때만 울려. 관객은 한 칸씩 직접 연주할 수 있어.');
+ }
+ function guest(k){
+  const j=journey,a=j.guests[k];box.classList.add('visitor');page.replaceChildren();
+  add(page,'small',`관객용 악기　/　${k+1}번째 시험`);add(page,'h2','설명서대로 네 칸을 연주해 줘.').id='jTitle';
+  add(page,'blockquote',k?j.revision:j.notes[6]);add(page,'p','목표　'+series(j.motif));
+  const label=add(page,'label','가상 빛　'),value=add(label,'output','128'),bar=add(label,'input');bar.type='range';bar.max=255;bar.value=128;bar.id='jSlider';bar.oninput=()=>value.value=bar.value;
+  add(page,'p','0 가리기　　　　　　　　　255 비추기');const status=add(page,'p','','jResult');status.setAttribute('role','status');
+  function update(){
+   const hit=a.length?judge(a.at(-1)):-1;
+   status.textContent=a.length?`${a.length}칸 · 빛 ${a.at(-1)} → `+(hit<0?'판단 보류 · 무음':labels[hit]+' · '+instruments[course.seed.voicesPicked[hit]]):'막대를 움직인 뒤 아래 버튼을 눌러. 한 번 누르면 한 칸이 기록돼.';
+   help.textContent=a.length===4?'제작 팀에게 돌려줘.':'한 칸씩, 같은 빛도 가능해.';next.textContent=a.length===4?'결과 확인 →':`${a.length+1}칸 연주하기`;
+  }
+  next.disabled=false;next.onclick=()=>{
+   if(a.length===4)return open();
+   const n=+bar.value,hit=judge(n);a.push(n);classSave();update();if(hit>=0){score.stopReplay();score.note(course.seed.voicesPicked[hit])}
+  };update();page.scrollTop=0;bar.focus({preventScroll:true});
+ }
+ function guestTool(k){
+  const j=journey,a=j.guests[k];if(a.length===4)return;
+  if(k){add(page,'p','처음 설명서　'+j.notes[6]);if(!a.length)field('jRevision','고친 설명서 · 110자','헷갈린 한 곳을 고쳐 줘.',j.revision,v=>{j.revision=v;refresh()})}
+  const start=btn(page,'jGuest',a.length?'관객 시험 이어하기':'관객에게 건네기 →',()=>guest(k));
+  function refresh(){start.disabled=!!k&&(!j.revision.trim()||j.revision.trim()===j.notes[6].trim())}refresh();
+  add(page,'p',k?'처음과 다르게 고쳐야 시작할 수 있어.':'친구에게는 설명서와 목표, 가상 빛 막대만 보여. 첫 입력부터 기록돼.');
+ }
+ function actions(i){
+  const j=journey;next.disabled=false;
+  if(i!==day()){help.textContent='지난 기록은 읽기 전용이야.';next.textContent='오늘로 돌아가기';next.onclick=()=>open();return}
+  if(j.finished){help.textContent='9차시 완료 · 카드와 수업 파일을 각각 저장해.';next.textContent='발표 카드 열기';next.onclick=()=>{box.close();$('portfolio').click()};return}
+  const need=missing(i);help.textContent=need||(!j.notes[i].trim()?'오늘의 한 줄을 남겨 줘.':'다음 시간 전에 수업 파일을 저장해 줘.');
+  if(need&&i>0&&i<7){next.textContent=i===3&&need.startsWith('개념')?'개념 03 열기':'실습으로 →';next.onclick=()=>{box.close();if(need.startsWith('개념'))$('readBook').click()};return}
+  next.disabled=!!need||!j.notes[i].trim();next.textContent=i===8?'완성 · 발표 카드':i===6?'8차시 · 출항 →':`${i+2}차시로 →`;
+  next.onclick=()=>{
+   if(next.disabled||missing(i))return;
+   if(!i){j.started=true;lastDay=1;$('chapter').textContent='2 / 9　·　빛을 재는 손　·　40분';$('journalOpen').textContent='2차시 노트';classSave();return open()}
+   if(i<7){box.close();advance=true;try{$('onward').click()}finally{advance=false}return}
+   if(i===7){j.second=true;classSave();return arrive()}
+   j.finished=true;classSave();box.close();endButtons();$('portfolio').click();
+  };
+ }
+ function open(i=day()){
+  const j=journey,s=stations[i],live=i===day()&&!j.finished;
+  if(lessonPack()?.step===5)stopLab();box.classList.remove('visitor');page.replaceChildren();nav.replaceChildren();
+  stations.forEach((st,k)=>{
+   if(k%3===0)add(nav,'small',['관찰과 설계','학습과 검증','제작과 공연'][k/3]);
+   const el=btn(nav,'jDay'+k,`${k<day()||j.finished?'✓ ':''}${k+1}. ${st.name}`,()=>open(k));el.disabled=k>day();if(k===i)el.setAttribute('aria-current','step');
+  });
+  add(page,'small',`${i+1} / 9차시　·　40분　/　${i%2?'두 번째':'첫 번째'} 친구가 먼저 조작`);
+  add(page,'h2',s.question).id='jTitle';add(page,'p',s.brief,'jBrief');
+  if(i)add(page,'b','목표　'+series(j.motif),'jTarget');
+  const plan=add(page,'div','','jPlan');s.tasks.forEach((text,k)=>{add(plan,'b',times[k]);add(plan,'div',text)});
+  if(live&&topics[i]>=0)btn(page,'jConcept',`개념 0${topics[i]+1} · 직접 실험하기`,()=>{box.close();$('readBook').click();$('bkTopic'+topics[i]).click()});
+  add(page,'h3',i===0?'우리의 첫 네 칸':'우리 작품에서 읽은 기록');
+  if(!i&&live)motif();else{
+   const log=add(page,'div','','jLog');for(const line of evidence(i))add(log,'div',line);
+   if(!log.childElementCount)add(log,'p','실습에서 찍은 값이 여기에 모여.');
+  }
+  if(i===8)for(const line of guestLines(0))add(page,'div',line);
+  if(i>=7&&live)guestTool(i-7);
+  if(live)field('jNote',s.prompt,s.example,j.notes[i],v=>{j.notes[i]=v;actions(i)});
+  else{add(page,'b',s.prompt);add(page,'blockquote',j.notes[i])}
+  if(i===6&&live){add(page,'h3','다음 시간 예고 · 8차시 공연');add(page,'p',stations[7].tasks[0]+' '+stations[7].tasks[1]);add(page,'p','오늘은 수업 저장 후 여기서 멈춰도 돼. 다음 시간에 출항을 눌러 줘.')}
+  add(page,'p','본명 대신 별명을 써. 탭을 닫기 전 ‘수업 저장’ → 다음 시간 ‘수업 이어하기’에서 .resonance.json 열기.','jFoot');
+  actions(i);if(!box.open)box.showModal();nav.querySelector('[aria-current]').scrollIntoView({block:'nearest',inline:'nearest'});page.scrollTop=0;
+  $('jTitle').tabIndex=-1;$('jTitle').focus({preventScroll:true});
+ }
+ function endButtons(){
+  $('journalEnd').hidden=false;$('journalEnd').textContent=journey.finished?'제작 노트':journey.second?'9차시 · 재시험':'8차시 · 관객 시험';$('portfolio').hidden=!journey.finished;
+ }
+ function arrive(){endButtons();if(!journey.finished)open()}
+ return {lesson,load,clear,intercept,arrive,stage,targetHint,evidence,blank};
+})();
+// Validate the optional extension before replacing any open project. Recompute all results.
+function validateJourney(data){
+ const {journey:j,lesson:l,route:r,book:b}=data;if(j===undefined)return;
+ const text=s=>typeof s==='string'&&s.length<=110&&!/[\x00-\x1f]/.test(s);
+ const light=n=>Number.isInteger(n)&&n>=0&&n<=255;
+ const list=(a,max,test)=>Array.isArray(a)&&a.length<=max&&a.every(test);
+ const check=ok=>{if(!ok)throw Error('프로젝트 기록 오류')};
+ check(b&&j&&j.v===1&&Object.keys(j).sort().join()===Object.keys(studio.blank()).sort().join());
+ check([j.started,j.second,j.finished].every(v=>typeof v==='boolean'));
+ check(list(j.notes,9,text)&&j.notes.length===9&&text(j.revision));
+ check(list(j.motif,4,n=>[-1,0,1].includes(n))&&j.motif.length===4);
+ check(list(j.readings,6,a=>a&&Object.keys(a).length===2&&light(a.value)&&typeof a.usb==='boolean'));
+ check(list(j.guests,2,g=>list(g,4,light))&&j.guests.length===2);
+ const i=studio.stage(j,l),complete=r&&r.distance===350;
+ check(j.notes.slice(0,i).every(n=>n.trim()));
+ if(i>=1)check(j.started&&!j.motif.includes(-1)&&new Set(j.motif).size===2);
+ if(i>=2)check(j.readings.length===6);
+ if(i>=4)check(b.guess!==null);
+ if(i>=5)check(new Set(data.project.models[0].tests.filter(t=>t.version===1).map(t=>t.truth)).size===2);
+ if(r)check(r.course.seed.played.length===2&&r.course.seed.piece.trim()&&JSON.stringify(r.picks)===JSON.stringify(r.course.seed.voicesPicked));
+ if(!complete)check(!j.guests[0].length&&!j.second&&!j.notes[7]);
+ if(!j.second)check(!j.revision&&!j.guests[1].length&&!j.finished&&!j.notes[8]);
+ else check(j.guests[0].length===4);
+ if(j.guests[1].length)check(j.revision.trim()&&j.revision.trim()!==j.notes[6].trim());
+ if(j.finished)check(j.guests[1].length===4&&j.notes[8].trim());
+}
 
  function mode(name){
   phase=name;game.dataset.phase=name;
@@ -4353,9 +4783,9 @@ const book=(()=>{
   $('summary').textContent=`다리 세 개 · 열두 음 · AI ${song.filter(n=>n.ai).length}음 · 규칙 ${song.filter(n=>!n.ai&&n.signal).length}음`;
   marks('song',song,12);
  }
- function end(){ending=10;mode('end')}
- function saveFile(blob,format){
-  const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='공명-나의항해곡.'+format;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),10000)
+ function end(){ending=10;mode('end');if(journey)studio.arrive()}
+ function saveFile(blob,format,name='공명-나의항해곡'){
+  const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name+'.'+format;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),10000)
  }
  $('wav').onclick=async()=>{
   $('wav').disabled=true;$('wav').textContent='합성 중…';
@@ -4400,7 +4830,7 @@ const book=(()=>{
  }
  bindOcean();
  addEventListener('keydown',e=>{
-  if($('book').open||e.target.tagName==='INPUT'||paused||settings.open||e.metaKey||e.ctrlKey||e.altKey)return;
+  if($('journal').open||$('book').open||e.target.tagName==='INPUT'||paused||settings.open||e.metaKey||e.ctrlKey||e.altKey)return;
   if(phase==='cinema'&&e.key==='Escape')return end();
   if(phase!=='voyage')return;
   if(dirs[e.code]){e.preventDefault();keys.add(dirs[e.code])}
@@ -4443,7 +4873,7 @@ const book=(()=>{
  function loop(now){
   const raw=prev?(now-prev)*.001:0;prev=now;
   if(phase==='loading')return;
-  if(!document.hidden&&$('workshop').hidden&&!$('book').open){
+  if(!document.hidden&&$('workshop').hidden&&!$('book').open&&!$('journal').open){
    if(phase==='voyage'&&own&&!paused&&!fusion.api.live)lost();
    if(!quality&&raw>0&&!settings.open&&!paused){
     span+=raw;samples++;if(samples>=36){if(span>1.55)scale=max(.55,scale-.15);else if(span<.74)scale=min(1,scale+.05);span=samples=0}
