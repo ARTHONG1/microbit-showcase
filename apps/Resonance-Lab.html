@@ -16,6 +16,7 @@
 #matrix i{background:#1b3036;border-radius:2px}#matrix .on{background:#ffe0a2;box-shadow:0 0 4px #ff5f35,0 0 13px #ff973b}
 #reading{min-width:0;flex:1;display:grid;gap:1px}#reading>*{white-space:nowrap;text-overflow:ellipsis;overflow:hidden}#reading b{font-size:16px}#reading span{font-size:12px;color:#b9efe8}#game #inputSource{letter-spacing:.05em}
 #game #console button{font-size:13px;min-height:36px;padding:7px 12px}#knobs{overflow:auto;max-height:min(23vh,180px);overscroll-behavior:contain}#knobs:empty{display:none}.sensor{border-top:1px solid #ade8e625;margin-top:9px;padding-top:8px;gap:7px;font-size:13px}.sensor input{flex:1;width:40px;accent-color:#ffda95;min-height:32px;cursor:pointer;touch-action:pan-y}.sensor output{font-variant-numeric:tabular-nums;color:#ffdc92}.sensor label{flex:0 1 auto}#game .sensor button{flex:1;min-width:0}
+#arrange .instrumentBar{display:flex;align-items:center;justify-content:space-between;gap:8px}#arrange .instrumentBar small{min-width:0;overflow-wrap:anywhere}#game #exitArrange{flex:none;min-height:44px;padding:8px 14px}#game #questLock{color:var(--aqua)}
 #game #arrange,#game #analysis{border:1px solid #ffe4a366;background:linear-gradient(150deg,#13373d,#06141d 69%);width:min(94vw,540px);max-height:92dvh;overflow:auto;overscroll-behavior:contain}#game dialog h2,#game dialog p,#routing label{overflow-wrap:anywhere}#game dialog p{font-size:14px;line-height:1.65}#game dialog .actions{flex-wrap:wrap}#game dialog #routeError,#game dialog #examResult{color:#ffcd8b}#game dialog p:empty{display:none}#routing{margin-bottom:20px}#routing label,#trace div{padding:12px 0;border-top:1px solid #b0f3eb33;justify-content:space-between}#game select{font:inherit;background:#102e36;color:#ffe8b6;border:1px solid #bba47e;border-radius:4px;padding:8px;max-width:100%}#routing select{flex-shrink:0}#trace div{font-size:14px;overflow-wrap:anywhere}#trace b{display:block;color:#95e8df;margin-bottom:4px}#exam{display:grid;gap:10px;margin-bottom:16px}#exam button{overflow-wrap:anywhere}#end .actions{flex-wrap:wrap;justify-content:center}
 @media(max-width:890px){#game.own #steer,#game.own #sail{display:none}#game #console{width:min(520px,96vw);padding:10px 12px}#game.own #cam{display:none}#workBar b{display:none}#workBar{justify-content:center}#workBar button{padding:6px 9px}#game #end button{font-size:13px;padding:8px 12px}#game.own #prompt{top:23%}}
 @media(max-width:550px){#game #console{bottom:max(10px,env(safe-area-inset-bottom))}#game #console button{font-size:12px;padding:7px 8px}#workBar{gap:4px}#workBar button{padding:5px 6px;font-size:12px}#game #cover{top:54%}#game.own #prompt{top:18%}#game #matrix{width:52px}#game #reading b{font-size:14px}.sensor{gap:5px}#game #commands button{padding:6px}#game #line{width:105px}#game #end{top:59%;padding:5vh 6px}#game #end .actions{max-width:330px}#game #analysis,#game #arrange{padding:16px}}
@@ -483,7 +484,7 @@
   </div>
   <div id="prompt" aria-live="polite"><b id="mission"></b><button id="challenge" class="gold" hidden>문제 열기</button><div id="notes"></div></div>
   <div id="steer"><button data-hold="left" aria-label="왼쪽">◀</button><button data-hold="up" aria-label="전진">▲</button><button data-hold="right" aria-label="오른쪽">▶</button><button data-hold="down" aria-label="후진">▼</button></div>
-  <div id="dock"><div id="pads"><button><kbd>1</kbd> 북</button><button><kbd>2</kbd> 현</button><button><kbd>3</kbd> 종</button></div><button id="playAI"><kbd>G</kbd> 동작 연주</button></div>
+  <div id="dock"><div id="pads"><button><kbd>1</kbd> 북</button><button><kbd>2</kbd> 현</button><button><kbd>3</kbd> 종</button></div></div>
   <section id="console" hidden>
    <div class="signal"><div id="matrix" role="img" aria-label="작품 LED"></div><div id="reading"><small id="inputSource"></small><b id="decision"></b><span id="status"></span></div><button id="useSim" hidden>가상 전환</button><button id="why">친구 시험</button></div>
    <div id="knobs"></div>
@@ -506,13 +507,13 @@
  <div class="actions"><button id="quality">화질 · 자동</button><button id="calm">카메라 · 영화</button><button id="clearData">지난 곡 지우기</button></div>
  <div id="boardRoute" hidden><button id="classUSB">V2 USB 연결</button> <button id="classSim">가상 보드로 전환</button><p id="classLink" role="status"></p></div><button id="routeBook" hidden>탐구 교재</button><button id="saveRoute" hidden>수업 저장</button> <button id="homeward">처음으로</button> <button id="continue" class="gold">항해로 돌아가기</button></dialog>
 <dialog id="arrange" aria-labelledby="instrumentTitle">
-  <small>RESONANCE　 /　 INSTRUMENT</small><h2 id="instrumentTitle"></h2>
+  <div class="instrumentBar"><small>RESONANCE　 /　 INSTRUMENT</small><button id="exitArrange">표지로</button></div><h2 id="instrumentTitle"></h2>
   <p id="explainMap"></p><div id="routing"></div><p id="routeError" role="alert"></p>
   <div class="actions"><button id="editWork">공방에서 수정</button><button id="launch" class="gold">이 악기로 출항</button></div>
  </dialog>
  <dialog id="analysis" aria-labelledby="whyTitle">
   <small>AI LAB　 /　 SIGNAL</small><h2 id="whyTitle">방금 무슨 일이었지?</h2>
-  <div id="trace"></div><div id="exam"></div><p id="examResult" role="status"></p>
+  <div id="trace"></div><p id="questLock" hidden>관객도 같은 악기로 연주할 수 있게 7차시 설정을 유지해. 악기를 바꾸려면 수업을 저장하고 표지의 ‘다른 모드’에서 AI 공방을 열어 줘.</p><div id="exam"></div><p id="examResult" role="status"></p>
   <div class="actions"><button id="improve">공방에서 고치기</button><button id="resume" class="gold">계속 연주</button></div>
  </dialog>
  <section id="workshop" hidden>
@@ -3226,6 +3227,7 @@ const stopLab=()=>{resetRest();fusion.api?.stop();lit='';lastHit=0};
 const freeze=()=>{paused=true;release();score.pause(true);stopLab()};
 function thaw(){paused=false;prev=0;score.pause(document.hidden);if(phase==='voyage')hud()}
 function workshop(tab){
+ if(journey)return notify('퀘스트에서는 7차시 악기를 그대로 사용해.');
  if(!fusion.api)return notify('공방이 준비되는 중이야.');
  freeze();$('workshop').hidden=false;$('game').classList.add('editing');
  $('back').textContent=phase==='voyage'?'항해로':'표지로';
@@ -3238,7 +3240,16 @@ $('equip').onclick=()=>{hideShop();arrange()};
 $('create').onclick=()=>workshop();$('train').onclick=()=>workshop();$('tune').onclick=()=>arrange();
 $('editWork').onclick=()=>{$('arrange').close();workshop('build')};
 $('arrange').oncancel=e=>{e.preventDefault();$('arrange').close();if(phase==='voyage'&&own)workshop();else thaw()};
+$('exitArrange').onclick=()=>{
+ if(phase==='voyage'&&own){
+  if(!confirm('항해를 끝내고 표지로 갈까? 공방 작품은 유지되지만 연주 중인 곡은 끝나.'))return;
+  $('arrange').close();cover();return;
+ }
+ $('arrange').close();thaw();
+};
 function arrange(){
+ if(journey)return notify('퀘스트에서는 7차시 악기를 그대로 사용해.');
+ $('exitArrange').textContent=phase==='voyage'&&!own?'항해로':'표지로';
  if(!fusion.api)return notify('공방을 불러오는 중이야.');
  freeze();info=fusion.api.info();const p=info.p;
  voicesNow=fusion.configure(p);
@@ -3258,12 +3269,14 @@ function arrange(){
 function setup(){
  $('routeBook').hidden=$('endBook').hidden=$('boardRoute').hidden=$('portfolio').hidden=$('saveRoute').hidden=$('saveEnd').hidden=!course;game.classList.toggle('own',own);$('console').hidden=!own;$('dock').hidden=own;$('tune').hidden=!own;
  $('train').hidden=!!journey;if(journey)$('tune').hidden=$('portfolio').hidden=$('endBook').hidden=true;
- $('playAI').hidden=true;$('archive').hidden=$('record').hidden=!own;
- $('guide').textContent=course?'다리마다 문제를 풀고 센서로 네 음을 연주해. 같은 신호는 한 번만 울려. 마지막 다리에서는 첫 음 뒤에 선택한 버튼으로 쉬어 봐. 공방에서 작품 자체를 바꾸면 자유 항해로 전환돼.':own?'빛의 고리에 도착하면 센서 상태를 바꿔 네 음을 연주해. 같은 값을 유지하면 다시 울리지 않아. 친구 시험에서 판정을 확인하고 공방에서 고친 뒤 이 자리로 돌아올 수 있어. 실물 V2는 공방 USB에서 실측과 출력을 선택해.':'고리마다 1·2·3 또는 북·현·종으로 네 음을 연주해. AI 공방에서 만든 악기로 바꾸면 그때부터 작품이 낸 음만 기록해.';
+ $('improve').hidden=!!journey;$('questLock').hidden=!journey;
+ $('archive').hidden=$('record').hidden=!own;
+ $('guide').textContent=course?'다리마다 문제를 풀고 센서로 네 음을 연주해. 같은 신호는 한 번만 울려. 마지막 다리에서는 첫 음 뒤에 선택한 버튼으로 쉬어 봐. '+(journey?'7차시 악기로 끝까지 연주해. 판정 보기에서 AI가 고른 이유를 확인할 수 있어.':'공방에서 작품 자체를 바꾸면 자유 항해로 전환돼.'):own?'빛의 고리에 도착하면 센서 상태를 바꿔 네 음을 연주해. 같은 값을 유지하면 다시 울리지 않아. 친구 시험에서 판정을 확인하고 공방에서 고친 뒤 이 자리로 돌아올 수 있어. 실물 V2는 공방 USB에서 실측과 출력을 선택해.':'고리마다 1·2·3 또는 북·현·종으로 네 음을 연주해. AI 공방에서 만든 악기로 바꾸면 그때부터 작품이 낸 음만 기록해.';
 }
 $('demo').onclick=()=>{own=false;setup();start()};
 $('start').onclick=()=>{if(!fusion.api)return notify('공방을 불러오는 중이야.');fusion.api.preset();arrange()};
 $('launch').onclick=()=>{
+ if(journey)return;
  if(!voicesNow.some(v=>v.pick.n>=0)){$('routeError').textContent='악기를 하나 이상 골라 줘.';return}
  const now=fusion.api.info();
  if(now.p.id!==info.p.id||now.p.rev!==info.p.rev){arrange();return}
@@ -3271,7 +3284,7 @@ $('launch').onclick=()=>{
   if(now.cut.some(k=>['light',course.button].includes(k))){$('routeError').textContent='공방에서 밝기와 버튼의 입력 끊기를 해제해 줘.';return}
   if(JSON.stringify(now.p)!==courseModel){
    if(!confirm('공방에서 작품이 바뀌었어. 수업을 멈추고 자유 항해로 전환할까? 기존 수업은 표지의 이어하기에 남아.'))return;
-   course=null;
+   studio.clear();course=null;courseModel='';
   }else if(voicesNow.some(v=>v.pick.n<0)||voicesNow[0].pick.n===voicesNow[1].pick.n){$('routeError').textContent='수업에서는 두 악기를 다르게 골라 줘.';return}
  }
  $('arrange').close();launchWork();
@@ -3306,7 +3319,7 @@ function listen(){
 }
 function lost(){
  if(!transition)return;resetRest();$('useSim').hidden=!(course&&info.usbRequired);transition=null;lit='';snapshot=null;paint('');
- $('decision').textContent='입력 중단 · 다시 연결해 줘';$('status').textContent='AI 공방 → USB 또는 가상 입력';
+ $('decision').textContent='입력 중단 · 다시 연결해 줘';$('status').textContent=journey?'☰ → V2 USB 연결 또는 가상 보드로 전환':'AI 공방 → USB 또는 가상 입력';
  for(const k of keysNow)$('reading-'+k).textContent='—';
 }
 function paint(bits){[...$('matrix').children].forEach((el,i)=>el.classList.toggle('on',bits[i]==='1'))}
@@ -3329,7 +3342,10 @@ function readSignal({result:r,values,ms,origin}){
  if(transition(v?.id||'',ms,missing,r.reasons.includes('유지 시간 대기'))&&v)note(v.pick.n,v.models.length?'ai':'rule',entry);
 }
 $('why').onclick=()=>{
- if(!snapshot)return workshop(info.usbRequired?'device':'build');
+ if(!snapshot){
+  if(journey)return notify(info.usbRequired?'☰에서 V2를 다시 연결하거나 가상 보드로 바꿔 줘.':'밝기를 바꾸고 판정이 나오면 다시 눌러 줘.');
+  return workshop(info.usbRequired?'device':'build');
+ }
  const snap=snapshot;freeze();const r=snap.result;
  $('trace').replaceChildren();$('exam').replaceChildren();$('examResult').textContent='';
  function line(key,value){const d=$el('div','');d.append($el('b',key),document.createTextNode(value));$('trace').append(d)}
@@ -3348,7 +3364,7 @@ $('why').onclick=()=>{
  }
  $('analysis').showModal();
 };
-$('improve').onclick=()=>{$('analysis').close();workshop('build')};
+$('improve').onclick=()=>{if(journey)return;$('analysis').close();workshop('build')};
 $('resume').onclick=()=>{$('analysis').close();thaw();listen()};
 $('analysis').oncancel=e=>{e.preventDefault();$('resume').click()};
 $('archive').onclick=()=>{const error=fusion.api.save();if(error)notify(error)};
@@ -4210,11 +4226,24 @@ const classroom=(()=>{
 
 // One tab-local checkpoint. The file contains no USB permission, camera or Lab history.
 const checkpointKey='resonance.class/1',resumeBox=$('resumeBox');
+// Only old tab checkpoints may have been overwritten with a different pair
+// of instruments. Never relax validation for files or edit storage on preview.
+function readTab(text){
+ try{return {text,data:readPacket(text),repaired:false}}
+ catch(error){
+  if(typeof text!=='string'||text.length>500000)throw error;
+  const data=JSON.parse(text),route=data?.route,picks=route?.picks,original=route?.course?.seed?.voicesPicked;
+  if(!data?.journey||!Array.isArray(original)||!Array.isArray(picks)||picks.length!==2||picks[0]===picks[1]||!picks.every(n=>[0,1,2].includes(n))||JSON.stringify(original)===JSON.stringify(picks))throw error;
+  route.picks=original;
+  const fixed=JSON.stringify(data);
+  return {text:fixed,data:readPacket(fixed),repaired:true};
+ }
+}
 function keepOrReplace(nextText){
  let saved;
  try{saved=sessionStorage.getItem(checkpointKey)}catch{return true}
  if(!saved||saved===nextText)return true;
- try{readPacket(saved)}catch{return true}
+ try{if(readTab(saved).text===nextText)return true}catch{return true}
  return confirm((nextText?'파일을 열면':'새 수업을 시작하면')+' 이 탭의 이전 수업 기록이 바뀌어. 계속할까?\n이전 수업이 필요하면 취소하고 ‘수업 이어하기’에서 먼저 파일로 저장해 줘.');
 }
 function packet(){
@@ -4229,7 +4258,11 @@ function classSave(){
  if(phase==='prologue')$('saveStudy').hidden=!lessonPack();
  const data=packet();if(!data)return;
  if(journey&&data.lesson)studio.syncDeck();
- try{sessionStorage.setItem(checkpointKey,JSON.stringify(data));$('saveWarning').hidden=true}catch{$('saveWarning').hidden=false}
+ try{
+  const text=JSON.stringify(data);
+  readPacket(text); // A failed save must never displace the last loadable lesson.
+  sessionStorage.setItem(checkpointKey,text);$('saveWarning').hidden=true;
+ }catch{$('saveWarning').hidden=false}
 }
 function readPacket(text){
  if(typeof text!=='string'||text.length>500000)throw Error();
@@ -4285,7 +4318,7 @@ function saveStudy(){
  try{
   const text=JSON.stringify(packet());readPacket(text);
   downloadStudy(text);classSave();return true;
- }catch{alert('수업을 저장하지 못했어. 공방에서 작품이 바뀌었는지 확인해 줘. 이전 이어하기는 남아 있어.')}
+ }catch{alert('수업 파일을 만들지 못했어. 탭을 닫지 말고 선생님에게 알려 줘. 이전 기록이 있는지는 표지의 ‘수업 이어하기’에서 확인해 줘.')}
 }
 for(const id of ['saveStudy','saveRoute','saveEnd','saveTrial'])$(id).onclick=saveStudy;
 $('teacher').onclick=showTeacher;
@@ -4312,7 +4345,11 @@ $('study').onclick=()=>{
  let text=null,msg='이 탭에 저장된 수업이 없어.';
  try{
   text=sessionStorage.getItem(checkpointKey);
-  if(text){const data=readPacket(text);msg=data.journey?`빛으로 연주하는 도시 · ${studio.stage(data.journey,data.lesson)+1} / 9차시${data.journey.finished?' · 완성':''}`:data.lesson?`최초의 공명 · 미션 ${data.lesson.step} / 5`:`${data.project.name} · ${data.route.notes.length} / 12음`}
+  if(text){
+   const tab=readTab(text),data=tab.data;text=tab.text;
+   msg=data.journey?`빛으로 연주하는 도시 · ${studio.stage(data.journey,data.lesson)+1} / 9차시${data.journey.finished?' · 완성':''}`:data.lesson?`최초의 공명 · 미션 ${data.lesson.step} / 5`:`${data.project.name} · ${data.route.notes.length} / 12음`;
+   if(tab.repaired)msg+=' · 7차시 악기로 복구할 수 있어. ‘이 탭에서 계속’을 누르면 지금까지의 연주와 함께 열려.';
+  }
  }catch{msg='탭 기록을 열 수 없어. 저장한 파일을 선택해 줘.';text=null}
  $('resumeStatus').textContent=msg;$('backupStudy').hidden=$('localStudy').hidden=!text;
  $('localStudy').onclick=()=>restoreStudy(text);$('backupStudy').onclick=()=>downloadStudy(text);resumeBox.showModal();
