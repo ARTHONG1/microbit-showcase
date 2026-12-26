@@ -327,6 +327,113 @@
 #classroom #jTeacher details{margin-top:8px}#classroom #jTeacher summary{color:#a5eee6}
 @media(max-width:740px){#jGrid{grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr)}#jNav{flex-direction:row;padding:6px}#jNav small{display:none}#game #jNav button{padding:6px 10px}#journal.visitor #jGrid{grid-template-rows:minmax(0,1fr)}#journal.visitor #jPage{padding:16px}#game #journal{font-size:15px}#journal header,#journal footer{gap:5px;padding:6px 9px}#journal header{font-size:13px}#game #journal button{padding:7px 8px;font-size:13px}#jHelp{font-size:12px}#journal footer{flex-wrap:wrap}#jHelp{order:-1;width:100%}.jPlan{gap:7px 9px;font-size:14px}#game.inStudio #prologue header b{display:none}#game.inStudio #prologue header{gap:4px;flex-wrap:wrap;margin-left:0}#game.inStudio #journalOpen{margin-left:0}#game #cover .entry{gap:3px}#game #cover .entry:not(.school) button{padding:5px;font-size:12px}}
 @media(max-height:520px){#game #journal{height:99dvh}#journal header,#journal footer{padding:3px 7px}#game #journal button{min-height:30px;padding:4px 8px}#game #cover p{margin:3px 0}}
+/* Main deck. Keep the moving city visible: artwork and controls occupy opposite thirds. */
+#game[data-phase=cover] #curtain{background:linear-gradient(90deg,#010d1bf2,#021326ad 33%,transparent 74%),linear-gradient(0deg,#021020dd,transparent 40%,#02142533)}
+#game #cover{inset:0;transform:none;max-height:none;width:100%;height:100%;justify-content:center;align-items:start;overflow:hidden;pointer-events:none;isolation:isolate}
+.qHome{width:clamp(308px,32vw,500px);margin-left:9vw;position:relative;padding:8px 2px}
+.qBrand,.qMeta{letter-spacing:.21em;font:600 clamp(10px,1vw,15px) system-ui;color:#ffdf9f}
+.qBrand:before,.qBrand:after{content:'';display:inline-block;vertical-align:middle;width:12%;margin:0 12px;height:1px;background:linear-gradient(90deg,transparent,#ffda90)}.qBrand:after{transform:scaleX(-1)}
+#game #cover h1{font:900 clamp(64px,min(10.4vw,17vh),166px)/1.2 'AppleMyungjo','Batang',serif;letter-spacing:.16em;text-indent:.16em;background:linear-gradient(#fff8da 28%,#ffe7a9 54%,#ffb559 86%);color:transparent;background-clip:text;text-shadow:none;filter:drop-shadow(0 4px 0 #733d23) drop-shadow(0 8px 20px #ffb54d33)}
+#game #cover h2{font-size:clamp(17px,min(2vw,3.5vh),31px);letter-spacing:.15em;margin:0;color:#fff8e6}
+#game #cover p{padding:0;margin:clamp(16px,4vh,44px) 0;line-height:1.7;color:#d1f0fa;font-size:clamp(15px,1.2vw,21px);background:none}
+#game #cover :is(#projectStart,#study){display:block;width:91%;min-width:0;margin:10px auto 0;min-height:clamp(44px,7vh,72px);font-size:clamp(17px,1.4vw,24px);border-radius:12px}
+#game #projectStart{position:relative;background:linear-gradient(#ffeba4,#f9b54c);border:1px solid #fff2b1;box-shadow:inset 0 0 0 3px #eb8c3044,0 4px #9b5528,0 10px 34px #f5943140;letter-spacing:.12em;font-weight:850}
+#projectStart span{position:absolute;right:8%;font-size:.85em;top:50%;transform:translateY(-50%)}
+#game #cover #study{background:#072338c9;border-color:#6393a8;color:#c9faff;font-size:16px}
+#game #cover button:hover,#game #journal button:enabled:hover{filter:brightness(1.2)}#game #cover button:active,#game #journal button:enabled:active{filter:brightness(.86)}
+#game .qShort button{background:none;border:0;color:#d8e9f4;backdrop-filter:none;font-size:14px;padding:8px 14px;text-shadow:0 1px 4px #000}
+.qShort{margin-top:6px}.qShort button+button:before{content:'·';position:relative;left:-15px;color:#ffce88}
+.qMeta{position:absolute;bottom:4%;right:4%;letter-spacing:.08em;text-shadow:0 2px 5px #000}
+.qHero{overflow:clip;width:min(55vw,92vh);aspect-ratio:1;position:absolute;left:71%;top:49%;transform:translate(-50%,-50%);background:radial-gradient(#49e8ff55,transparent 64%);z-index:-1}
+.qHalo,.qRay{position:absolute;inset:0;width:100%;height:100%;color:#ffeab498;filter:drop-shadow(0 1px 6px #bcfaff)}
+.qRay{rotate:10deg;filter:drop-shadow(0 23px 16px #000a) drop-shadow(0 0 29px #63e5ff55)}
+@media(prefers-reduced-motion:no-preference){.qHalo{animation:qSpin 76s infinite linear}.qRay,.qPilot{animation:qFloat 4s infinite ease-in-out}.qFin{animation:qWings 4s infinite ease-in-out}.qEyes{animation:qBlink 5.8s infinite}.qHome{animation:qUp .72s ease-out}}
+@keyframes qSpin{to{transform:rotate(1turn)}}@keyframes qFloat{50%{transform:translateY(-4%) rotate(-4deg)}}@keyframes qWings{50%{transform:rotate(-12deg)}}@keyframes qBlink{94%,98%{transform:scaleY(1)}96%{transform:scaleY(.08)}}@keyframes qUp{from{opacity:0;translate:0 12px}}
+#game #modes{background:linear-gradient(135deg,#0e3446,#061928);width:min(410px,94vw);border-radius:20px;padding:22px;max-height:92dvh}
+#modes::backdrop{background:#010f20bf;backdrop-filter:blur(6px)}#modes header{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}#game #modes>button{width:100%;margin:4px auto;min-height:48px;color:#d4fbff;background:#143e50;border:1px solid #48818a;font-size:16px}
+@media(max-width:900px) and (orientation:portrait){#game[data-phase=cover] #curtain{background:linear-gradient(#08162b24 10%,#061832b8 44%,#020e1ef2 92%)}#game #cover{align-items:center;justify-content:end;padding-bottom:6vh}.qHome{margin:0;width:min(95vw,390px)}.qHero{left:50%;top:24%;width:min(91vw,49vh)}#game #cover h1{font-size:10.4vh}#game #cover p{margin:1.6vh auto;font-size:14px}.qMeta{bottom:1.8%;right:auto;font-size:10px}#game #cover :is(#projectStart,#study){min-height:42px;padding:8px;margin-top:8px}}
+@media(max-height:630px){.qHome{margin-left:4vw}#game #cover h1{font-size:13vh}#game #cover p{margin:1.7vh 0;font-size:14px;line-height:1.45}#game #cover :is(#projectStart,#study){min-height:38px;margin-top:7px;padding:6px}#game .qShort button{min-height:32px;padding:5px 14px}.qShort{margin-top:4px}}
+@media(max-height:630px) and (orientation:portrait){.qHome{margin:0}.qHero{top:22%}#game #cover h1{font-size:9vh}}
+@media(max-height:420px) and (orientation:landscape){.qMeta,.qBrand{display:none}.qHome{margin-left:2vw;width:46vw}#game #cover p{font-size:12px}.qHero{left:74%;width:48vw}#game #cover h2{font-size:14px}#game #cover h1{font-size:14vh}}
+@media(max-height:330px){#game #cover p{display:none}}
+/* Expedition map and active quest. */
+#game #journal{width:min(1420px,98vw);height:min(1040px,96dvh);background:#061728;border-radius:22px;border:1px solid #668898;box-shadow:0 20px 75px #010916dd}
+#journal header,#journal footer{padding:10px clamp(12px,2vw,28px);background:linear-gradient(95deg,#11374a,#071b2b);gap:10px}
+#game #journal header #qLamps{margin-right:auto;color:#ffdf99;letter-spacing:.04em;font-weight:700;font-size:clamp(13px,1.3vw,19px);background:none;border:0;padding:0;opacity:1;pointer-events:none}#game #journal header button{font-size:13px;min-height:35px;padding:6px 11px;background:#061a2b80;border-radius:9px}
+#jGrid{grid-template-columns:minmax(0,1.34fr) minmax(422px,1fr);grid-template-rows:minmax(0,1fr);overflow:hidden}
+#qSea{display:grid;place-items:center;background:radial-gradient(ellipse at center,#1e7680,#041026 77%);container-type:size;min-width:0;min-height:0;overflow:hidden}
+#game #journal #jNav{display:block;position:relative;aspect-ratio:720/660;width:min(100cqw,109.09cqh);background:none;overflow:visible;padding:0;isolation:isolate}
+#jNav canvas{width:100%;height:100%;position:absolute;inset:0;mask-image:radial-gradient(ellipse 68% 72% at center,#000 65%,transparent 100%)}
+#game #journal #jNav button,.qPin{--size:clamp(42px,7cqw,58px);width:var(--size);height:var(--size);min-height:0;text-align:center;display:grid;place-items:center;position:absolute;translate:-50% -50%;padding:0;border-radius:50%;font:bold clamp(16px,3cqw,23px) Georgia,serif;color:#d8edf8;background:linear-gradient(#275975,#102842);border:2px solid #98c5d0;box-shadow:0 3px 0 #03111e,0 5px 12px #001428df,inset 0 0 0 3px #05152a;opacity:1}
+#game #journal #jNav .here{color:#472706;background:linear-gradient(#fffad3,#ffbe43);border-color:#fff8b7;box-shadow:0 0 28px #f6b54e,0 4px 0 #9b4b22,inset 0 0 0 2px #db8439}
+#game #journal #jNav .lit{background:#116455;color:#c3fff3;border-color:#74ffeb}
+.qPin{background:none;border:1px solid #ffea9d;box-shadow:0 0 8px #ffbe55;pointer-events:none;scale:1.23}
+.qMedal{position:absolute;bottom:1%;left:50%;translate:-50%;padding:7px 18px;border-radius:30px;background:#16293bef;color:#ffdf91;font-weight:750;border:1px solid #e8ae65;white-space:nowrap;pointer-events:none}
+@media(prefers-reduced-motion:no-preference){.qPin{animation:qPulse 1.8s infinite}.qMedal{animation:qPrize 3s both}#jNav .ignite{animation:qWin .84s both}#jTitle,.qSpeech,.qList,.jCells{animation:qUp .36s ease-out}}
+@keyframes qPulse{0%{scale:1.05;opacity:0}20%{opacity:1}100%{scale:1.64;opacity:0}}
+@keyframes qPrize{0%,100%{opacity:0;transform:translateY(18px)}12%,85%{opacity:1;transform:none}}
+@keyframes qWin{40%{scale:1.32;box-shadow:0 0 22px 14px #fff3aa,0 0 85px 30px #ffb639}}
+#jPage{background:linear-gradient(145deg,#0f3144,#071b2e 72%);padding:clamp(16px,2.2vw,36px);box-shadow:-12px 0 36px #0003;isolation:isolate}
+#game #jTitle{margin:5px 0 16px;color:#fff7e2;font-size:clamp(23px,2.35vw,36px)}
+.qSpeech{display:flex;align-items:center;gap:14px;margin:10px 0 16px;font-weight:550;line-height:1.55;color:#d6f5f5}
+.qPilot{flex:0 0 22%;width:22%;overflow:visible;filter:drop-shadow(0 4px 8px #010e25)}
+.qSpeech span{position:relative;margin-left:6px;border-radius:14px;background:#194459;border:1px solid #68a3b85c;padding:10px 14px}
+.qSpeech span:before{content:'';position:absolute;width:13px;height:13px;top:45%;left:-7px;rotate:45deg;background:#194459}
+#game #journal :is(#jConcept,#qPreview,#jGuest){width:100%;background:#124152;border-color:#66cfc9;color:#affff3;border-radius:11px;font-size:15px;margin:5px 0}
+#game #journal #jGuest{color:#06182a;background:#88f5dc;min-height:48px}
+#game #journal .jCells button{background:#102b42;color:#a6d8ff;display:flex;justify-content:center;align-items:center;flex-direction:column;padding:8px 1px;gap:4px;border:1px solid #416583;border-radius:12px;font-size:14px;min-height:62px}
+.jCells button svg{width:27px;height:27px}.jCells{gap:9px;margin:10px 0}.jCells b{font-size:13px}.jCells .qPick b{color:#ffe288}
+#game #journal .jCells button:last-child{color:#ffdb87}#game #journal .jCells button[aria-pressed=true]{background:linear-gradient(#b4faff,#6eb9ff);color:#07213b;border-color:#d8faff;box-shadow:0 0 20px #4abcff36}
+#game #journal .jCells button:last-child[aria-pressed=true]{background:linear-gradient(#fff0ad,#ffb34f);border-color:#fffabb;color:#49260c;box-shadow:0 0 20px #ffbf5138}
+#game #journal .qPlaying button[aria-pressed=true]{box-shadow:0 0 0 3px white,0 0 23px #fff;scale:1.05}
+.qList{margin:18px 0}.qGoal{display:flex;gap:10px;align-items:center;padding:11px 0;border-bottom:1px solid #6e9eb136;font-size:16px}.qGoal span,.qGoal strong{color:#ffdf90}.qGoal strong{margin-left:auto;font-variant-numeric:tabular-nums;white-space:nowrap}.qGoal.achieved *{color:#87f4d5}
+#jPage .jField{margin-top:14px;font-size:15px;color:#ffdfaa}#jPage textarea{background:#041929;color:#fff8ee;border-color:#638b9a;min-height:65px;padding:8px 11px}#jPage textarea::placeholder{color:#a7c2d0}
+#jPage summary{cursor:pointer;color:#9fccd5;padding:9px 0;font-size:14px}.qGuide{margin-top:14px;border-top:1px solid #ffffff1f;font-size:15px}
+#jHelp{font-size:15px;color:#d3f2ff}#game #journal #jNext{font-size:16px;min-height:46px;padding:9px 22px;border-radius:10px}#game #journal #jSave{border-radius:10px}
+#game #journal.visitor #qSea{display:none}#game #journal.visitor #jGrid{grid-template:1fr/1fr}#game #journal.visitor #jPage{padding:clamp(15px,3vw,50px) max(16px,(100% - 760px)/2)}
+@media(max-width:900px) and (orientation:portrait),(max-width:699px) and (min-height:521px){
+ #game #journal{width:100vw;height:100dvh;border:none;border-radius:0}#journal header,#journal footer{gap:5px;padding:6px 9px}#game #journal header button{padding:4px 6px;font-size:12px;min-height:34px}#qLamps{font-size:13px;letter-spacing:0}
+ #journal:not(.visitor) #jGrid{grid-template:min(55vw,30dvh) minmax(0,1fr)/minmax(0,1fr)}
+ #journal:not(.visitor) #jPage{padding:12px 5vw 26px;scroll-padding-block:10px}
+ #journal:not(.visitor) #jGrid.folded{grid-template-rows:0 minmax(0,1fr)}#jGrid.folded #qSea{visibility:hidden}
+ #game #journal:not(.visitor) header #qLamps{cursor:pointer;pointer-events:auto;background:#102f40;border:1px solid #7dbac1;padding:4px 7px}
+ #journal:not(.visitor) #qLamps:after{content:' ▴'}#journal #qLamps[aria-expanded=false]:after{content:' ▾'}
+ #game #journal #jNav button,.qPin{--size:clamp(30px,4.7vh,42px);font-size:15px}.qMedal{bottom:42%;font-size:13px}#game #jTitle{font-size:22px;margin:2px 0 7px}.qSpeech{font-size:14px;margin:7px 0 10px}.qSpeech span{padding:7px 10px}.qPilot{flex-basis:18%}
+ #journal footer{flex-wrap:wrap}#jHelp{order:-1;width:100%;font-size:13px}#game #journal #jNext{font-size:14px;padding:7px 13px;min-height:40px}.jCells{gap:5px}#game #journal .jCells button{min-height:48px;font-size:13px;padding:6px 1px;gap:2px}.jCells button svg{width:20px;height:20px}.qGoal{font-size:14px}
+}
+@media(max-height:520px) and (orientation:landscape){#journal:not(.visitor) #jGrid{display:grid;grid-template:minmax(0,1fr)/minmax(0,1fr) minmax(280px,55%);overflow:hidden}#qSea{height:100%;min-height:0}#journal:not(.visitor) #jPage{overflow:auto;padding:12px 16px}#game #journal #jNav button,.qPin{--size:32px;font-size:14px}#journal footer{flex-wrap:nowrap;padding:4px 8px}#jHelp{width:auto;order:0;font-size:12px}#game #journal #jNext{padding:5px 10px;font-size:13px;min-height:34px}.qMedal{bottom:40%;font-size:12px}}
+/* Live controls on the board, then the guest relay and cleared map. */
+#game.inStudio #prologue header b span,#game.inStudio #depth{display:none}
+#game.inStudio #lesson{border-radius:16px;border:1px solid #6096a58c;background:linear-gradient(145deg,#113847f7,#051627f9 80%)}
+#game.inStudio #chapter{color:#8bf3df;font:700 13px system-ui;letter-spacing:.08em}
+#game.inStudio #prologue #objective{font-size:clamp(22px,2vw,34px);color:#fff0cd}
+#game.inStudio #prologue :is(button,select,input:not([type=range])){border-radius:9px}
+#game.inStudio #prologue #source{justify-content:space-between}#game.inStudio #prologue[data-step="0"] #source{display:grid;grid-template-columns:1fr}
+#game.inStudio #prologue[data-step="0"] #source button{font-size:17px;min-height:55px}
+#game.inStudio #prologue[data-step="0"] #relic{filter:drop-shadow(0 14px 22px #032431)}
+#game.inStudio #prologue #inputs label{padding:3px 10px;border-radius:10px;background:#06152680;border:1px solid #6aa1bc3d;row-gap:0}
+#game.inStudio #prologue #inputs label:has(.right){border-color:#4ad6bb80;background:#0d3741}
+#game.inStudio #prologue #inputs input{accent-color:#80eede}#game.inStudio #prologue #control-light{accent-color:#ffc562}
+#game.inStudio #prologue #jCapture:enabled,#game.inStudio #prologue #test1,#game.inStudio #prologue #add1{background:#633f21;color:#ffe6a6;border-color:#d89a53}
+#game.inStudio #prologue #test0,#game.inStudio #prologue #add0{background:#193e68;color:#b1edff;border-color:#61a2e1}
+#game.inStudio #prologue #onward:disabled{background:#0c2536;box-shadow:none;border:1px dashed #618799;color:#9bbed2;opacity:.85}
+#game.inStudio #prologue #onward:enabled{position:sticky;bottom:6px;z-index:2}
+#orbit.qBeam{cursor:ew-resize;touch-action:pan-y}
+#orbit.qBeam:before,#orbit.qBeam:after{content:'';position:absolute;left:10%;right:10%;bottom:9%;height:5px;border-radius:4px;background:linear-gradient(90deg,#225cba,#3197c6,#affeec,#ffeb92,#ffa650);box-shadow:0 0 16px #4bb4d6}
+#orbit.qBeam:after{left:var(--beam,50%);right:auto;translate:-50% 40%;width:18px;height:18px;border-radius:50%;border:2px solid #fff8da;background:#ffcc57;box-shadow:0 0 18px #ffb641}
+#qTrack{display:flex;align-items:center;justify-content:center;gap:18px;width:min(510px,94%);background:linear-gradient(100deg,#04193290,#0a3547de);border:1px solid #7ac8cc5c;border-radius:20px;padding:11px 18px;text-align:left;color:#ffe9bd;font-size:clamp(15px,1.3vw,21px)}
+#qTrack .qPilot{max-width:90px;flex-basis:20%}#qTrack>div{flex:1}.qShards,.qShards span{display:flex;align-items:center;gap:14px}.qShards{margin-top:5px}.qShards span{gap:7px}.qShards strong{font-size:14px;color:#c4eaf0;white-space:nowrap}
+.qShards i{display:block;height:10px;width:10px;rotate:45deg;border:1px solid #b1e3ef70;background:#06162a}.qShards .qGot{background:#95ffdf;box-shadow:0 0 10px #85fff3;border-color:white}
+#game.inStudio #jCapture:enabled{color:#052a35;background:#92f5de;border-color:#c6fff4;font-weight:bold}
+#game.inStudio #feedback{font-size:15px;color:#b5e8f2;margin-top:6px}
+#game.inStudio .jReadings,.qBeats{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;text-align:center}
+#game.inStudio .jReadings span,.qBeats b{display:flex;flex-direction:column;align-items:center;background:#082032;border-radius:8px;border:1px solid #50798775;padding:4px;font-size:14px;font-variant-numeric:tabular-nums}
+.jReadings svg,.qBeats svg{width:19px;color:#a5d9ff}.jReadings span:nth-child(even) svg{color:#ffd477}
+#game.inStudio :is(.jReadings,.qBeats) .current{border-color:#ffd274;background:#634627;color:#fff5ad}#game.inStudio :is(.jReadings,.qBeats) .got{border-color:#81ebd8;background:#114550}
+.qBeats{grid-template-columns:repeat(4,1fr);margin:17px 0}.qBeats svg{width:36px;margin:5px 0;color:inherit}.qBeats b{font-size:17px}
+.qFinal{display:flex;align-items:center;gap:20px;overflow:hidden;border-radius:15px;background:linear-gradient(120deg,#08495b,#051b31);padding-right:18px;margin-bottom:20px}.qFinal canvas{display:block;width:35%;flex-shrink:0}.qFinal b{color:#98efd9}
+@media(min-width:951px) and (max-height:830px){#game.inStudio #lesson>div{padding:15px 20px;gap:7px}#game.inStudio #prologue #task{gap:5px}#game.inStudio #prologue header{padding:11px 0}}
+@media(max-width:750px),(max-width:950px) and (orientation:portrait){#qTrack{padding:6px 10px;font-size:14px;width:100%}#qTrack .qPilot{display:none}.qShards{gap:10px;margin-top:2px}.qShards i{width:8px;height:8px}#game.inStudio #feedback{font-size:13px;margin-top:3px}#game.inStudio #prologue #onward{position:static}#game.inStudio #prologue:not([data-step="0"]){grid-template-rows:auto clamp(240px,38vh,380px) auto}.qFinal{display:block;padding:14px}.qFinal canvas{width:min(90%,290px);margin:0 auto 12px}}
 </style></head>
 <body>
 <canvas id="ocean" aria-label="수몰 도시와 탐사선 · 드래그로 시점 변경"></canvas>
@@ -334,27 +441,35 @@
  <div id="curtain"></div>
  <div id="loading" role="status">수면 아래의 도시를 깨우는 중…</div>
  <section id="cover" hidden>
-  <div id="emblem"><svg viewBox="0 0 110 76" stroke="currentColor" fill="none" stroke-width="1.3"><circle cx="55" cy="36" r="27"/><path d="M4 36H28M82 36H106M55 1L75 36L55 71L35 36Z M40 36H70M47 25V47M63 25V47M55 8V64M51 17V55M59 17V55"/></svg></div>
-  <div class="bookMark">공명　/　마이크로비트와 AI　 ·　 초등 5–6</div>
-  <h1><em>빛</em>으로 연주하는 도시</h1>
-  <p>설명서만 보고 친구가 연주할 수 있는 AI 악기를 만들어 봐.</p>
-  <button class="start gold" id="projectStart">6시간 프로젝트 시작　→</button>
-  <div class="entry school"><button id="study">수업 이어하기</button><button id="teacher">교사용 안내</button></div>
-  <div class="entry short"><button id="openBook">개념 교재</button><button id="teach">40분 빠른 실습</button></div>
-  <div class="entry"><button id="start">빛의 배지로 출항</button><button id="create">AI 공방 · 작품 열기</button><button id="demo">자유 연주</button></div>
-  <button id="last" hidden>지난 항해의 곡 듣기</button>
-  <small>2인 1조　 /　 40분 × 9차시　 /　 V2 또는 가상 보드</small>
+  <div class="qHero" aria-hidden="true">
+   <svg viewBox="-300 -300 600 600" class="qHalo" fill="none" stroke="currentColor"><circle r="231"/><circle r="222" stroke-width="6" stroke-dasharray="1 7"/><circle r="179" stroke-dasharray="85 12 4 12"/><path d="M0 -256L16 -231L0 -206L-16 -231Z M0 256L16 231L0 206L-16 231Z"/><circle r="260" stroke-dasharray="2 32" stroke-width="3"/></svg>
+   <svg viewBox="-272 -125 544 250" class="qRay"><use href="#rayBot"/></svg>
+  </div>
+  <div class="qHome">
+   <div class="qBrand">R E S O N A N C E</div><h1>공명</h1><h2>빛으로 연주하는 도시</h2>
+   <p>빛으로 AI 악기를 만들어<br>잠든 도시의 등불 아홉 개를 깨워 줘.</p>
+   <button class="gold" id="projectStart">모험 시작 <span>▶</span></button>
+   <button id="study">수업 이어하기</button>
+   <div class="qShort"><button id="otherModes">다른 모드</button><button id="teacher">교사용 안내</button></div>
+  </div>
+  <div class="qMeta">micro:bit × AI　 ·　 9개 퀘스트　 /　 6시간</div>
  </section>
+ <dialog id="modes" aria-labelledby="qMenuTitle">
+  <header><h2 id="qMenuTitle">다른 모드</h2><button>닫기 ×</button></header>
+  <button id="openBook">개념 교재</button><button id="teach">40분 빠른 실습</button>
+  <button id="start">빛의 배지로 출항</button><button id="create">AI 공방 · 작품 열기</button><button id="demo">자유 연주</button>
+  <button id="last" hidden>지난 항해의 곡 듣기</button>
+ </dialog>
  <dialog id="journal" aria-labelledby="jTitle">
-  <header><b>공명　/　빛으로 연주하는 도시</b><button id="jClose">닫기 ×</button></header>
-  <div id="jGrid"><nav id="jNav" aria-label="프로젝트 여정"></nav><div id="jPage"></div></div>
+  <header><button id="qLamps" aria-controls="qSea" disabled></button><button id="qMute">소리 끄기</button><button id="jClose">닫기 ×</button></header>
+  <div id="jGrid"><div id="qSea"><nav id="jNav" aria-label="도시 지도"></nav></div><div id="jPage"></div></div>
   <footer><button id="jSave">수업 저장</button><span id="jHelp" role="status"></span><button id="jNext" class="gold"></button></footer>
  </dialog>
  <section id="prologue" hidden aria-label="최초의 공명">
   <header><b>공명　<span> /　최초의 공명</span></b><div id="stars" aria-hidden="true"></div><button id="journalOpen" hidden>제작 노트</button><button id="readBook">탐구 교재</button><button id="saveStudy" hidden>수업 저장</button><button id="quiet">소리 끄기</button><button id="leave">표지로</button></header>
   <div id="sanctum">
    <div id="orbit" aria-hidden="true"><canvas id="aether"></canvas><div id="relic" inert></div></div>
-   <div id="echo"><small id="depth"></small><strong id="feedback"></strong></div>
+   <div id="echo"><div id="qTrack" hidden></div><small id="depth"></small><strong id="feedback"></strong></div>
   </div>
   <article id="lesson"><div>
    <small id="chapter"></small><h2 id="objective" tabindex="-1"></h2><p id="story"></p>
@@ -3604,10 +3719,10 @@ function resumeLesson(data){
    if(!awake.has(k)&&Math.abs(base[k]-value)>=delta){awake.add(k);spark(awake.size-1);classSave()}
    if(awake.has(k)){put($('done-'+k),'✓ 감지');$('done-'+k).className='right'}
   }
-  if(step===1){next.disabled=awake.size<3||lost;put(echo,awake.size===3?'전력 복구　 /　아직은 센서뿐이야':`감각 회로　${awake.size} / 3`)}
+  if(step===1){next.disabled=awake.size<3||lost||!!journey&&journey.readings.length<6;put(echo,awake.size===3?'전력 복구　 /　아직은 센서뿐이야':`감각 회로　${awake.size} / 3`)}
   if(step===5){
    if(lost){signal=off;preview='연결 중단 · 무음';next.disabled=true}
-   else{if(!fusion.api.live)perform();next.disabled=!bothPlayable||!played.size||data.light==null}
+   else{if(!fusion.api.live)perform();next.disabled=!bothPlayable||!played.size||data.light==null||!!journey&&(played.size!==2||!piece.trim())}
    put(echo,preview||'연주 준비');
   }
  }
@@ -3618,6 +3733,7 @@ function resumeLesson(data){
  chamber=now=>{
   if(now-prevDraw<32)return;prevDraw=now;
   const data=lab?.state()||{light:32};refresh(data);
+  if(journey&&$('orbit').classList.contains('qBeam'))$('orbit').style.setProperty('--beam',(10+80*(data.light??0)/255)+'%');
   const w=arc.clientWidth,h=arc.clientHeight,k=Math.min(1.6,devicePixelRatio,1150/Math.max(w,h)),r=min(w,h)*.407;
   if(!r)return;
   if(arc.width!==Math.round(k*w)||arc.height!==Math.round(k*h)){arc.width=Math.round(k*w);arc.height=Math.round(k*h)}
@@ -3724,7 +3840,7 @@ function drawTrial(){
  const m=info.p.models[0],events=course.gates,prior=events[gate],usb=info.real.includes('light');
  const teach=gate===1&&prior&&!course.extra,collect=!prior||teach;
  const body=$('question');body.replaceChildren();
- $('trialTitle').textContent=gateNames[gate];$('trialIndex').textContent=`${zones[gate]}  /  ${gate+1} · 3     AI v${m.version}`;
+ $('trialTitle').textContent=gateNames[gate];$('trialIndex').textContent=(journey?'QUEST 08　·　':'')+`${zones[gate]}  /  ${gate+1} · 3     AI v${m.version}`;
  const line=(text,tag='p')=>{const el=$el(tag,text);body.append(el);return el};
  const actions=()=>{const row=line('','div');row.className='actions';return row};
  if(journey&&gate===0)line('8차시 · 첫 네 음 목표　'+journey.motif.map(i=>instruments[course.seed.voicesPicked[i]]).join(' → '));
@@ -3905,7 +4021,7 @@ const classroom=(()=>{
   plan.append(el('h3','한 작품으로 6시간 · 9차시 × 40분'),
    el('p','의뢰: 처음 온 친구도 설명서만 보고 네 칸을 연주할 수 있는 빛 악기를 만듭니다. 센서 → 예시 → AI 판단 → 사람이 정한 출력 → 관객 반응을 한 작품에서 추적하세요.'),
    el('p','쉬는 시간 별도. 두 명에 PC 한 대와 이어폰, 가상 보드 또는 V2 한 대. 처음에는 작은 음량으로 두세요. 조작자와 관찰자를 매 차시 바꿉니다. 1~3, 4~6, 7~9차시를 120분씩 나눠도 됩니다.'),
-   el('p','첫 시간은 프로젝트 시작 → 보드 선택. 이후에는 수업 이어하기. 매 차시 마지막 10분에 노트 한 줄을 확인하고 수업 저장을 눌러 차시가 표시된 파일을 팀별 폴더에 보관하세요. 다음 차시로 넘어가기 전 저장했으면 노트에서 바로 이어갑니다. 복귀는 가상으로 시작하며 USB는 다시 연결합니다.'));
+   el('p','첫 시간은 모험 시작 → 보드 선택. 퀘스트 하나가 한 차시입니다. 지도에서 작전 힌트와 짝 활동을 펼쳐 보세요. 이후에는 수업 이어하기. 매 차시 마지막 10분에 노트 한 줄을 확인하고 수업 저장을 눌러 차시가 표시된 파일을 팀별 폴더에 보관하세요. 다음 차시로 넘어가기 전 저장했으면 노트에서 바로 이어갑니다. 복귀는 가상으로 시작하며 USB는 다시 연결합니다.'));
   stations.forEach((st,i)=>{
    const block=el('details');block.append(el('summary',`${i+1}차시　${st.name}`),el('h3',st.question));
    st.tasks.forEach((s,k)=>block.append(el('p',['0–5분','5–30분','30–40분'][k]+'　'+s)));
@@ -3924,7 +4040,7 @@ const classroom=(()=>{
    main.querySelector('.cl-intro').style.setProperty('--light',String(Number(range.value)/255));
   };
   main.append(rubric());
-  foot.append(button('프로젝트 시작 →',()=>{dialog.close();document.getElementById('projectStart').click()}),button('개념 교재 열기',()=>{
+  foot.append(button('모험 시작 →',()=>{dialog.close();document.getElementById('projectStart').click()}),button('개념 교재 열기',()=>{
    dialog.close();document.getElementById('openBook').click();
   },'gold'));
   dialog.showModal();
@@ -4052,6 +4168,7 @@ const classroom=(()=>{
   privacy.id='classPrivacy';
   const article=el('article');article.append(el('h3',title,'cl-title'));report(article,data);
   if(journey?.finished){
+   studio.finale(main);
    privacy.textContent='9차시 성찰과 별명은 제작 노트에서 가져왔어요. 개인 정보가 없는지 확인하고 카드와 수업 파일을 따로 저장하세요.';
    reflection.value=journey.notes[8];reflection.readOnly=team.readOnly=true;
    article.append(el('h3','빛으로 연주하는 도시 · 처음과 마지막'),el('p',studio.evidence(0)[0]),el('p',studio.evidence(7)[0]),el('p',studio.evidence(8).at(-1)));
@@ -4111,6 +4228,7 @@ function packet(){
 function classSave(){
  if(phase==='prologue')$('saveStudy').hidden=!lessonPack();
  const data=packet();if(!data)return;
+ if(journey&&data.lesson)studio.syncDeck();
  try{sessionStorage.setItem(checkpointKey,JSON.stringify(data));$('saveWarning').hidden=true}catch{$('saveWarning').hidden=false}
 }
 function readPacket(text){
@@ -4521,6 +4639,435 @@ const stations = [
   }
 ];
 
+// A brass survey ray. One vector rig for the title, the radio and the map.
+function courier(){
+ const rig=document.createElementNS('http://www.w3.org/2000/svg','svg');
+ rig.setAttribute('aria-hidden','true');rig.setAttribute('width',0);rig.setAttribute('height',0);
+ rig.style.position='absolute';
+ rig.innerHTML=`<defs>
+ <linearGradient id="brass" x2=".2" y2="1"><stop stop-color="#fff8c4"/><stop offset=".21" stop-color="#fcb36b"/><stop offset=".4" stop-color="#9b4d28"/><stop offset=".52" stop-color="#ffda87"/><stop offset=".8" stop-color="#a75c37"/><stop offset="1" stop-color="#492732"/></linearGradient>
+ <linearGradient id="enamel" x2=".15" y2="1"><stop stop-color="#cffff6"/><stop offset=".26" stop-color="#46dada"/><stop offset=".48" stop-color="#08728e"/><stop offset=".79" stop-color="#12334c"/><stop offset="1" stop-color="#020f24"/></linearGradient>
+ <radialGradient id="visor" cx="48%" cy="28%" r="70%"><stop stop-color="#277b88"/><stop offset=".35" stop-color="#0b344b"/><stop offset=".72" stop-color="#041123"/><stop offset="1" stop-color="#0b697e"/></radialGradient>
+ <radialGradient id="heart"><stop stop-color="white"/><stop offset=".33" stop-color="#fff1a2"/><stop offset=".6" stop-color="#ff933e"/><stop offset="1" stop-color="#cc491a" stop-opacity="0"/></radialGradient>
+ <g id="fin" stroke="url(#brass)" stroke-linejoin="round">
+  <path fill="url(#enamel)" stroke-width="5" d="M-30 18 Q-110 55 -181 4 L-148 8 Q-210 -6 -252 -83 C-159 -30 -113 -73 -42 -23Z"/>
+  <path fill="#00697f" stroke-width="3" d="M-70 -15 Q-142 -18 -216 -58 Q-133 23 -71 5Z"/>
+  <path fill="#052635" stroke-width="3" d="M-54 17 C-119 57 -149 18 -181 4 Q-117 19 -78 -9Z"/>
+  <path fill="none" stroke="#adfff2" stroke-width="2" d="M-239 -72 Q-179 -38 -110 -39 M-180 -39 Q-134 -9 -97 -8"/>
+  <path fill="#052035" stroke-width="4" d="M-41 15 Q-66 13 -134 -38 Q-100 -45 -54 -35 L-33 -18Z"/>
+  <path fill="#95fff4" d="M-83 -15 L-111 -32 L-88 -27 L-74 -16Z"/>
+  <path fill="#fbd591" d="M-43 34 Q-83 67 -111 59 Q-86 55 -69 20Z"/>
+  <path fill="none" stroke-width="4" d="M-41 -24 Q-66 -75 -110 -71"/>
+  <circle fill="url(#heart)" stroke="none" cx="-110" cy="-71" r="14"/><circle fill="#fffadd" cx="-110" cy="-71" r="4"/>
+ </g>
+ <g id="rayBot">
+  <use href="#fin" class="qFin"/><g transform="scale(-1 1)"><use href="#fin" class="qFin"/></g>
+  <path d="M0 99 Q-6 64 -51 33 C-112 -20 -52 -56 0 -62 C52 -56 112 -20 51 33 Q6 64 0 99Z" fill="url(#enamel)" stroke="url(#brass)" stroke-width="6"/>
+  <path fill="url(#brass)" d="M-70 -5 L-43 -33 L-10 -47 L0 -76 L10 -47 L43 -33 L70 -5 L44 33 L0 68 L-44 33Z"/>
+  <path d="M-59 -8 Q-48 -37 0 -33 Q48 -37 59 -8 Q63 22 0 45 Q-63 22 -59 -8" fill="url(#visor)" stroke="#ffe6ac" stroke-width="2"/>
+  <g class="qEyes" fill="#9efffa"><rect x="-30" y="-11" width="11" height="26" rx="6"/><rect x="19" y="-11" width="11" height="26" rx="6"/></g>
+  <path d="M-12 -41 L0 -68 L12 -41 L0 -21Z" fill="#0c5366" stroke="#ffe4a7" stroke-width="2"/>
+  <circle fill="url(#heart)" cy="-42" r="20"/><path fill="#ffffdd" d="M0 -56 L5 -42 L0 -31 L-5 -42Z"/>
+  <path d="M-7 18 Q0 24 7 18" fill="none" stroke="#89fff1" stroke-width="3" stroke-linecap="round"/>
+ </g></defs>`;
+ document.body.prepend(rig);
+}
+courier();
+$('otherModes').onclick=()=>$('modes').showModal();
+$('modes').addEventListener('click',e=>{if(e.target.closest('button'))$('modes').close()},true);
+
+// The drowned city. All distances are in chart units, including the clear
+// space at the foot of each district reserved for the caller's controls.
+function drawQuestAtlas(canvas, cleared, selected) {
+  const c = canvas.getContext('2d');
+  if (!c) return;
+  const {sin, cos, PI, abs, max} = Math, tau = PI*2;
+  const nodes = [[17,79],[41,86],[68,78],[83,57],[56,53],[25,49],[16,26],[43,20],[73,23]]
+    .map(([x,y]) => [x*7.2,y*6.6]);
+  const radii = [77,77,72,87,98,81,76,80,104];
+  let seed = 76251;
+  const rand = () => (seed = (Math.imul(seed,1664525)+1013904223) >>> 0)/4294967296;
+  const jitter = n => (rand()*2-1)*n;
+  const pick = a => a[Math.floor(rand()*a.length)];
+  const ink = '#061931', foam = '#a0fff3', pearl = '#fff7cc';
+  function gradient(g, colors) {
+    colors.forEach((color,i) => g.addColorStop(i/(colors.length-1),color));
+    return g;
+  }
+  const wash = (x,y,u,v,...colors) => gradient(c.createLinearGradient(x,y,u,v),colors);
+  function glow(x,y,w,h,color) {
+    c.save(); c.translate(x,y); c.scale(w,h);
+    c.fillStyle = gradient(c.createRadialGradient(0,0,0,0,0,1),[color,color.slice(0,7)+'00']);
+    c.fillRect(-1,-1,2,2); c.restore();
+  }
+  function paint(fill, stroke, width=1) {
+    if (fill) { c.fillStyle=fill; c.fill(); }
+    if (stroke) { c.strokeStyle=stroke; c.lineWidth=width; c.stroke(); }
+  }
+  function oval(x,y,w,h,fill,stroke,width,tilt=0) {
+    c.beginPath(); c.ellipse(x,y,w,h,tilt,0,tau); paint(fill,stroke,width);
+  }
+  function trace(points) {
+    c.beginPath(); c.moveTo(points[0],points[1]);
+    for(let i=2;i<points.length;i+=2) c.lineTo(points[i],points[i+1]);
+  }
+  function shape(fill,points,stroke,width) {
+    trace(points); c.closePath(); paint(fill,stroke,width);
+  }
+  function pen(stroke,width,...points) { trace(points); paint(null,stroke,width); }
+  function star(x,y,r,color) {
+    glow(x,y,r*2,r*2,color+'64');
+    shape(color,[x-r,y,x-r*.17,y-r*.17,x,y-r*1.55,x+r*.17,y-r*.17,x+r,y,
+      x+r*.17,y+r*.17,x,y+r*1.55,x-r*.17,y+r*.17]);
+  }
+  function ripple(x,y,w,h,a,b,color,weight=1) {
+    c.beginPath(); c.ellipse(x,y,w,h,0,a,b); paint(null,color,weight);
+  }
+  c.save();
+  c.setTransform(canvas.width/720,0,0,canvas.height/660,0,0);
+  c.globalAlpha=1; c.globalCompositeOperation='source-over';
+  c.lineJoin='round'; c.lineCap='round'; c.setLineDash([]);
+  c.fillStyle=wash(0,0,125,660,'#142e58','#0a4a66','#053b56','#0b2550','#071a38');
+  c.fillRect(0,0,720,660);
+  glow(465,5,470,380,'#3d97bb88');
+  glow(332,391,355,270,'#008e9366');
+  glow(130,560,247,156,'#32469655');
+  for(let i=0;i<115;i++) {
+    const x=rand()*720, y=rand()*660;
+    glow(x,y,60+rand()*180,20+rand()*98,pick(['#03244146','#020f3542','#238f9827','#2b68a332']));
+  }
+  // Long tidal streams, with fine parallel threads that split around eddies.
+  for(let j=0;j<36;j++) {
+    const y=rand()*710-25, phase=rand()*tau, from=rand()*930-280;
+    for(let k=0;k<6;k++) {
+      const points=[], len=10+rand()*38;
+      for(let n=0;n<len;n++) {
+        const x=from+8*n+k*4;
+        points.push(x,y+sin(x*.024+phase)*12+sin(x*.014+phase+k*.11)*23+k*2+jitter(.4));
+      }
+      pen(k===0?'#051e4222':'#78e8f013',k===0?8:.65,...points);
+    }
+  }
+  function whirl(x,y,size) {
+    glow(x,y,size*1.4,size*.65,'#041435b0');
+    for(let i=0;i<23;i++) {
+      const p=[], start=rand()*tau, r=rand()*.8+.12;
+      for(let j=0;j<31;j++) {
+        const a=start+j*.066, d=size*(r+j*.004);
+        p.push(x+cos(a)*d,y+sin(a)*d*.38+j*.09);
+      }
+      pen(pick(['#1b9dad59','#92fff657','#26c9c63a']),rand()*1.2+.35,...p);
+    }
+  }
+  whirl(673,214,64); whirl(269,411,50); whirl(47,599,72); whirl(213,25,36);
+  // The street grid of the older city is still visible under the straits.
+  function ruins(x,y,angle,count) {
+    c.save(); c.translate(x,y); c.scale(1,.45); c.rotate(angle);
+    for(let i=0;i<count;i++) {
+      const u=i*25;
+      for(const s of [-1,1]) {
+        if(rand()<.2) continue;
+        c.fillStyle='#011c3d40'; c.fillRect(u,12*s,23,8);
+        pen('#5caeaa52',1.8,u,12*s,u+22,12*s,u+22,12*s+7);
+      }
+      if(rand()<.7) pen('#93ffe822',1,u,-5,u,10);
+    }
+    c.restore();
+  }
+  [[-15,24,.69,7],[0,390,-.78,11],[140,480,-.78,15],[405,302,-.84,14],
+    [560,86,.78,13],[380,689,-.8,18],[387,689,-2.34,12],[239,92,.76,12],
+    [390,340,.79,11],[706,482,-2.43,8],[597,620,.76,9]].forEach(p=>ruins(...p));
+  for(let i=0;i<2400;i++) {
+    const x=rand()*720,y=rand()*660, w=rand()**3*15+1;
+    pen(pick(['#72e9ef25','#b1fdfa25','#04194152','#43d4d432']),.4+rand()*.85,x,y,x+w*.42,y-.65,x+w,y+jitter(.7));
+  }
+
+  // A shared irregular contour keeps cliff strata, foam and translucent reef aligned.
+  function shore(x,y,w,h,rise,small=false) {
+    const n=small?20:56, phase=rand()*tau;
+    const coast=Array.from({length:n},(_,i)=>{
+      const t=tau*i/n, d=1+.09*sin(3*t+phase)+.065*cos(7*t+phase)+jitter(.072);
+      return [cos(t)*d*w,sin(t)*d*h];
+    });
+    const rim=(s,z)=>coast.flatMap(([u,v])=>[x+u*s,y+v*s-z]);
+    glow(x,y,w*1.85,h*2.6,'#08d9be80');
+    for(const [s,col] of [[1.53,'#16bbb424'],[1.31,'#15d7c530'],[1.16,'#40eac635'],[1.07,'#90ffe856']])
+      shape(col,rim(s,0),'#99fff545',.6);
+    for(let i=0;i<(small?6:24);i++) {
+      const a=rand()*tau, s=1.08+rand()*.48;
+      ripple(x,y,w*s,h*s,a,a+.1+rand()*.55,pick(['#aeffefa6','#55e8ed83','#0c667a6b']),.55+rand()*.7);
+    }
+    shape('#073047',rim(1.02,-2),'#9dffefc4',1.35);
+    const top=rim(.96,rise), foot=rim(1,0);
+    for(let i=0;i<n;i+=2) {
+      const u=top[i],v=top[i+1], a=top[i+2],b=top[i+3];
+      const col=b>v?pick(['#236483','#427a94','#367084']):pick(['#0a314e','#122949','#13435c']);
+      shape(col,[u,v,a,b,foot[i+2],foot[i+3],foot[i],foot[i+1]],'#092947',.5);
+      pen('#74caca66',.8,u,v,foot[i],foot[i+1]-2);
+      if(!small && rand()<.22) {
+        const mid=(u+a)/2;
+        shape(wash(0,v,0,v+rise,'#a6ffec','#2eacc7','#9ffff7'),[mid-1,v-2,mid+2,v-1,mid+4,v+rise,mid-3,v+rise]);
+        glow(mid,v+rise,10,4,'#73fff1b0');
+      }
+    }
+    shape(wash(x,y-h-rise,x,y+h-rise,'#469f9d','#206178','#134358'),top,'#85d8c5',.95);
+    shape('#0b324b88',rim(.83,rise));
+    for(let i=0;i<(small?9:50);i++) {
+      const t=rand()*tau, s=rand()*.86, u=x+cos(t)*s*w, v=y-rise+sin(t)*s*h;
+      oval(u,v,rand()*4+.7,rand()+.4,pick(['#5ebdb489','#3daaa984','#11314c9c']));
+    }
+  }
+  function pine(x,y,h) {
+    oval(x+1,y,h*.26,h*.08,'#03152c85');
+    pen('#071d36',1.4,x,y,x,y-h);
+    for(let k=0;k<4;k++) {
+      const v=y-h*(.09+.19*k), w=h*(.24-.04*k);
+      shape('#052b40',[x-w,v,x,v-h*.43,x+w,v,x+1,v+h*.04]);
+      shape(k===3?'#50a6a0':'#227777',[x-w,v,x,v-h*.43,x-w*.32,v-h*.05]);
+    }
+  }
+  function pillar(x,y,w,h) {
+    const v=y-h;
+    shape(wash(x-w,y,x+w,y,'#83c8ce','#387899','#163458','#122441'),[x-w,y,x-w*.8,v,x+w*.75,v+2,x+w,y]);
+    shape('#72afbe',[x-w,v+1,x-w*.3,v-2,x+w,v+1,x,v+3]);
+    pen('#152c51',1.8,x-w,v+4,x+w,v+5);
+    ripple(x,y,w*2,w*.65,.1,3,'#9affeeab');
+  }
+  for(const [x,y,w] of [[8,99,41],[174,69,16],[381,29,25],[686,66,74],[623,182,15],
+    [266,217,22],[12,279,52],[52,410,19],[340,450,17],[692,315,34],[671,484,23],
+    [648,601,65],[721,568,39],[406,610,17],[196,662,56],[14,514,17],[546,648,24]]) {
+    shore(x,y,w,w*.43,w*.26,true);
+    for(let i=0;i<w/11;i++) pine(x+jitter(w*.6),y-w*.22+jitter(w*.1),w*(.23+rand()*.4));
+    if(w>25) for(let i=0;i<3;i++) pillar(x-w+i*11,y+8+i*4,3,8+rand()*21);
+  }
+  // Sailcloth picks up the light even when the town is asleep.
+  function boat(x,y,s) {
+    c.save(); c.translate(x,y); c.scale(s,s);
+    for(const a of [1,-1]) pen('#95fff584',.95,-6,1,-21,2+a*3,-41,3+a*8);
+    oval(0,2,17,2,'#04172a88');
+    shape('#07142f',[-14,-4,3,-2,16,-6,10,1,-6,2],'#b48558',1);
+    pen('#e4b57d',1,-2,-2,-2,-33);
+    shape('#ff9863',[-2,-33,-12,-31,-2,-29]);
+    c.beginPath(); c.moveTo(-1,-29); c.quadraticCurveTo(11,-20,13,-9); c.lineTo(-1,-6);
+    c.quadraticCurveTo(4,-17,-1,-29); paint(wash(0,-25,9,-8,'#fff8cd','#8ccddd'));
+    shape('#699abc',[-4,-24,-14,-8,-4,-6]);
+    glow(7,-4,9,8,'#ffa249b3'); oval(7,-4,1.4,1.4,pearl); c.restore();
+  }
+  boat(206,413,.95); boat(433,203,.78); boat(555,582,1.12); boat(34,205,.59);
+  for(let i=0;i<90;i++) star(rand()*720,rand()*660,rand()*2.6+.65,'#92efe8');
+
+  // Moonstone, blue ceramic and fine brass filigree are shared by the districts.
+  let lit, focus, light, trim, aura, roof;
+  function lamp(x,y,r=1) {
+    glow(x,y,r*6,r*6,aura+'ad'); oval(x,y,r,r*1.15,lit||focus?pearl:light);
+  }
+  function gem(x,y,h,tilt=0) {
+    c.save(); c.translate(x,y); c.rotate(tilt);
+    const w=h*.28;
+    glow(0,0,h*.94,h*1.1,aura+'9a');
+    shape(lit?'#df6729':'#3973c2',[0,-h*.6,w,0,0,h*.4,-w,0],light,.85);
+    shape(light,[0,-h*.6,-w,0,-w*.17,h*.05,w*.35,-h*.13]);
+    shape(lit?'#ffc251':'#4ddce4',[-w,0,-w*.17,h*.05,0,h*.4]);
+    pen('#ffffec',.75,-w,0,0,-h*.6,w*.36,-h*.12);
+    star(-w*.55,-h*.24,h*.095,'#ffffff'); c.restore();
+  }
+  // Stepped circular masonry with tapering ribs and mullioned lancet windows.
+  function drum(x,y,r,h,windows=0,taper=1) {
+    const top=y-h, w=r*taper, d=r*.31;
+    oval(x,y,r,d,'#081b38',ink,1.4);
+    c.beginPath(); c.moveTo(x-r,y); c.lineTo(x-w,top); c.lineTo(x+w,top); c.lineTo(x+r,y);
+    c.ellipse(x,y,r,d,0,0,PI); c.closePath();
+    paint(wash(x-r,y,x+r,y,'#4b88a3','#a6ced0','#597e9e','#29496d','#112643'),ink,1);
+    for(let j=0;j<windows;j++) {
+      const t=PI*(j+.5)/windows, u=x+cos(t)*w*.97, v=top+sin(t)*d*taper+h*.18;
+      const a=max(.5,w*sin(t)*.74/windows), b=h*.54;
+      shape(ink,[u-a,v+b,u-a,v+a,u,v,u+a,v+a,u+a,v+b]);
+      pen(lit?'#ffde77':'#63bddb',a*.85,u,v+a+.9,u,v+b-.7);
+      if(lit) glow(u,v+b*.5,a*4,b,'#ffb32fb5');
+    }
+    ripple(x,y-1,r,d,0,PI,trim,1.2);
+    ripple(x,y-3,r,d,0,PI,'#18395b',1.2);
+    oval(x,top,w*1.07,d*taper,'#234367',ink,2.4);
+    oval(x,top,w*1.07,d*taper,'#2a5873',trim,1.1);
+  }
+  function spire(x,y,r,h) {
+    const tip=y-h;
+    c.beginPath(); c.moveTo(x,tip);
+    c.quadraticCurveTo(x+r*.4,y-h*.18,x+r,y);
+    c.ellipse(x,y,r,r*.29,0,0,PI);
+    c.quadraticCurveTo(x-r*.45,y-h*.21,x,tip);
+    paint(wash(x-r,y,x+r,y,'#28768c',roof,'#214574','#101e4c'),ink,1.1);
+    for(const t of [-.87,-.4,.15,.75]) {
+      c.beginPath(); c.moveTo(x,tip); c.quadraticCurveTo(x+t*r*.37,y-h*.21,x+r*t,y+r*.29*Math.sqrt(1-t*t));
+      paint(null,t<0?'#a4f7ecae':'#729bb880',.85);
+    }
+    ripple(x,y,r,r*.29,0,PI,trim,1.5);
+    pen(trim,1,x,tip+3,x,tip-5); lamp(x,tip-4,1.15);
+  }
+  function turret(x,y,r,h,cap) {
+    drum(x,y,r,h,4,.83); spire(x,y-h,r*1.16,cap);
+  }
+  function vault(x,y,w,h) {
+    c.beginPath(); c.moveTo(x-w,y); c.bezierCurveTo(x-w,y-h*.74,x-w*.7,y-h*.75,x,y-h);
+    c.bezierCurveTo(x+w*.7,y-h*.75,x+w,y-h*.74,x+w,y);
+    for(const [color,weight] of [[ink,9],['#396388',7],[trim,1.5]]) paint(null,color,weight);
+    for(const u of [x-w,x+w]) drum(u,y,5,h*.3,1);
+  }
+  function rose(x,y,r) {
+    oval(x,y,r,r,ink,trim,2);
+    for(let j=0;j<8;j++) {
+      const a=j*PI/4;
+      oval(x+cos(a)*r*.54,y+sin(a)*r*.54,r*.35,r*.13,light,null,0,a);
+    }
+    lamp(x,y,r*.19);
+  }
+  // Local origin: the quay, 32 units above the pin. Keep the skyline of
+  // the northernmost bridges below the upper edge of the chart.
+  function landmark(i) {
+    switch(i) {
+      case 0: { // The signal fire of Silent Harbour
+        const beacon = lit||focus?'#ffd27c':'#82ecff';
+        for(const s of [-1,1]) {
+          shape(wash(0,0,115*s,0,beacon+'af',beacon+'00'),[0,-62,122*s,-103,119*s,-61,0,-54]);
+        }
+        turret(28,5,10,18,18); turret(-30,2,8,15,16);
+        drum(0,0,22,11,7); drum(0,-10,15,40,3,.62);
+        drum(0,-50,14,5,0); drum(0,-55,10,14,4);
+        spire(0,-69,14,15); glow(0,-62,34,31,beacon+'da'); star(0,-62,9,pearl);
+        break;
+      }
+      case 1: // The sun-catcher's armillary
+        drum(0,0,32,12,8); drum(0,-12,19,14,5,.75);
+        for(const a of [-.74,.74,0]) {
+          oval(0,-51,a?13:30,30,null,ink,3,a);
+          oval(0,-51,a?13:30,30,null,trim,1.6,a);
+        }
+        for(let j=0;j<12;j++) lamp(cos(j*PI/6)*30,-51+sin(j*PI/6)*30,j%3?1:2.1);
+        gem(0,-49,36); oval(0,-51,36,8,null,light,1.4,-.32); break;
+      case 2: // Prismatic garden
+        drum(0,0,37,14,9); drum(0,-14,28,8);
+        for(const s of [-1,1]) {
+          gem(s*19,-35,43,s*.48); gem(s*33,-19,22,s*.83);
+        }
+        gem(0,-48,70); star(-6,-69,6,pearl);
+        for(let j=-2;j<3;j++) gem(j*9,-17+abs(j)*2,14+abs(j)*3,j*.21);
+        break;
+      case 3: // Twin beacons at the tide gate
+        vault(0,-4,29,60);
+        for(const s of [-1,1]) {
+          turret(s*31,3,14,48,35); turret(s*47,7,8,23,18);
+          drum(s*30,-26,14,5); lamp(s*30,-33,2.5);
+        }
+        pen(trim,1.3,0,-61,0,-42); gem(0,-32,28); break;
+      case 4: // Court of echoes
+        for(const s of [-1,1]) {
+          turret(s*38,-7,10,32,26); vault(s*24,-2,13,31);
+        }
+        drum(0,-1,30,32,7); spire(0,-33,34,21);
+        drum(0,-47,14,19,5); spire(0,-66,17,32);
+        rose(0,-19,11); break;
+      case 5: // The broken aqueduct and its levitating keystone
+        for(const s of [-1,1]) {
+          vault(s*34,4,13,33); turret(s*20,0,8,46,19);
+          pillar(s*48,4,6,35); lamp(s*48,-34,2);
+        }
+        drum(0,0,16,10,5);
+        for(let j=0;j<3;j++) oval(0,-20-j*15,14+j*3,5,null,light,1,-.18);
+        gem(0,-38,44); break;
+      case 6: // Organ pipes of the instrument makers
+        for(let j=-4;j<=4;j++) {
+          const h=74-abs(j)*9+(j%2?6:0);
+          drum(j*8,-7,4.7,h); oval(j*8,-7-h,3.1,1.1,ink);
+          lamp(j*8,-h+2,1.4);
+        }
+        drum(0,1,38,20,9); rose(0,-22,13);
+        for(const s of [-1,1]) turret(s*38,6,8,24,14);
+        break;
+      case 7: // Three bridges
+        for(let j=-1;j<=1;j++) vault(j*30,4,15,j?32:47);
+        for(const s of [-1,1]) {
+          turret(s*45,5,8,27,19); turret(s*15,4,8,45,24);
+        }
+        gem(0,-53,26); star(0,-70,4,pearl); break;
+      case 8: // Cathedral of the returning audience
+        glow(0,-50,100,90,lit?'#ffab5077':'#7572ff75');
+        for(let j=0;j<16;j++) {
+          const a=j*PI/8; pen(trim,1,cos(a)*39,-52+sin(a)*39,cos(a)*45,-52+sin(a)*45);
+        }
+        oval(0,-52,40,40,null,trim,1);
+        turret(0,-22,17,41,39);
+        for(const s of [-1,1]) {
+          turret(s*43,-3,10,27,26); turret(s*25,-8,12,45,33);
+        }
+        drum(0,0,34,20,9); vault(0,-6,22,57); rose(0,-34,14);
+        for(const s of [-1,1]) turret(s*28,6,8,25,22);
+        star(0,-106,6,pearl); break;
+    }
+  }
+  function district(i) {
+    const [x,y]=nodes[i], w=radii[i];
+    lit=i<cleared; focus=i===selected;
+    light=lit?'#ffdf7f':'#8efaff'; trim=lit?'#efb862':'#9bcee1';
+    aura=lit?'#ff962a':focus?'#56fff4':'#479cff'; roof=lit?'#f8984c':'#52ccd5';
+    c.save(); c.translate(x,y);
+    glow(0,-25,w*1.6,86,'#031436b5');
+    shore(0,-10,w,w*.39,13);
+    for(const s of [-1,1]) {
+      const u=s*w*.79;
+      shore(u,2,16,8,6,true);
+      for(let j=0;j<6;j++) pine(s*(w*.56+rand()*w*.24),-29+jitter(9),12+rand()*19);
+      if(i%2) turret(s*w*.68,-17,6,13,11);
+      else gem(u,-10,16,s*.24);
+      // Points of reflected light break up with distance from shore.
+      for(let j=0;j<22;j++) {
+        const v=17+rand()*39, px=w*.47*s+jitter(v*.28);
+        pen(light+(j%3?'45':'82'),.9,px,v,px+rand()*8,v);
+      }
+    }
+    if(focus||lit) {
+      glow(0,-48,100,95,aura+'8b');
+      glow(0,12,78,28,aura+'54');
+    }
+    oval(0,-26,w*.59,15,'#081b38ac');
+    c.save(); c.translate(0,-32); landmark(i); c.restore();
+    for(const s of [-1,1]) {
+      for(let j=0;j<4;j++) {
+        const u=s*(28+j*7), v=-9-j*1.6;
+        pen(ink,2,u,v,u,v-6); lamp(u,v-6,j%2?1:1.65);
+      }
+    }
+    if(focus) {
+      for(const s of [-1,1]) {
+        star(46*s,-64,5,pearl); star(56*s,-48,2,pearl);
+        glow(s*30,-14,18,35,'#ffc85255');
+      }
+    }
+    c.restore();
+  }
+  [7,8,6,5,4,3,2,0,1].forEach(district);
+
+  // Cubic sea lanes approach the upper districts from below, keeping the
+  // badge centres and the silhouettes of the towers on separate layers.
+  const bends=[[179,565,217,534],[364,608,422,559],[596,537,660,439],
+    [510,430,488,334],[332,389,233,309],[52,315,48,222],
+    [190,178,249,108],[389,174,465,168]];
+  bends.forEach(([a,b,d,e],i)=>{
+    const [x,y]=nodes[i], [u,v]=nodes[i+1], done=i<cleared;
+    c.beginPath(); c.moveTo(x,y); c.bezierCurveTo(a,b,d,e,u,v);
+    paint(null,'#04182c91',6);
+    if(done) {
+      paint(null,'#ff944747',11); paint(null,'#ffac51a1',5); paint(null,'#ffea9a',2.7);
+    } else {
+      c.setLineDash([5,7]); paint(null,'#f1ce91',2.35); c.setLineDash([]);
+    }
+    star((x+3*a+3*d+u)/8,(y+3*b+3*e+v)/8,done?5:3.5,done?pearl:'#ffe4ae');
+  });
+  // Thin mist at the margins gives the foreground quays a stronger silhouette.
+  c.fillStyle=gradient(c.createRadialGradient(355,302,224,355,302,488),['#03132a00','#03142a12','#020d28a1']);
+  c.fillRect(0,0,720,660);
+  c.restore();
+}
+
 // The studio is a companion to the live V2 lesson, not a second model or gradebook.
 let journey=null;
 const studio=(()=>{
@@ -4536,9 +5083,9 @@ const studio=(()=>{
  const targetHint=()=>'목표 '+journey.motif.map(i=>labels[i][0]).join('·');
  let lastDay=-1,advance=false;
  function clear(){
-  journey=null;lastDay=-1;advance=false;box.close();nav.replaceChildren();page.replaceChildren();
+  stopPreview();award=-1;journey=null;lastDay=-1;advance=false;box.close();nav.replaceChildren();page.replaceChildren();
   next.onclick=null;help.textContent='';$('journalEnd').hidden=$('journalOpen').hidden=true;
-  $('readBook').textContent='탐구 교재';game.classList.remove('inStudio');
+  $('qTrack').hidden=true;$('orbit').classList.remove('qBeam');$('readBook').textContent='탐구 교재';game.classList.remove('inStudio');
  }
  function load(j){clear();if(j){journey=j;game.classList.add('inStudio')}}
  $('projectStart').onclick=()=>{if(!fusion.api)return notify('공방을 준비 중이야.');book.reset();load(blank());$('teach').click()};
@@ -4546,8 +5093,13 @@ const studio=(()=>{
  $('jClose').onclick=()=>box.close();$('journalOpen').onclick=$('journalEnd').onclick=()=>open();
  function lesson(step,source){
   $('journalOpen').hidden=!step;$('readBook').textContent='개념';
-  if(!step){$('chapter').textContent='1차시　/　9　 ·　 40분';$('objective').textContent='빛 악기 제작 의뢰';$('story').textContent=stations[0].brief+' 보드를 고르면 우리 팀 제작 노트가 열려.';return}
-  const i=day();$('journalOpen').textContent=`${i+1}차시 노트`;$('chapter').textContent=`${i+1} / 9　·　${stations[i].name}　·　40분`;
+  if(!step){
+   $('chapter').textContent='PROLOGUE　 /　잃어버린 빛';$('objective').textContent='탐사 보드를 골라 줘';
+   $('story').textContent='도시의 등불이 모두 꺼졌어. 아홉 섬을 돌며 빛을 모으고 우리만의 AI 악기를 만들자.';
+   $('tip').textContent='실물 기기가 없어도 가상 보드로 끝까지 갈 수 있어.';
+   $('feedback').textContent='네가 조종할 마이크로비트';$('depth').textContent='micro:bit　 /　V2';return;
+  }
+  const i=day();if(i)deck(i);
   if(step===1)capture(source);
   if(step===2){
    const ref=add($('task'),'details');add(ref,'summary','2차시에서 잰 빛으로 기준 세우기');
@@ -4563,12 +5115,17 @@ const studio=(()=>{
   const task=$('task'),row=add(task,'div','','duo'),list=add(task,'div','','jReadings');
   const snap=btn(row,'jCapture','',()=>{
    const [s,usb]=source();if(s.light==null||usb&&s.usbState!=='ready')return $('tip').textContent='USB 연결 또는 가상 빛 값을 확인해 줘.';
-   if(journey.readings.length<6)journey.readings.push({value:s.light,usb});update();classSave();
+   if(journey.readings.length<6){journey.readings.push({value:s.light,usb});score.note(journey.readings.length%2?0:2)}update();classSave();
   });
   const undo=btn(row,'jUndo','한 번 취소',()=>{journey.readings.pop();update();classSave()});
   function update(){const n=journey.readings.length;undo.disabled=!n;snap.disabled=n===6;
    snap.textContent=n===6?'세 쌍 기록 완료':`${1+Math.floor(n/2)}쌍 · ${n%2?'열림':'가림'} 찍기`;
-   list.textContent=observations().join('　/　')||'빛을 낮추고 가림, 높이고 열림을 찍어. 세 번 반복해 봐.';
+   list.replaceChildren();for(let k=0;k<6;k++){const item=journey.readings[k];const cell=add(list,'span','',k===n?'current':item?'got':'');cell.innerHTML=k%2?sun:moon;add(cell,'b',item?String(item.value):'–')}
+   list.setAttribute('aria-label',observations().join(', '));
+   if(n&&n%2===0){
+    const delta=journey.readings[n-1].value-journey.readings[n-2].value;
+    $('tip').textContent=delta>0?`열었을 때 빛이 ${delta}만큼 늘었어.`:'열었는데 빛이 늘지 않았어. 왜 그럴까? 다시 재려면 한 번 취소를 눌러.';
+   }else $('tip').textContent=n?'이번엔 빛을 더 비추고 열림을 찍어 봐.':'센서는 숫자를 읽어. 아직 AI가 판단하는 건 아니야.';
   }update();
  }
  function observations(){
@@ -4582,7 +5139,7 @@ const studio=(()=>{
  }
  function missing(i){
   const j=journey,l=lessonPack(),m=model();
-  if(i===0&&(j.motif.includes(-1)||new Set(j.motif).size!==2))return '두 신호를 모두 써서 네 칸을 채워 줘.';
+  if(i===0&&(j.motif.includes(-1)||new Set(j.motif).size!==2))return j.motif.includes(-1)?`${j.motif.indexOf(-1)+1}칸의 달이나 해를 눌러 봐.`:'한 칸을 바꿔 달과 해를 모두 써 줘.';
   if(i===1&&(j.readings.length<6||l.awake.length<3))return '실습에서 센서 세 가지와 빛 세 쌍을 확인해 줘.';
   if(i===2&&m.groups.some(g=>g.samples.length<5))return '두 이름에 예시 5개씩 모아 줘.';
   if(i===3){if(!m.version||l.probe===null)return '학습 뒤 처음 보는 빛을 물어봐.';if(book.pack().guess==null)return '개념 03에서 두 모델의 답을 예상해 봐.'}
@@ -4627,22 +5184,191 @@ const studio=(()=>{
   const wrap=add(page,'label',label,'jField'),input=add(wrap,'textarea');input.rows=2;input.maxLength=110;input.id=id;input.value=value;input.placeholder=example;input.autocomplete='off';
   input.oninput=()=>{change(input.value.replace(/[\x00-\x1f]/g,' '));classSave()};return input;
  }
- function motif(){
-  const wrap=add(page,'div','','jCells');journey.motif.forEach((val,k)=>{
-   const group=add(wrap,'div');group.setAttribute('role','group');group.setAttribute('aria-label',`${k+1}칸`);add(group,'b',`${k+1}칸`);
-   labels.forEach((text,i)=>{const b=btn(group,`jBeat${k}_${i}`,text,()=>{
-    journey.motif[k]=i;[...group.querySelectorAll('button')].forEach((el,n)=>el.setAttribute('aria-pressed',n===i));classSave();actions(0);
-   });b.setAttribute('aria-pressed',val===i)});
-  });
-  add(page,'p','같은 신호도 이어서 골라도 돼. 도시에서는 신호가 바뀔 때만 울려. 관객은 한 칸씩 직접 연주할 수 있어.');
+ // Inside studio: all checkpoints are derived from the real experiment, not a second score.
+const districts=[
+ ['달빛 부두','첫 신호를 보내라','난 길잡이 루미야! 달과 해를 둘 다 써서 친구를 부를 네 칸 신호를 만들어 줘.'],
+ ['파도 관측소','세 감각을 깨워라','관측소가 아무것도 못 느껴. 보드로 빛과 움직임, 소리를 찾아 줘.'],
+ ['수정 광산','빛 결정 10개를 모아라','혼자서는 어두운지 밝은지 몰라. 네 기준으로 결정에 이름을 붙여 줘.'],
+ ['공명 탑','잠든 AI를 깨워라','결정이 모였어! AI를 학습시키고, 처음 보는 빛을 보여 주자.'],
+ ['안개 회랑','안개 속 신호를 찾아라','짝의 뜻과 AI의 답은 같을까? 가르친 적 없는 빛으로 시험해 봐.'],
+ ['별빛 제련소','흐린 신호를 벼려라','새 결정이 생기면 답도 바뀔까? 시험에 쓴 빛은 그대로 남겨 둬.'],
+ ['소리 조선소','빛 악기를 조립하라','항해하려면 두 소리가 필요해. 빛에 따라 불빛과 소리가 달라지도록 만들어 줘.'],
+ ['세 개의 수문','친구에게 키를 넘겨라','열두 음으로 수문을 열었어! 이제 설명서만 보고 친구가 네 신호를 보낼 차례야.'],
+ ['새벽 대성당','마지막 등불을 밝혀라','설명서를 한 군데 고쳐서 같은 친구에게 다시 맡겨 봐. 이번에도 악기와 목표는 그대로야.']
+];
+const islands=[[17,79],[41,86],[68,78],[83,57],[56,53],[25,49],[16,26],[43,20],[73,23]];
+const moon='<svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 2a14 14 0 1 0 14 18A13 13 0 0 1 16 2"/><path fill="currentColor" d="M24 3l1.7 5 4.3 2-4.3 1.6L24 17l-1.7-5.4L18 10l4.3-2z"/></svg>';
+const sun='<svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="8" fill="currentColor"/><path d="M16 1v3m0 24v3M1 16h3m24 0h3M5 5l2.5 2.5m17 17L27 27M5 27l2.5-2.5m17-17L27 5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>';
+const pilot='<svg class="qPilot" aria-hidden="true" viewBox="-269 -122 538 244"><use href="#rayBot"/></svg>';
+let award=-1,previewTimer,atlasKey='';
+const mute=$('qMute');mute.onclick=()=>{$('quiet').click();mute.textContent=muted?'소리 켜기':'소리 끄기'};
+function stopPreview(){clearTimeout(previewTimer);page.querySelectorAll('.qPlaying').forEach(el=>el.classList.remove('qPlaying'))}
+box.addEventListener('close',stopPreview);
+box.addEventListener('cancel',e=>{if(journey&&!journey.started)e.preventDefault()});
+const compact=matchMedia('(max-width:900px) and (orientation:portrait),(max-width:699px) and (min-height:521px)');
+function foldMap(fold){
+ const toggle=$('qLamps');toggle.disabled=!compact.matches||box.classList.contains('visitor');
+ $('jGrid').classList.toggle('folded',!toggle.disabled&&fold);
+ if(toggle.disabled)toggle.removeAttribute('aria-expanded');else toggle.setAttribute('aria-expanded',!fold);
+}
+compact.addEventListener('change',()=>foldMap(false));
+$('qLamps').onclick=()=>foldMap(!$('jGrid').classList.contains('folded'));
+function chart(i){
+ foldMap(false);
+ const cleared=journey.finished?9:day(),key=cleared+'/'+i;
+ $('qLamps').textContent=`도시 지도　 ◆ ${cleared} / 9`;
+ mute.textContent=muted?'소리 켜기':'소리 끄기';
+ const close=$('jClose');close.textContent=!journey.started?'표지로':day()<7?'보드로 →':'공연으로';
+ close.onclick=()=>{if(!journey.started)$('leave').click();else box.close()};
+ let art=nav.querySelector('canvas');if(!art){art=add(nav,'canvas');art.width=1224;art.height=1122;art.setAttribute('aria-hidden','true');atlasKey=''}
+ if(key!==atlasKey){drawQuestAtlas(art,cleared,i);atlasKey=key}
+ nav.querySelectorAll(':scope > :not(canvas)').forEach(el=>el.remove());
+ islands.forEach(([x,y],k)=>{
+  const done=k<cleared,locked=k>day(),title=`${k+1}. ${districts[k][0]} · ${done?'복구 완료':locked?'잠김':'진행 중'}`;
+  const node=btn(nav,'jDay'+k,done?'✓':String(k+1),()=>open(k));
+  node.style.left=x+'%';node.style.top=y+'%';node.title=title;node.setAttribute('aria-label',title);node.disabled=locked;
+  node.className=done?'lit':locked?'sealed':'here';if(k===i)node.setAttribute('aria-current','step');
+  if(k===award)node.classList.add('ignite');
+ });
+ const halo=add(nav,'div','','qPin');halo.setAttribute('aria-hidden','true');halo.style.left=islands[i][0]+'%';halo.style.top=islands[i][1]+'%';
+ if(award>=0){
+  const medal=add(nav,'div','✦　'+districts[award][0]+' 복구!','qMedal');medal.setAttribute('role','status');score.note(2);award=-1;
  }
+}
+function steps(i){
+ const j=journey,l=lessonPack()||course?.seed,m=model();
+ switch(i){
+ case 0:return [['네 칸 채우기',j.motif.filter(n=>n>=0).length,4],['달과 해를 모두 쓰기',+j.motif.every(n=>n>=0)*+(new Set(j.motif).size===2),1]];
+ case 1:return [['빛 · 기울기 · 소리 감지',l.awake.length,3],['가림과 열림을 번갈아 측정',j.readings.length,6]];
+ case 2:return m.groups.map((g,k)=>[labels[k]+' 결정 모으기',Math.min(5,g.samples.length),5]);
+ case 3:return [['AI 첫 학습',+!!m.version,1],['새 빛으로 질문',+(l.probe!=null),1],['두 AI의 답 예상하기',+(book.pack().guess!=null),1]];
+ case 4:return [['새 빛으로 짝 시험',Math.min(5,m.tests.length),5],['두 이름 모두 시험',new Set(m.tests.map(t=>t.truth)).size,2]];
+ case 5:return [['새 결정 보충',Math.min(2,m.groups.reduce((n,g)=>n+g.samples.length,-10)),2],['다시 학습하고 비교',+(m.version>=2),1]];
+ case 6:return [['악기에 이름 붙이기',+!!l.piece.trim(),1],['서로 다른 두 신호 연주',l.played.length,2]];
+ case 7:return [['세 수문 통과',Math.min(12,song.length),12],['친구의 첫 연주',j.guests[0].length,4]];
+ default:return [['설명서 바꾸기',+(!!j.revision.trim()&&j.revision.trim()!==j.notes[6].trim()),1],['두 번째 연주',j.guests[1].length,4]];
+ }
+}
+function tally(i){
+ const list=$('qList');if(!list)return;
+ list.replaceChildren();for(const [title,n,max] of steps(i)){
+  const row=add(list,'div','','qGoal'+(n>=max?' achieved':''));add(row,'span',n>=max?'✓':'◇');add(row,'b',title);add(row,'strong',`${n} / ${max}`);
+ }
+}
+function motif(){
+ const wrap=add(page,'div','','jCells');
+ const preview=btn(page,'qPreview','▶　신호 미리 듣기',()=>{
+  stopPreview();let k=0;
+  function beat(){if(!box.open||!wrap.isConnected)return;stopPreview();if(k===4)return;
+   const n=journey.motif[k];wrap.children[k++].classList.add('qPlaying');score.note(n?2:0);previewTimer=setTimeout(beat,460);
+  }beat();
+ });
+ function sync(){
+  const a=journey.motif,first=a.indexOf(-1);preview.disabled=first!==-1;
+  [...wrap.children].forEach((el,k)=>{el.classList.toggle('qPick',first===k);el.querySelector('b').textContent=first===k?'▼ '+(k+1)+'칸':(k+1)+'칸'});
+  const field=$('jNote');if(!field)return;
+  const reveal=field.parentElement.hidden&&!missing(0);field.parentElement.hidden=!!missing(0);
+  if(reveal){
+   if(compact.matches&&page.clientHeight<400)foldMap(true);
+   field.parentElement.scrollIntoView({block:'nearest',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
+  }
+ }
+ journey.motif.forEach((val,k)=>{
+  const group=add(wrap,'div');group.setAttribute('role','group');group.setAttribute('aria-label',`${k+1}칸`);add(group,'b');
+  labels.forEach((text,i)=>{const b=btn(group,`jBeat${k}_${i}`,'',()=>{
+   stopPreview();score.note(i?2:0);journey.motif[k]=i;
+   [...group.querySelectorAll('button')].forEach((el,n)=>el.setAttribute('aria-pressed',n===i));sync();classSave();actions(0);
+  });b.innerHTML=(i?sun:moon)+text;b.setAttribute('aria-pressed',val===i)});
+ });sync();
+}
+function brief(i,live){
+ const s=stations[i],q=districts[i],j=journey;
+ add(page,'small',`QUEST　0${i+1}　 /　${q[0]}　 ·　${i+1}차시`);
+ add(page,'h2',live?q[1]:q[0]+' 복구 완료').id='jTitle';
+ if(live){
+  const speech=add(page,'div','','qSpeech');speech.innerHTML=pilot;add(speech,'span',q[2]);
+  if(i){add(page,'div','','qList').id='qList';tally(i)}else motif();
+  if(i===3&&book.pack().guess==null)btn(page,'jConcept','두 AI의 답 예상하기　↗',()=>concept(i));
+ }
+ const need=live&&missing(i);
+ if(i||!live){
+  if(i>=7)add(page,'b','목표　'+series(j.motif),'jTarget');
+  const lines=evidence(i);if(i===8)lines.push(...guestLines(0));
+  if(lines.length){const owner=need&&i<7?add(page,'details'):page;if(owner!==page)add(owner,'summary','수집 기록 보기');
+   const log=add(owner,'div','','jLog');for(const line of lines)add(log,'div',line)}
+ }
+ if(i>=7&&live)guestTool(i-7);
+ if(live){const input=field('jNote',s.prompt,s.example,j.notes[i],v=>{j.notes[i]=v;actions(i)});input.parentElement.hidden=!!need;
+  if(i===6&&!need)add(page,'p','다음은 12음 항해야. 같은 신호는 한 번만 울려. 두 신호를 번갈아 울려 봐.');
+ }else{add(page,'b',s.prompt);add(page,'blockquote',j.notes[i])}
+ const manual=add(page,'details','','qGuide');add(manual,'summary','작전 힌트와 짝 활동');
+ add(manual,'b',s.question);add(manual,'p',`${i%2?'두 번째':'첫 번째'} 친구가 먼저 조작해. `+s.brief);
+ const plan=add(manual,'div','','jPlan');s.tasks.forEach((text,k)=>{add(plan,'b',times[k]);add(plan,'div',text)});
+ if(live&&topics[i]>=0&& !$('jConcept'))btn(manual,'jConcept','개념 실험 열기',()=>concept(i));
+ add(manual,'p','본명 대신 별명을 써. 탭을 닫기 전 수업 저장 → 다음엔 수업 이어하기에서 파일 열기.','jFoot');
+}
+function concept(i){box.close();$('readBook').click();$('bkTopic'+topics[i]).click()}
+// The light beam on the board writes through the same slider/AI as the lab.
+function beam(){
+ const orbit=$('orbit');let pointer=null;
+ const shine=e=>{
+  const bar=$('control-light');if(!bar||!journey?.started||box.open)return;
+  const r=orbit.getBoundingClientRect();bar.value=Math.round(Math.max(0,Math.min(1,(e.clientX-r.left-r.width*.1)/(r.width*.8)))*255);bar.oninput();
+ };
+ orbit.addEventListener('pointerdown',e=>{
+  if(!orbit.classList.contains('qBeam')||!e.isPrimary||e.button!==0)return;
+  pointer=e.pointerId;orbit.setPointerCapture(pointer);shine(e);
+ });
+ orbit.addEventListener('pointermove',e=>{if(pointer===e.pointerId)shine(e)});
+ orbit.addEventListener('lostpointercapture',()=>pointer=null);
+}
+beam();
+function deck(i){
+ const track=$('qTrack');track.hidden=false;
+ $('chapter').textContent=`QUEST  0${i+1}　 /　 ${districts[i][0]}`;
+ $('objective').textContent=districts[i][1];$('journalOpen').textContent=`지도　◆ ${i}/9`;
+ const virtual=!!$('control-light');$('orbit').classList.toggle('qBeam',virtual);
+ if(i===1)$('tip').textContent='센서는 숫자를 읽어. 아직 AI가 판단하는 건 아니야.';
+ if(i===2)$('story').textContent='빛을 바꾸고 어두움 또는 밝음에 넣어 봐. 각각 다섯 개가 필요해.';
+ if(i===4)$('story').textContent='짝이 먼저 이름을 말하면 새 빛을 만들고 그 이름으로 시험해 봐.';
+ if(i===6)$('story').textContent='LED와 소리를 고른 다음, 밝기를 바꿔 두 소리를 들어 봐.';
+ track.innerHTML=pilot+'<div><b></b><div class="qShards"></div></div>';
+ track.dataset.stage=i;syncDeck();
+}
+function syncDeck(){
+ const t=$('qTrack'),l=lessonPack();if(!journey?.started||!l||t.hidden||+t.dataset.stage!==day())return;
+ const i=day(),list=steps(i),m=model();
+ let objective=list.find(([_,n,max])=>n<max)?.[0]||'복구 준비 완료! 지도에 한 줄을 남겨 줘.';
+ if(i===1){const n=journey.readings.length,virtual=!!$('control-light');
+  const key=['light','x','sound'].find(k=>!l.awake.includes(k));
+  if(key)objective=virtual?({light:'보드를 좌우로 쓸어 빛을 바꿔 봐.',x:'기울기 막대를 끝까지 밀어 봐.',sound:'소리 막대를 크게 움직여 봐.'})[key]:({light:'보드의 LED를 손으로 가려 봐.',x:'보드를 한쪽으로 기울여 봐.',sound:'보드 근처에서 박수를 쳐 봐.'})[key];
+  else if(n<6)objective=n%2?'빛을 높여 열림을 찍어 줘.':'빛을 낮춰 가림을 찍어 줘.';
+ }else if(i===3&&l.probe!=null&&book.pack().guess==null)objective='지도를 열어 두 AI의 답을 예상해 봐.';
+ else if(i===5&&m.version===1&&m.groups.reduce((n,g)=>n+g.samples.length,0)>=12)objective='다시 학습해서 같은 시험을 비교해 봐.';
+ else if(i===6&&l.played.length===1)objective=labels[1-l.played[0]]+' 신호를 울려 줘.';
+ const key=JSON.stringify([objective,list]);if(t.dataset.progress===key&&t.querySelector('b').textContent)return;
+ t.dataset.progress=key;t.querySelector('b').textContent=objective;
+ const gems=t.querySelector('.qShards');gems.replaceChildren();let collected=0,goal=0;
+ for(const [name,n,max] of list){const line=add(gems,'span');line.title=name;
+  for(let k=0;k<max;k++)add(line,'i','',k<n?'qGot':'');collected+=n;goal+=max;
+ }
+ add(gems,'strong',`${collected} / ${goal}`);
+ if(!(i===3&&!m.version||i===5&&m.version===1))$('onward').textContent=collected===goal?'퀘스트 보고　◆':'지도에서 목표 보기';
+}
+function finale(main){
+ const banner=add(main,'div','','qFinal');const art=add(banner,'canvas');art.width=1080;art.height=990;art.setAttribute('aria-hidden','true');drawQuestAtlas(art,9,8);
+ const words=add(banner,'div');add(words,'small','QUEST COMPLETE　 ◆ 9 / 9');add(words,'h2','도시가 깨어났어!');
+ add(words,'p',`${course.seed.piece} · 열두 음과 두 번의 관객 연주`);add(words,'b',comparison());
+}
+
  function guest(k){
-  const j=journey,a=j.guests[k];box.classList.add('visitor');page.replaceChildren();
+  const j=journey,a=j.guests[k];box.classList.add('visitor');foldMap(false);page.replaceChildren();$('qLamps').textContent='관객 연주';$('jClose').textContent='시험 멈추기';$('jClose').onclick=()=>open();
   add(page,'small',`관객용 악기　/　${k+1}번째 시험`);add(page,'h2','설명서대로 네 칸을 연주해 줘.').id='jTitle';
-  add(page,'blockquote',k?j.revision:j.notes[6]);add(page,'p','목표　'+series(j.motif));
+  add(page,'blockquote',k?j.revision:j.notes[6]);const targets=add(page,'div','','qBeats');for(const n of j.motif){const cell=add(targets,'b');cell.innerHTML=(n?sun:moon)+labels[n]}
   const label=add(page,'label','가상 빛　'),value=add(label,'output','128'),bar=add(label,'input');bar.type='range';bar.max=255;bar.value=128;bar.id='jSlider';bar.oninput=()=>value.value=bar.value;
   add(page,'p','0 가리기　　　　　　　　　255 비추기');const status=add(page,'p','','jResult');status.setAttribute('role','status');
   function update(){
+   [...targets.children].forEach((el,i)=>{el.className=i===a.length?'current':i<a.length?'got':''});
    const hit=a.length?judge(a.at(-1)):-1;
    status.textContent=a.length?`${a.length}칸 · 빛 ${a.at(-1)} → `+(hit<0?'판단 보류 · 무음':labels[hit]+' · '+instruments[course.seed.voicesPicked[hit]]):'막대를 움직인 뒤 아래 버튼을 눌러. 한 번 누르면 한 칸이 기록돼.';
    help.textContent=a.length===4?'제작 팀에게 돌려줘.':'한 칸씩, 같은 빛도 가능해.';next.textContent=a.length===4?'결과 확인 →':`${a.length+1}칸 연주하기`;
@@ -4654,7 +5380,7 @@ const studio=(()=>{
  }
  function guestTool(k){
   const j=journey,a=j.guests[k];if(a.length===4)return;
-  if(k){add(page,'p','처음 설명서　'+j.notes[6]);if(!a.length)field('jRevision','고친 설명서 · 110자','헷갈린 한 곳을 고쳐 줘.',j.revision,v=>{j.revision=v;refresh()})}
+  if(k){add(page,'p','처음 설명서　'+j.notes[6]);if(!a.length)field('jRevision','고친 설명서 · 110자','헷갈린 한 곳을 고쳐 줘.',j.revision,v=>{j.revision=v;refresh();tally(8)})}
   const start=btn(page,'jGuest',a.length?'관객 시험 이어하기':'관객에게 건네기 →',()=>guest(k));
   function refresh(){start.disabled=!!k&&(!j.revision.trim()||j.revision.trim()===j.notes[6].trim())}refresh();
   add(page,'p',k?'처음과 다르게 고쳐야 시작할 수 있어.':'친구에게는 설명서와 목표, 가상 빛 막대만 보여. 첫 입력부터 기록돼.');
@@ -4663,48 +5389,34 @@ const studio=(()=>{
   const j=journey;next.disabled=false;
   if(i!==day()){help.textContent='지난 기록은 읽기 전용이야.';next.textContent='오늘로 돌아가기';next.onclick=()=>open();return}
   if(j.finished){help.textContent='9차시 완료 · 카드와 수업 파일을 각각 저장해.';next.textContent='발표 카드 열기';next.onclick=()=>{box.close();$('portfolio').click()};return}
-  const need=missing(i);help.textContent=need||(!j.notes[i].trim()?'오늘의 한 줄을 남겨 줘.':'다음 시간 전에 수업 파일을 저장해 줘.');
-  if(need&&i>0&&i<7){next.textContent=i===3&&need.startsWith('개념')?'개념 03 열기':'실습으로 →';next.onclick=()=>{box.close();if(need.startsWith('개념'))$('readBook').click()};return}
-  next.disabled=!!need||!j.notes[i].trim();next.textContent=i===8?'완성 · 발표 카드':i===6?'8차시 · 출항 →':`${i+2}차시로 →`;
+  const need=missing(i);help.textContent=need||(!j.notes[i].trim()?'마지막으로 네 생각을 한 줄 남겨 줘.':'다음 시간 전에 수업 파일을 저장해 줘.');
+  if(need&&i>0&&i<7){next.textContent=i===3&&need.startsWith('개념')?'개념 03 열기':'퀘스트 진행　▶';next.onclick=()=>{box.close();if(need.startsWith('개념'))concept(i)};return}
+  next.disabled=!!need||!j.notes[i].trim();next.textContent=i===8?'마지막 등불 · 발표':i===6?'수문으로 출항　▶':'등불 켜기　◆';
   next.onclick=()=>{
    if(next.disabled||missing(i))return;
-   if(!i){j.started=true;lastDay=1;$('chapter').textContent='2 / 9　·　빛을 재는 손　·　40분';$('journalOpen').textContent='2차시 노트';classSave();return open()}
-   if(i<7){box.close();advance=true;try{$('onward').click()}finally{advance=false}return}
+   if(i<8&&i!==6)award=i;
+   if(!i){j.started=true;lastDay=1;deck(1);classSave();return open()}
+   if(i<7){
+    box.close();advance=true;try{$('onward').click()}finally{advance=false}
+    if(i===6&&phase==='voyage')notify('소리 조선소 복구!　◆ 7 / 9');
+    return;
+   }
    if(i===7){j.second=true;classSave();return arrive()}
-   j.finished=true;classSave();box.close();endButtons();$('portfolio').click();
+   j.finished=true;score.note(2);classSave();box.close();endButtons();$('portfolio').click();
   };
  }
  function open(i=day()){
   const j=journey,s=stations[i],live=i===day()&&!j.finished;
-  if(lessonPack()?.step===5)stopLab();box.classList.remove('visitor');page.replaceChildren();nav.replaceChildren();
-  stations.forEach((st,k)=>{
-   if(k%3===0)add(nav,'small',['관찰과 설계','학습과 검증','제작과 공연'][k/3]);
-   const el=btn(nav,'jDay'+k,`${k<day()||j.finished?'✓ ':''}${k+1}. ${st.name}`,()=>open(k));el.disabled=k>day();if(k===i)el.setAttribute('aria-current','step');
-  });
-  add(page,'small',`${i+1} / 9차시　·　40분　/　${i%2?'두 번째':'첫 번째'} 친구가 먼저 조작`);
-  add(page,'h2',s.question).id='jTitle';add(page,'p',s.brief,'jBrief');
-  if(i)add(page,'b','목표　'+series(j.motif),'jTarget');
-  const plan=add(page,'div','','jPlan');s.tasks.forEach((text,k)=>{add(plan,'b',times[k]);add(plan,'div',text)});
-  if(live&&topics[i]>=0)btn(page,'jConcept',`개념 0${topics[i]+1} · 직접 실험하기`,()=>{box.close();$('readBook').click();$('bkTopic'+topics[i]).click()});
-  add(page,'h3',i===0?'우리의 첫 네 칸':'우리 작품에서 읽은 기록');
-  if(!i&&live)motif();else{
-   const log=add(page,'div','','jLog');for(const line of evidence(i))add(log,'div',line);
-   if(!log.childElementCount)add(log,'p','실습에서 찍은 값이 여기에 모여.');
-  }
-  if(i===8)for(const line of guestLines(0))add(page,'div',line);
-  if(i>=7&&live)guestTool(i-7);
-  if(live)field('jNote',s.prompt,s.example,j.notes[i],v=>{j.notes[i]=v;actions(i)});
-  else{add(page,'b',s.prompt);add(page,'blockquote',j.notes[i])}
-  if(i===6&&live){add(page,'h3','다음 시간 예고 · 8차시 공연');add(page,'p',stations[7].tasks[0]+' '+stations[7].tasks[1]);add(page,'p','오늘은 수업 저장 후 여기서 멈춰도 돼. 다음 시간에 출항을 눌러 줘.')}
-  add(page,'p','본명 대신 별명을 써. 탭을 닫기 전 ‘수업 저장’ → 다음 시간 ‘수업 이어하기’에서 .resonance.json 열기.','jFoot');
-  actions(i);if(!box.open)box.showModal();nav.querySelector('[aria-current]').scrollIntoView({block:'nearest',inline:'nearest'});page.scrollTop=0;
+  if(lessonPack()?.step===5)stopLab();stopPreview();box.classList.remove('visitor');page.replaceChildren();
+  chart(i);brief(i,live);actions(i);
+  if(!box.open)box.showModal();page.scrollTop=0;$('jGrid').scrollTop=0;
   $('jTitle').tabIndex=-1;$('jTitle').focus({preventScroll:true});
  }
  function endButtons(){
   $('journalEnd').hidden=false;$('journalEnd').textContent=journey.finished?'제작 노트':journey.second?'9차시 · 재시험':'8차시 · 관객 시험';$('portfolio').hidden=!journey.finished;
  }
  function arrive(){endButtons();if(!journey.finished)open()}
- return {lesson,load,clear,intercept,arrive,stage,targetHint,evidence,blank};
+ return {lesson,load,clear,intercept,arrive,stage,targetHint,evidence,blank,syncDeck,finale};
 })();
 // Validate the optional extension before replacing any open project. Recompute all results.
 function validateJourney(data){
@@ -4851,7 +5563,7 @@ function validateJourney(data){
   d=max(0,min(stop(),d+v*dt));if(d===0&&v<0||d>=stop()&&v>0)v=0;
   if(was!==arrived()||waiting&&wait===0)hud();
   if(!was&&needsTrial()){classSave();openTrial()}
-  score.sail(abs(v)/24);$('dist').textContent=`${Math.floor(d)} / 350 m`;$('line').firstElementChild.style.width=d/3.5+'%';
+  score.sail(abs(v)/24);$('dist').textContent=journey?`Q8 · ${song.length} / 12음`:`${Math.floor(d)} / 350 m`;$('line').firstElementChild.style.width=d/3.5+'%';
   if(d>=350)arrive();
  }
  function camera(){
